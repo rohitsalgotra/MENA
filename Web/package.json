@@ -1,0 +1,11 @@
+{
+  "name": "mena-review",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node tests/case01.mjs && node tests/forms.mjs"
+  },
+  "devDependencies": {
+    "jsdom": "31.3.0"
+  }
+}

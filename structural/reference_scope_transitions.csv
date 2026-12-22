@@ -1,0 +1,7 @@
+initial_case,altered_case,predeclared_theoretical_transition,numeric_check_status,needs_independent_proof_audit
+Q08,Q11,distinct-in-restricted -> equivalent-in-expanded,PASS,YES
+Q09,Q12,distinct-in-restricted -> equivalent-in-expanded,PASS,YES
+Q10,R01,distinct-in-restricted -> equivalent-in-expanded,PASS,YES
+Q06,R02,equivalent-in-mixture-closure -> distinct-from-pure-only,PASS,YES
+Q08,R03,distinct-in-restricted -> distinct-under-best-only-augmentation,PASS,YES
+Q09,R04,distinct-in-restricted -> distinct-under-diagonal-augmentation,PASS,YES

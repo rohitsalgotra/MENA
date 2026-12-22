@@ -1,0 +1,473 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width, initial-scale=1"
+  /><title>MENA · Manuscript assessment</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      margin: 0;
+      background: #f6f7f2;
+      color: #132f30;
+      font:
+        15px/1.55 Arial,
+        sans-serif;
+    }
+    header,
+    main {
+      max-width: 1160px;
+      margin: auto;
+      padding: 0 4%;
+    }
+    header,
+    .row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+    header {
+      height: 88px;
+    }
+    strong.logo {
+      font: bold 27px Georgia;
+      letter-spacing: -1px;
+      display: flex;
+      gap: 10px;
+      align-items: center;
+    }
+    button,
+    select,
+    input,
+    textarea {
+      font: inherit;
+      color: inherit;
+    }
+    button {
+      border: none;
+      cursor: pointer;
+      background: transparent;
+      font-weight: 600;
+      padding: 10px 12px;
+      border-radius: 8px;
+      font-size: 14px;
+    }
+    button:hover {
+      background: #e2eee8;
+    }
+    button.primary {
+      padding: 13px 22px;
+      background: #04695f;
+      color: white;
+    }
+    button.primary:hover {
+      background: #084743;
+    }
+    small,
+    .muted {
+      color: #536e69;
+    }
+    small {
+      font-size: 13px;
+    }
+    .tag {
+      font: bold 11px/1.5 monospace;
+      letter-spacing: 1.55px;
+      color: #087766;
+      text-transform: uppercase;
+    }
+    h1,
+    h2,
+    h3,
+    p {
+      margin: 0;
+    }
+    h1 {
+      font: normal clamp(38px, 5vw, 63px)/1.04 Georgia;
+      letter-spacing: -2px;
+      margin: 17px 0;
+    }
+    h2 {
+      font: normal 30px Georgia;
+      letter-spacing: -0.7px;
+    }
+    h3 {
+      font-size: 17px;
+      margin: 7px 0;
+    }
+    p {
+      margin: 9px 0 16px;
+    }
+    .hero {
+      background: #0b3737;
+      color: white;
+      position: relative;
+      overflow: hidden;
+      padding: 44px 5%;
+      border-radius: 18px;
+    }
+    .hero .tag {
+      color: #b6edbc;
+    }
+    .hero p {
+      color: #d8e7e1;
+      max-width: 480px;
+      font-size: 16px;
+      margin-bottom: 0;
+    }
+    .hero svg {
+      position: absolute;
+      width: 55%;
+      height: 100%;
+      right: 0;
+      top: 0;
+    }
+    .hero section {
+      position: relative;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: 1.65fr 1fr;
+      gap: 20px;
+      margin: 22px 0;
+    }
+    .box,
+    details,
+    dialog {
+      background: white;
+      border: 1px solid #dfe5df;
+      border-radius: 14px;
+      padding: 24px;
+    }
+    .drop {
+      text-align: center;
+      border: 1.5px dashed #85afa3;
+      padding: 30px 14px;
+      border-radius: 11px;
+      background: #f6fbf8;
+    }
+    .drop.over {
+      background: #d9f3dd;
+    }
+    .drop small {
+      display: block;
+      margin: 10px 0 18px;
+    }
+    .drop svg {
+      margin: 0 auto 10px;
+    }
+    .pad {
+      margin-top: 18px;
+    }
+    .link {
+      color: #006e60;
+      text-decoration: underline;
+      text-underline-offset: 4px;
+      padding: 6px 0;
+    }
+    .item {
+      padding: 9px 0;
+      border-bottom: 1px solid #e7ece8;
+      font-size: 14px;
+    }
+    .item:last-child {
+      border: 0;
+    }
+    .item b,
+    summary b {
+      font: bold 12px monospace;
+      color: #077061;
+      margin-right: 12px;
+    }
+    summary {
+      cursor: pointer;
+      font-weight: bold;
+    }
+    details {
+      margin: 9px 0;
+      padding: 16px;
+    }
+    select,
+    textarea,
+    input[type="text"] {
+      border: 1px solid #bfd2ca;
+      padding: 9px;
+      border-radius: 6px;
+      background: white;
+      max-width: 100%;
+    }
+    textarea {
+      width: 100%;
+      display: block;
+      margin-top: 8px;
+    }
+    blockquote {
+      margin: 12px 0;
+      border-left: 3px solid #77aa9d;
+      padding: 8px 14px;
+      background: #f6f9f6;
+      overflow-wrap: anywhere;
+      font-size: 14px;
+    }
+    label {
+      display: block;
+      margin: 9px 0;
+    }
+    dialog {
+      max-width: min(550px, 94%);
+    }
+    dialog::backdrop {
+      background: #123a3977;
+    }
+    .badge {
+      background: #e0f3e7;
+      padding: 4px 8px;
+      border-radius: 5px;
+      font-size: 12px;
+      color: #145b4e;
+      float: right;
+    }
+    footer {
+      margin: 25px 0;
+      color: #526a64;
+      font-size: 13px;
+    }
+    #msg {
+      color: #983a12;
+    }
+    #report {
+      overflow-wrap: anywhere;
+    }
+    .review {
+      display: grid;
+      grid-template-columns: 1.55fr 1fr;
+      gap: 20px;
+      margin-top: 20px;
+    }
+    aside {
+      align-self: start;
+    }
+    input[type="checkbox"] {
+      accent-color: #07675c;
+    }
+    hr {
+      border: 0;
+      border-top: 1px solid #dde5e0;
+      margin: 20px 0;
+    }
+    @media (max-width: 760px) {
+      .grid,
+      .review {
+        grid-template-columns: 1fr;
+      }
+      .hero svg {
+        opacity: 0.32;
+        width: 90%;
+      }
+      .hero {
+        padding: 30px 22px;
+      }
+      header {
+        height: 74px;
+      }
+      .box {
+        padding: 16px;
+      }
+      header small {
+        display: none;
+      }
+      .badge {
+        float: none;
+        display: block;
+        width: fit-content;
+        margin-top: 5px;
+      }
+    }
+    @media print {
+      button,
+      header,
+      footer,
+      textarea,
+      select {
+        display: none;
+      }
+      body {
+        background: white;
+      }
+      .review {
+        display: block;
+      }
+      details,
+      .box {
+        break-inside: avoid;
+      }
+      * {
+        overflow: visible;
+      }
+    }
+    .auto {
+      background: #edf5ee;
+      padding: 12px;
+      border-radius: 8px;
+      font-size: 14px;
+      margin-bottom: 12px;
+    }
+    .item {
+      display: flow-root;
+    }
+    .box details {
+      overflow-wrap: anywhere;
+    }
+    @media print {
+      .box {
+        break-inside: auto;
+      }
+    }
+    .chip {
+      display: inline-block;
+      background: #e4f2ee;
+      color: #16524b;
+      border-radius: 6px;
+      padding: 4px 7px;
+      margin: 3px 0;
+      font-size: 13px;
+    }
+    #brief {
+      display: none;
+    }
+    @media print {
+      body:has(#brief) main {
+        display: none;
+      }
+      #brief {
+        display: block;
+        font: 10pt/1.35 Arial;
+      }
+      #brief section {
+        break-inside: avoid;
+        margin: 12px 0;
+      }
+      #brief .auto,
+      #brief blockquote {
+        font-size: 9pt;
+        padding: 4px;
+        margin: 4px 0;
+      }
+      #brief h2 {
+        overflow-wrap: anywhere;
+      }
+    }
+  </style>
+  <header>
+    <strong class="logo"
+      ><svg width="35" height="35" viewBox="0 0 36 36">
+        <rect width="36" height="36" rx="9" fill="#075a52" />
+        <path
+          d="M7 25V11L18 23L29 11V25M7 17L18 29L29 17"
+          stroke="#bcf0b5"
+          stroke-width="2"
+          fill="none"
+        /></svg
+      >MENA</strong
+    >
+    <div>
+      <small>Research preview &nbsp; / &nbsp; 03</small> &nbsp;
+      <button id="guide">How it works ↗</button>
+    </div>
+  </header>
+  <main>
+    <div id="home">
+      <div class="hero">
+        <svg
+          id="map"
+          viewBox="0 0 520 320"
+          preserveAspectRatio="xMidYMid slice"
+          aria-hidden="true"
+        ></svg>
+        <section>
+          <div class="tag">Metaheuristic Evidence and Novelty Assessment</div>
+          <h1>Review the evidence<br />behind an optimizer.</h1>
+          <p>
+            Identify the paper’s contribution, check the evidence and assess
+            novelty where it applies.
+          </p>
+        </section>
+      </div>
+      <div class="grid">
+        <div class="box">
+          <div class="drop" id="drop">
+            <svg
+              width="45"
+              height="45"
+              viewBox="0 0 44 44"
+              fill="none"
+              stroke="#076858"
+              stroke-width="1.7"
+            >
+              <rect
+                width="44"
+                height="44"
+                fill="#deefe5"
+                stroke="none"
+                rx="13"
+              />
+              <path d="M22 28V11m-7 7 7-7 7 7M11 25v8h22v-8" />
+            </svg>
+            <h2>Drop your paper here</h2>
+            <small>Text-based PDF · Up to 25 MB · 150 pages</small
+            ><input type="file" id="file" accept=".pdf" hidden /><button
+              class="primary"
+              id="pick"
+            >
+              Analyze PDF
+            </button>
+            <div id="msg" role="status"></div>
+          </div>
+          <div class="row pad">
+            <button id="sample" class="link">Try a sample paper →</button
+            ><button class="link" id="demo">Explore the RIME example →</button>
+          </div>
+        </div>
+        <div class="box">
+          <div class="tag">Assessment framework</div>
+          <h3>Seven evidence criteria</h3>
+          <div id="list"></div>
+        </div>
+      </div>
+    </div>
+    <div id="report" hidden></div>
+    <footer>
+      Research preview · Local rule-based screening · Reviewer confirmation
+      required · No manuscript storage
+    </footer>
+  </main>
+  <dialog id="help">
+    <h2>How it works</h2>
+    <p>
+      Choose an English, text-based optimizer paper. PDF.js extracts text
+      locally. Local rules flag evidence, possible negation, and missing
+      details. Operator names and family matches can come from related work.
+      Inspect each passage in the original document. Scans, formulas and complex
+      tables may be missed.
+    </p>
+    <p>
+      Enter the optimizer and reference class. Select ratings only when
+      justified, document your reasoning and confirm any additional claim
+      requirements. The decision rules mirror the supplied MENA assessment
+      companion. They do not prove equivalence, reproduce experiments or
+      establish priority.
+    </p>
+    <p>
+      Export your report before closing or resetting the page. The example uses
+      archived reviewer decisions. An optional draft is available only when an
+      on-device browser model is already installed. No paper is sent to a remote
+      model.
+    </p>
+    <button class="primary" onclick="this.parentNode.close()">Close</button>
+  </dialog>
+  <script type="module" src="./app.js"></script>
+</html>

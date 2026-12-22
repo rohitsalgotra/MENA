@@ -1,0 +1,228 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1120" viewBox="0 0 1440 1120">
+<rect width="100%" height="100%" fill="#fff"/>
+<style>text{font-family:Arial,Helvetica,sans-serif;fill:#27313d;} .title{font-size:18px;font-weight:700;} .foot{font-size:11px;fill:#5c6975;} .tick{font-size:11px;fill:#5c6975;} .legend{font-size:12px;}</style>
+<text class="title" x="58" y="39">MENA P02 — BBOB convergence, dimension 10</text>
+<text class="foot" x="58" y="61">All 5 instances × 30 runs per arm (150 at start); all 8 functions. Solid=median, shade=IQR; 50%% support threshold.</text>
+<line x1="80.0" y1="105" x2="80.0" y2="260" stroke="#edf0f4" stroke-width="1"/>
+<text class="tick" x="80.0" y="276" text-anchor="middle">0k</text>
+<line x1="223.0" y1="105" x2="223.0" y2="260" stroke="#edf0f4" stroke-width="1"/>
+<text class="tick" x="223.0" y="276" text-anchor="middle">25k</text>
+<line x1="366.0" y1="105" x2="366.0" y2="260" stroke="#edf0f4" stroke-width="1"/>
+<text class="tick" x="366.0" y="276" text-anchor="middle">50k</text>
+<line x1="509.0" y1="105" x2="509.0" y2="260" stroke="#edf0f4" stroke-width="1"/>
+<text class="tick" x="509.0" y="276" text-anchor="middle">75k</text>
+<line x1="652.0" y1="105" x2="652.0" y2="260" stroke="#edf0f4" stroke-width="1"/>
+<text class="tick" x="652.0" y="276" text-anchor="middle">100k</text>
+<line x1="80" y1="260.0" x2="652" y2="260.0" stroke="#edf0f4" stroke-width="1"/>
+<text class="tick" x="75" y="264.0" text-anchor="end">-12.7</text>
+<line x1="80" y1="221.2" x2="652" y2="221.2" stroke="#edf0f4" stroke-width="1"/>
+<text class="tick" x="75" y="225.2" text-anchor="end">-8.8</text>
+<line x1="80" y1="182.5" x2="652" y2="182.5" stroke="#edf0f4" stroke-width="1"/>
+<text class="tick" x="75" y="186.5" text-anchor="end">-4.8</text>
+<line x1="80" y1="143.8" x2="652" y2="143.8" stroke="#edf0f4" stroke-width="1"/>
+<text class="tick" x="75" y="147.8" text-anchor="end">-0.9</text>
+<line x1="80" y1="105.0" x2="652" y2="105.0" stroke="#edf0f4" stroke-width="1"/>
+<text class="tick" x="75" y="109.0" text-anchor="end">3.1</text>
+<rect x="80" y="105" width="572" height="155" fill="none" stroke="#a4b0bd" stroke-width="1"/>
+<text x="80" y="92" font-weight="700" font-size="13">BBOB f1</text>
+<polygon points="80.01,113.38 85.73,132.69 91.45,156.25 97.17,180.94 102.89,205.19 108.61,234.23 108.61,239.72 102.89,215.89 97.17,189.87 91.45,162.55 85.73,136.70 80.01,115.82" fill="#1769aa" fill-opacity="0.12" stroke="none"/>
+<path d="M80.01 114.35H85.73V134.68H91.45V159.75H97.17V184.09H102.89V213.65H108.61V235.77" fill="none" stroke="#1769aa" stroke-width="2.0"/>
+<polygon points="80.01,113.38 85.73,139.66 91.45,179.55 97.17,220.02 97.17,234.03 91.45,190.72 85.73,149.29 80.01,115.82" fill="#db7b23" fill-opacity="0.12" stroke="none"/>
+<path d="M80.01 114.35H85.73V144.43H91.45V186.70H97.17V227.70" fill="none" stroke="#db7b23" stroke-width="2.0"/>
+<text class="foot" x="80" y="294">CMA_covariance: 1/150 at budget | diagonal_reference: 35/150 at budget</text>
+<line x1="784.0" y1="105" x2="784.0" y2="260" stroke="#edf0f4" stroke-width="1"/>
+<text class="tick" x="784.0" y="276" text-anchor="middle">0k</text>
+<line x1="927.0" y1="105" x2="927.0" y2="260" stroke="#edf0f4" stroke-width="1"/>
+<text class="tick" x="927.0" y="276" text-anchor="middle">25k</text>
+<line x1="1070.0" y1="105" x2="1070.0" y2="260" stroke="#edf0f4" stroke-width="1"/>
+<text class="tick" x="1070.0" y="276" text-anchor="middle">50k</text>
+<line x1="1213.0" y1="105" x2="1213.0" y2="260" stroke="#edf0f4" stroke-width="1"/>
+<text class="tick" x="1213.0" y="276" text-anchor="middle">75k</text>
+<line x1="1356.0" y1="105" x2="1356.0" y2="260" stroke="#edf0f4" stroke-width="1"/>
+<text class="tick" x="1356.0" y="276" text-anchor="middle">100k</text>
+<line x1="784" y1="260.0" x2="1356" y2="260.0" stroke="#edf0f4" stroke-width="1"/>
+<text class="tick" x="779" y="264.0" text-anchor="end">-12.7</text>
+<line x1="784" y1="221.2" x2="1356" y2="221.2" stroke="#edf0f4" stroke-width="1"/>
+<text class="tick" x="779" y="225.2" text-anchor="end">-8.7</text>
+<line x1="784" y1="182.5" x2="1356" y2="182.5" stroke="#edf0f4" stroke-width="1"/>
+<text class="tick" x="779" y="186.5" text-anchor="end">-4.7</text>
+<line x1="784" y1="143.8" x2="1356" y2="143.8" stroke="#edf0f4" stroke-width="1"/>
+<text class="tick" x="779" y="147.8" text-anchor="end">-0.7</text>
+<line x1="784" y1="105.0" x2="1356" y2="105.0" stroke="#edf0f4" stroke-width="1"/>
+<text class="tick" x="779" y="109.0" text-anchor="end">3.2</text>
+<rect x="784" y="105" width="572" height="155" fill="none" stroke="#a4b0bd" stroke-width="1"/>
+<text x="784" y="92" font-weight="700" font-size="13">BBOB f5</text>
+<polygon points="784.01,113.38 789.73,129.48 795.45,153.04 801.17,179.27 806.89,203.74 812.61,233.64 812.61,236.45 806.89,214.26 801.17,184.67 795.45,159.91 789.73,133.08 784.01,114.72" fill="#1769aa" fill-opacity="0.12" stroke="none"/>
+<path d="M784.01 114.04H789.73V131.13H795.45V156.58H801.17V182.24H806.89V207.23H812.61V235.22" fill="none" stroke="#1769aa" stroke-width="2.0"/>
+<polygon points="784.01,113.38 789.73,140.94 795.45,180.69 801.17,220.67 801.17,232.41 795.45,188.78 789.73,146.19 784.01,114.72" fill="#db7b23" fill-opacity="0.12" stroke="none"/>
+<path d="M784.01 114.04H789.73V143.60H795.45V186.15H801.17V223.78" fill="none" stroke="#db7b23" stroke-width="2.0"/>
+<text class="foot" x="784" y="294">CMA_covariance: 10/150 at budget | diagonal_reference: 20/150 at budget</text>
+<line x1="80.0" y1="348" x2="80.0" y2="503" stroke="#edf0f4" stroke-width="1"/>
+<text class="tick" x="80.0" y="519" text-anchor="middle">0k</text>
+<line x1="223.0" y1="348" x2="223.0" y2="503" stroke="#edf0f4" stroke-width="1"/>
+<text class="tick" x="223.0" y="519" text-anchor="middle">25k</text>
+<line x1="366.0" y1="348" x2="366.0" y2="503" stroke="#edf0f4" stroke-width="1"/>
+<text class="tick" x="366.0" y="519" text-anchor="middle">50k</text>
+<line x1="509.0" y1="348" x2="509.0" y2="503" stroke="#edf0f4" stroke-width="1"/>
+<text class="tick" x="509.0" y="519" text-anchor="middle">75k</text>
+<line x1="652.0" y1="348" x2="652.0" y2="503" stroke="#edf0f4" stroke-width="1"/>
+<text class="tick" x="652.0" y="519" text-anchor="middle">100k</text>
+<line x1="80" y1="503.0" x2="652" y2="503.0" stroke="#edf0f4" stroke-width="1"/>
+<text class="tick" x="75" y="507.0" text-anchor="end">-10.8</text>
+<line x1="80" y1="464.2" x2="652" y2="464.2" stroke="#edf0f4" stroke-width="1"/>
+<text class="tick" x="75" y="468.2" text-anchor="end">-6.4</text>
+<line x1="80" y1="425.5" x2="652" y2="425.5" stroke="#edf0f4" stroke-width="1"/>
+<text class="tick" x="75" y="429.5" text-anchor="end">-2.1</text>
+<line x1="80" y1="386.8" x2="652" y2="386.8" stroke="#edf0f4" stroke-width="1"/>
+<text class="tick" x="75" y="390.8" text-anchor="end">2.3</text>
+<line x1="80" y1="348.0" x2="652" y2="348.0" stroke="#edf0f4" stroke-width="1"/>
+<text class="tick" x="75" y="352.0" text-anchor="end">6.6</text>
+<rect x="80" y="348" width="572" height="155" fill="none" stroke="#a4b0bd" stroke-width="1"/>
+<text x="80" y="335" font-weight="700" font-size="13">BBOB f8</text>
+<polygon points="80.01,356.38 85.73,383.57 91.45,397.70 97.17,399.33 102.89,400.65 108.61,403.12 114.33,407.59 120.05,411.98 125.77,429.84 131.49,448.80 137.21,470.35 142.93,493.94 142.93,496.02 137.21,495.30 131.49,456.15 125.77,437.18 120.05,422.46 114.33,410.13 108.61,404.68 102.89,401.92 97.17,400.16 91.45,398.65 85.73,389.00 80.01,360.32" fill="#1769aa" fill-opacity="0.12" stroke="none"/>
+<path d="M80.01 358.19H85.73V386.77H91.45V398.38H97.17V399.72H102.89V401.43H108.61V403.93H114.33V408.88H120.05V418.54H125.77V434.00H131.49V452.56H137.21V473.45H142.93V494.77" fill="none" stroke="#1769aa" stroke-width="2.0"/>
+<polygon points="80.01,356.38 85.73,388.83 91.45,398.93 97.17,399.38 102.89,399.74 108.61,400.01 114.33,400.32 120.05,400.53 125.77,400.74 131.49,400.98 137.21,401.26 142.93,401.59 148.65,402.02 154.37,402.46 160.09,402.54 165.81,403.10 171.53,403.52 177.25,403.98 182.97,404.87 188.69,405.09 194.41,406.11 200.13,406.50 205.85,406.90 211.57,408.20 217.29,408.20 223.01,409.49 228.73,409.90 234.45,410.03 240.17,411.43 245.89,411.62 251.61,411.66 257.33,412.70 263.05,413.22 268.77,413.22 274.49,413.58 280.21,414.78 285.93,414.91 291.65,414.91 297.37,415.27 303.09,416.49 308.81,416.58 314.53,416.58 320.25,416.67 325.97,417.53 331.69,418.37 337.41,418.38 343.13,418.38 348.85,418.54 354.57,419.41 360.29,420.21 366.00,420.32 371.72,420.32 377.44,420.34 383.16,420.64 383.16,421.26 377.44,421.18 371.72,421.16 366.00,421.16 360.29,421.13 354.57,420.79 348.85,419.55 343.13,419.28 337.41,419.28 331.69,419.24 325.97,418.85 320.25,417.69 314.53,417.45 308.81,417.45 303.09,417.38 297.37,416.31 291.65,415.67 285.93,415.67 280.21,415.62 274.49,414.53 268.77,413.98 263.05,413.98 257.33,413.79 251.61,412.50 245.89,412.39 240.17,412.31 234.45,410.86 228.73,410.80 223.01,410.66 217.29,409.14 211.57,409.11 205.85,408.26 200.13,407.44 194.41,407.24 188.69,405.84 182.97,405.80 177.25,404.59 171.53,404.33 165.81,403.57 160.09,402.92 154.37,402.83 148.65,402.30 142.93,401.88 137.21,401.54 131.49,401.23 125.77,400.96 120.05,400.74 114.33,400.55 108.61,400.21 102.89,399.94 97.17,399.58 91.45,399.22 85.73,394.44 80.01,360.32" fill="#db7b23" fill-opacity="0.12" stroke="none"/>
+<path d="M80.01 358.19H85.73V391.89H91.45V399.12H97.17V399.49H102.89V399.85H108.61V400.12H114.33V400.44H120.05V400.64H125.77V400.85H131.49V401.11H137.21V401.38H142.93V401.74H148.65V402.16H154.37V402.66H160.09V402.70H165.81V403.34H171.53V404.02H177.25V404.20H182.97V405.36H188.69V405.45H194.41V406.79H200.13V406.98H205.85V407.45H211.57V408.66H217.29V408.67H223.01V410.23H228.73V410.41H234.45V410.46H240.17V411.97H245.89V412.04H251.61V412.06H257.33V413.40H263.05V413.68H268.77V413.68H274.49V413.95H280.21V415.30H285.93V415.35H291.65V415.35H297.37V415.67H303.09V416.97H308.81V417.05H314.53V417.05H320.25V417.19H325.97V418.36H331.69V418.82H337.41V418.85H343.13V418.85H348.85V419.04H354.57V420.19H360.29V420.74H366.00V420.79H371.72V420.79H377.44V420.82H383.16V421.03" fill="none" stroke="#db7b23" stroke-width="2.0"/>
+<text class="foot" x="80" y="537">CMA_covariance: 1/150 at budget | diagonal_reference: 1/150 at budget</text>
+<line x1="784.0" y1="348" x2="784.0" y2="503" stroke="#edf0f4" stroke-width="1"/>
+<text class="tick" x="784.0" y="519" text-anchor="middle">0k</text>
+<line x1="927.0" y1="348" x2="927.0" y2="503" stroke="#edf0f4" stroke-width="1"/>
+<text class="tick" x="927.0" y="519" text-anchor="middle">25k</text>
+<line x1="1070.0" y1="348" x2="1070.0" y2="503" stroke="#edf0f4" stroke-width="1"/>
+<text class="tick" x="1070.0" y="519" text-anchor="middle">50k</text>
+<line x1="1213.0" y1="348" x2="1213.0" y2="503" stroke="#edf0f4" stroke-width="1"/>
+<text class="tick" x="1213.0" y="519" text-anchor="middle">75k</text>
+<line x1="1356.0" y1="348" x2="1356.0" y2="503" stroke="#edf0f4" stroke-width="1"/>
+<text class="tick" x="1356.0" y="519" text-anchor="middle">100k</text>
+<line x1="784" y1="503.0" x2="1356" y2="503.0" stroke="#edf0f4" stroke-width="1"/>
+<text class="tick" x="779" y="507.0" text-anchor="end">-10.8</text>
+<line x1="784" y1="464.2" x2="1356" y2="464.2" stroke="#edf0f4" stroke-width="1"/>
+<text class="tick" x="779" y="468.2" text-anchor="end">-6.0</text>
+<line x1="784" y1="425.5" x2="1356" y2="425.5" stroke="#edf0f4" stroke-width="1"/>
+<text class="tick" x="779" y="429.5" text-anchor="end">-1.2</text>
+<line x1="784" y1="386.8" x2="1356" y2="386.8" stroke="#edf0f4" stroke-width="1"/>
+<text class="tick" x="779" y="390.8" text-anchor="end">3.7</text>
+<line x1="784" y1="348.0" x2="1356" y2="348.0" stroke="#edf0f4" stroke-width="1"/>
+<text class="tick" x="779" y="352.0" text-anchor="end">8.5</text>
+<rect x="784" y="348" width="572" height="155" fill="none" stroke="#a4b0bd" stroke-width="1"/>
+<text x="784" y="335" font-weight="700" font-size="13">BBOB f10</text>
+<polygon points="784.01,356.38 789.73,379.26 795.45,387.34 801.17,395.80 806.89,401.06 812.61,404.76 818.33,407.35 824.05,409.66 829.77,418.71 835.49,425.96 835.49,481.03 829.77,487.79 824.05,472.42 818.33,456.61 812.61,433.68 806.89,413.23 801.17,403.37 795.45,393.47 789.73,383.20 784.01,362.09" fill="#1769aa" fill-opacity="0.12" stroke="none"/>
+<path d="M784.01 358.97H789.73V381.09H795.45V390.45H801.17V400.20H806.89V406.13H812.61V410.75H818.33V425.60H824.05V449.27H829.77V463.63H835.49V457.17" fill="none" stroke="#1769aa" stroke-width="2.0"/>
+<polygon points="784.01,356.38 789.73,378.23 795.45,381.18 801.17,382.81 806.89,383.81 812.61,384.66 818.33,385.04 824.05,385.45 829.77,385.76 835.49,386.14 841.21,386.55 846.93,386.92 852.65,387.08 858.37,387.39 864.09,387.66 869.81,387.84 875.53,388.03 881.25,388.25 886.97,388.45 892.69,388.59 898.41,388.74 904.13,388.91 909.85,389.14 915.57,389.33 921.29,389.65 927.01,389.73 932.73,389.91 938.45,390.20 944.17,390.25 949.89,390.47 955.61,390.74 961.33,390.82 967.05,390.93 972.77,391.09 978.49,391.09 984.21,391.10 989.93,391.45 995.65,391.45 1001.37,391.48 1007.09,391.58 1012.81,391.81 1018.53,391.82 1024.25,392.26 1029.97,392.27 1035.69,392.34 1041.41,392.42 1047.13,392.46 1052.85,392.53 1058.57,392.62 1064.29,392.68 1070.00,392.68 1075.72,393.01 1081.44,393.01 1087.16,393.16 1092.88,393.26 1098.60,393.44 1104.32,393.46 1110.04,393.49 1115.76,393.58 1121.48,393.70 1127.20,393.72 1132.92,393.80 1138.64,393.84 1144.36,394.08 1150.08,394.30 1155.80,394.32 1161.52,394.36 1167.24,394.41 1172.96,394.41 1178.68,394.61 1184.40,394.61 1190.12,394.63 1195.84,394.65 1201.56,394.65 1207.28,394.68 1213.00,394.77 1218.72,394.83 1224.44,394.84 1230.16,394.86 1235.88,394.88 1241.60,394.92 1247.32,394.92 1253.04,395.00 1258.76,395.01 1264.48,395.10 1270.20,395.14 1275.92,395.11 1281.64,395.32 1287.36,395.66 1293.08,396.54 1293.08,401.07 1287.36,400.81 1281.64,400.66 1275.92,400.45 1270.20,400.27 1264.48,400.27 1258.76,400.01 1253.04,399.82 1247.32,399.79 1241.60,399.58 1235.88,399.58 1230.16,399.39 1224.44,399.05 1218.72,399.51 1213.00,399.45 1207.28,398.79 1201.56,398.94 1195.84,398.79 1190.12,398.79 1184.40,398.79 1178.68,398.79 1172.96,398.76 1167.24,398.73 1161.52,398.73 1155.80,398.51 1150.08,398.27 1144.36,398.27 1138.64,398.22 1132.92,398.12 1127.20,398.01 1121.48,398.01 1115.76,398.01 1110.04,397.98 1104.32,397.98 1098.60,397.81 1092.88,397.81 1087.16,397.81 1081.44,397.81 1075.72,397.67 1070.00,397.67 1064.29,397.66 1058.57,397.66 1052.85,397.66 1047.13,397.64 1041.41,397.53 1035.69,397.53 1029.97,397.32 1024.25,397.32 1018.53,397.29 1012.81,396.93 1007.09,396.58 1001.37,396.57 995.65,396.55 989.93,396.40 984.21,396.31 978.49,396.30 972.77,396.30 967.05,396.15 961.33,396.15 955.61,396.06 949.89,396.01 944.17,395.78 938.45,395.76 932.73,395.64 927.01,395.30 921.29,395.30 915.57,395.19 909.85,394.81 904.13,394.76 898.41,394.31 892.69,394.01 886.97,393.75 881.25,393.52 875.53,393.33 869.81,393.16 864.09,392.86 858.37,392.62 852.65,392.33 846.93,391.89 841.21,391.44 835.49,391.21 829.77,391.01 824.05,390.27 818.33,389.66 812.61,388.91 806.89,388.26 801.17,387.10 795.45,385.71 789.73,381.17 784.01,362.09" fill="#db7b23" fill-opacity="0.12" stroke="none"/>
+<path d="M784.01 358.97H789.73V379.83H795.45V383.17H801.17V384.38H806.89V385.21H812.61V386.42H818.33V387.29H824.05V387.94H829.77V388.53H835.49V388.84H841.21V389.38H846.93V389.71H852.65V390.10H858.37V390.45H864.09V390.52H869.81V390.75H875.53V390.82H881.25V391.03H886.97V391.09H892.69V391.49H898.41V391.63H904.13V391.83H909.85V391.95H915.57V392.13H921.29V392.14H927.01V392.29H932.73V392.50H938.45V392.68H944.17V392.83H949.89V392.91H955.61V393.12H961.33V393.24H967.05V393.41H972.77V393.52H978.49V393.63H984.21V393.71H989.93V393.89H995.65V393.93H1001.37V393.99H1007.09V394.12H1012.81V394.34H1018.53V394.54H1024.25V394.62H1029.97V394.64H1035.69V394.64H1041.41V394.86H1047.13V394.92H1052.85V395.17H1058.57V395.17H1064.29V395.23H1070.00V395.25H1075.72V395.43H1081.44V395.65H1087.16V395.77H1092.88V395.84H1098.60V395.89H1104.32V395.96H1110.04V395.96H1115.76V396.18H1121.48V396.18H1127.20V396.23H1132.92V396.23H1138.64V396.23H1144.36V396.29H1150.08V396.38H1155.80V396.57H1161.52V396.58H1167.24V396.58H1172.96V396.58H1178.68V396.58H1184.40V396.59H1190.12V396.62H1195.84V396.63H1201.56V397.01H1207.28V397.02H1213.00V396.93H1218.72V397.06H1224.44V397.06H1230.16V397.06H1235.88V397.02H1241.60V397.02H1247.32V397.11H1253.04V397.32H1258.76V397.57H1264.48V397.64H1270.20V397.76H1275.92V397.81H1281.64V398.05H1287.36V398.08H1293.08V398.39" fill="none" stroke="#db7b23" stroke-width="2.0"/>
+<text class="foot" x="784" y="537">CMA_covariance: 1/150 at budget | diagonal_reference: 1/150 at budget</text>
+<line x1="80.0" y1="591" x2="80.0" y2="746" stroke="#edf0f4" stroke-width="1"/>
+<text class="tick" x="80.0" y="762" text-anchor="middle">0k</text>
+<line x1="223.0" y1="591" x2="223.0" y2="746" stroke="#edf0f4" stroke-width="1"/>
+<text class="tick" x="223.0" y="762" text-anchor="middle">25k</text>
+<line x1="366.0" y1="591" x2="366.0" y2="746" stroke="#edf0f4" stroke-width="1"/>
+<text class="tick" x="366.0" y="762" text-anchor="middle">50k</text>
+<line x1="509.0" y1="591" x2="509.0" y2="746" stroke="#edf0f4" stroke-width="1"/>
+<text class="tick" x="509.0" y="762" text-anchor="middle">75k</text>
+<line x1="652.0" y1="591" x2="652.0" y2="746" stroke="#edf0f4" stroke-width="1"/>
+<text class="tick" x="652.0" y="762" text-anchor="middle">100k</text>
+<line x1="80" y1="746.0" x2="652" y2="746.0" stroke="#edf0f4" stroke-width="1"/>
+<text class="tick" x="75" y="750.0" text-anchor="end">0.5</text>
+<line x1="80" y1="707.2" x2="652" y2="707.2" stroke="#edf0f4" stroke-width="1"/>
+<text class="tick" x="75" y="711.2" text-anchor="end">1.2</text>
+<line x1="80" y1="668.5" x2="652" y2="668.5" stroke="#edf0f4" stroke-width="1"/>
+<text class="tick" x="75" y="672.5" text-anchor="end">1.9</text>
+<line x1="80" y1="629.8" x2="652" y2="629.8" stroke="#edf0f4" stroke-width="1"/>
+<text class="tick" x="75" y="633.8" text-anchor="end">2.6</text>
+<line x1="80" y1="591.0" x2="652" y2="591.0" stroke="#edf0f4" stroke-width="1"/>
+<text class="tick" x="75" y="595.0" text-anchor="end">3.2</text>
+<rect x="80" y="591" width="572" height="155" fill="none" stroke="#a4b0bd" stroke-width="1"/>
+<text x="80" y="578" font-weight="700" font-size="13">BBOB f15</text>
+<polygon points="80.01,599.38 85.73,667.39 91.45,677.26 97.17,682.88 102.89,698.51 108.61,719.29 114.33,722.20 120.05,722.20 125.77,722.20 125.77,739.02 120.05,739.02 114.33,739.02 108.61,739.02 102.89,731.18 97.17,701.67 91.45,683.39 85.73,673.27 80.01,619.27" fill="#1769aa" fill-opacity="0.12" stroke="none"/>
+<path d="M80.01 610.39H85.73V670.49H91.45V679.80H97.17V687.56H102.89V720.70H108.61V729.18H114.33V731.43H120.05V733.58H125.77V733.60" fill="none" stroke="#1769aa" stroke-width="2.0"/>
+<polygon points="80.01,599.38 85.73,672.20 91.45,679.76 97.17,690.96 102.89,718.55 108.61,725.18 114.33,725.44 120.05,725.20 120.05,739.02 114.33,739.02 108.61,739.02 102.89,738.73 97.17,729.88 91.45,686.91 85.73,677.45 80.01,619.27" fill="#db7b23" fill-opacity="0.12" stroke="none"/>
+<path d="M80.01 610.39H85.73V674.26H91.45V682.42H97.17V712.74H102.89V730.12H108.61V733.60H114.33V733.60H120.05V733.60" fill="none" stroke="#db7b23" stroke-width="2.0"/>
+<text class="foot" x="80" y="780">CMA_covariance: 9/150 at budget | diagonal_reference: 1/150 at budget</text>
+<line x1="784.0" y1="591" x2="784.0" y2="746" stroke="#edf0f4" stroke-width="1"/>
+<text class="tick" x="784.0" y="762" text-anchor="middle">0k</text>
+<line x1="927.0" y1="591" x2="927.0" y2="746" stroke="#edf0f4" stroke-width="1"/>
+<text class="tick" x="927.0" y="762" text-anchor="middle">25k</text>
+<line x1="1070.0" y1="591" x2="1070.0" y2="746" stroke="#edf0f4" stroke-width="1"/>
+<text class="tick" x="1070.0" y="762" text-anchor="middle">50k</text>
+<line x1="1213.0" y1="591" x2="1213.0" y2="746" stroke="#edf0f4" stroke-width="1"/>
+<text class="tick" x="1213.0" y="762" text-anchor="middle">75k</text>
+<line x1="1356.0" y1="591" x2="1356.0" y2="746" stroke="#edf0f4" stroke-width="1"/>
+<text class="tick" x="1356.0" y="762" text-anchor="middle">100k</text>
+<line x1="784" y1="746.0" x2="1356" y2="746.0" stroke="#edf0f4" stroke-width="1"/>
+<text class="tick" x="779" y="750.0" text-anchor="end">-0.3</text>
+<line x1="784" y1="707.2" x2="1356" y2="707.2" stroke="#edf0f4" stroke-width="1"/>
+<text class="tick" x="779" y="711.2" text-anchor="end">1.2</text>
+<line x1="784" y1="668.5" x2="1356" y2="668.5" stroke="#edf0f4" stroke-width="1"/>
+<text class="tick" x="779" y="672.5" text-anchor="end">2.6</text>
+<line x1="784" y1="629.8" x2="1356" y2="629.8" stroke="#edf0f4" stroke-width="1"/>
+<text class="tick" x="779" y="633.8" text-anchor="end">4.1</text>
+<line x1="784" y1="591.0" x2="1356" y2="591.0" stroke="#edf0f4" stroke-width="1"/>
+<text class="tick" x="779" y="595.0" text-anchor="end">5.5</text>
+<rect x="784" y="591" width="572" height="155" fill="none" stroke="#a4b0bd" stroke-width="1"/>
+<text x="784" y="578" font-weight="700" font-size="13">BBOB f20</text>
+<polygon points="784.01,599.38 789.73,725.06 795.45,727.36 801.17,729.95 806.89,732.90 812.61,733.59 818.33,733.59 824.05,733.74 824.05,738.12 818.33,738.07 812.61,738.05 806.89,737.15 801.17,733.98 795.45,728.95 789.73,727.09 784.01,611.70" fill="#1769aa" fill-opacity="0.12" stroke="none"/>
+<path d="M784.01 605.19H789.73V726.13H795.45V728.11H801.17V731.80H806.89V734.78H812.61V735.44H818.33V735.45H824.05V735.97" fill="none" stroke="#1769aa" stroke-width="2.0"/>
+<polygon points="784.01,599.38 789.73,726.48 795.45,729.86 801.17,732.85 806.89,732.89 812.61,733.27 812.61,736.71 806.89,736.71 801.17,736.68 795.45,733.08 789.73,727.58 784.01,611.70" fill="#db7b23" fill-opacity="0.12" stroke="none"/>
+<path d="M784.01 605.19H789.73V727.00H795.45V731.29H801.17V734.46H806.89V734.78H812.61V734.94" fill="none" stroke="#db7b23" stroke-width="2.0"/>
+<text class="foot" x="784" y="780">CMA_covariance: 3/150 at budget | diagonal_reference: 7/150 at budget</text>
+<line x1="80.0" y1="834" x2="80.0" y2="989" stroke="#edf0f4" stroke-width="1"/>
+<text class="tick" x="80.0" y="1005" text-anchor="middle">0k</text>
+<line x1="223.0" y1="834" x2="223.0" y2="989" stroke="#edf0f4" stroke-width="1"/>
+<text class="tick" x="223.0" y="1005" text-anchor="middle">25k</text>
+<line x1="366.0" y1="834" x2="366.0" y2="989" stroke="#edf0f4" stroke-width="1"/>
+<text class="tick" x="366.0" y="1005" text-anchor="middle">50k</text>
+<line x1="509.0" y1="834" x2="509.0" y2="989" stroke="#edf0f4" stroke-width="1"/>
+<text class="tick" x="509.0" y="1005" text-anchor="middle">75k</text>
+<line x1="652.0" y1="834" x2="652.0" y2="989" stroke="#edf0f4" stroke-width="1"/>
+<text class="tick" x="652.0" y="1005" text-anchor="middle">100k</text>
+<line x1="80" y1="989.0" x2="652" y2="989.0" stroke="#edf0f4" stroke-width="1"/>
+<text class="tick" x="75" y="993.0" text-anchor="end">0.0</text>
+<line x1="80" y1="950.2" x2="652" y2="950.2" stroke="#edf0f4" stroke-width="1"/>
+<text class="tick" x="75" y="954.2" text-anchor="end">0.5</text>
+<line x1="80" y1="911.5" x2="652" y2="911.5" stroke="#edf0f4" stroke-width="1"/>
+<text class="tick" x="75" y="915.5" text-anchor="end">1.0</text>
+<line x1="80" y1="872.8" x2="652" y2="872.8" stroke="#edf0f4" stroke-width="1"/>
+<text class="tick" x="75" y="876.8" text-anchor="end">1.5</text>
+<line x1="80" y1="834.0" x2="652" y2="834.0" stroke="#edf0f4" stroke-width="1"/>
+<text class="tick" x="75" y="838.0" text-anchor="end">2.0</text>
+<rect x="80" y="834" width="572" height="155" fill="none" stroke="#a4b0bd" stroke-width="1"/>
+<text x="80" y="821" font-weight="700" font-size="13">BBOB f21</text>
+<polygon points="80.01,842.38 85.73,914.32 91.45,924.65 97.17,924.68 102.89,919.79 108.61,919.79 108.61,969.74 102.89,969.74 97.17,974.47 91.45,973.87 85.73,962.46 80.01,845.04" fill="#1769aa" fill-opacity="0.12" stroke="none"/>
+<path d="M80.01 843.25H85.73V938.12H91.45V959.23H97.17V959.25H102.89V955.39H108.61V953.21" fill="none" stroke="#1769aa" stroke-width="2.0"/>
+<polygon points="80.01,842.38 85.73,917.11 91.45,918.93 97.17,919.47 102.89,917.42 102.89,969.74 97.17,982.02 91.45,982.01 85.73,972.02 80.01,845.04" fill="#db7b23" fill-opacity="0.12" stroke="none"/>
+<path d="M80.01 843.25H85.73V949.57H91.45V959.23H97.17V959.25H102.89V946.45" fill="none" stroke="#db7b23" stroke-width="2.0"/>
+<text class="foot" x="80" y="1023">CMA_covariance: 14/150 at budget | diagonal_reference: 1/150 at budget</text>
+<line x1="784.0" y1="834" x2="784.0" y2="989" stroke="#edf0f4" stroke-width="1"/>
+<text class="tick" x="784.0" y="1005" text-anchor="middle">0k</text>
+<line x1="927.0" y1="834" x2="927.0" y2="989" stroke="#edf0f4" stroke-width="1"/>
+<text class="tick" x="927.0" y="1005" text-anchor="middle">25k</text>
+<line x1="1070.0" y1="834" x2="1070.0" y2="989" stroke="#edf0f4" stroke-width="1"/>
+<text class="tick" x="1070.0" y="1005" text-anchor="middle">50k</text>
+<line x1="1213.0" y1="834" x2="1213.0" y2="989" stroke="#edf0f4" stroke-width="1"/>
+<text class="tick" x="1213.0" y="1005" text-anchor="middle">75k</text>
+<line x1="1356.0" y1="834" x2="1356.0" y2="989" stroke="#edf0f4" stroke-width="1"/>
+<text class="tick" x="1356.0" y="1005" text-anchor="middle">100k</text>
+<line x1="784" y1="989.0" x2="1356" y2="989.0" stroke="#edf0f4" stroke-width="1"/>
+<text class="tick" x="779" y="993.0" text-anchor="end">1.0</text>
+<line x1="784" y1="950.2" x2="1356" y2="950.2" stroke="#edf0f4" stroke-width="1"/>
+<text class="tick" x="779" y="954.2" text-anchor="end">1.4</text>
+<line x1="784" y1="911.5" x2="1356" y2="911.5" stroke="#edf0f4" stroke-width="1"/>
+<text class="tick" x="779" y="915.5" text-anchor="end">1.9</text>
+<line x1="784" y1="872.8" x2="1356" y2="872.8" stroke="#edf0f4" stroke-width="1"/>
+<text class="tick" x="779" y="876.8" text-anchor="end">2.3</text>
+<line x1="784" y1="834.0" x2="1356" y2="834.0" stroke="#edf0f4" stroke-width="1"/>
+<text class="tick" x="779" y="838.0" text-anchor="end">2.7</text>
+<rect x="784" y="834" width="572" height="155" fill="none" stroke="#a4b0bd" stroke-width="1"/>
+<text x="784" y="821" font-weight="700" font-size="13">BBOB f24</text>
+<polygon points="784.01,842.38 789.73,909.83 795.45,923.64 801.17,927.74 806.89,929.83 812.61,931.28 818.33,932.36 824.05,934.79 829.77,936.03 835.49,938.51 841.21,939.28 846.93,941.77 852.65,947.10 858.37,948.97 864.09,949.10 869.81,955.59 869.81,980.54 864.09,980.03 858.37,980.04 852.65,978.86 846.93,977.08 841.21,976.89 835.49,974.04 829.77,962.45 824.05,952.12 818.33,944.91 812.61,939.79 806.89,938.96 801.17,936.11 795.45,931.19 789.73,920.45 784.01,855.42" fill="#1769aa" fill-opacity="0.12" stroke="none"/>
+<path d="M784.01 849.16H789.73V915.41H795.45V927.34H801.17V930.80H806.89V933.68H812.61V935.31H818.33V936.89H824.05V940.16H829.77V942.89H835.49V948.05H841.21V952.86H846.93V967.41H852.65V971.79H858.37V971.77H864.09V972.59H869.81V973.24" fill="none" stroke="#1769aa" stroke-width="2.0"/>
+<polygon points="784.01,842.38 789.73,917.26 795.45,925.37 801.17,927.76 806.89,929.93 812.61,932.07 818.33,932.99 824.05,934.36 829.77,934.99 835.49,935.50 841.21,936.53 846.93,938.57 852.65,939.21 858.37,941.57 864.09,943.49 869.81,944.02 875.53,965.44 881.25,967.85 886.97,969.32 892.69,969.82 898.41,970.86 904.13,970.88 909.85,971.28 909.85,979.81 904.13,979.52 898.41,980.32 892.69,979.85 886.97,980.45 881.25,980.56 875.53,980.00 869.81,979.46 864.09,978.86 858.37,977.33 852.65,976.75 846.93,975.72 841.21,973.89 835.49,968.49 829.77,965.21 824.05,952.12 818.33,946.00 812.61,941.28 806.89,937.44 801.17,936.05 795.45,933.25 789.73,926.13 784.01,855.42" fill="#db7b23" fill-opacity="0.12" stroke="none"/>
+<path d="M784.01 849.16H789.73V921.19H795.45V928.12H801.17V931.61H806.89V933.67H812.61V935.95H818.33V936.81H824.05V938.27H829.77V939.07H835.49V940.10H841.21V947.06H846.93V958.63H852.65V966.95H858.37V969.35H864.09V970.73H869.81V970.90H875.53V973.25H881.25V974.74H886.97V975.48H892.69V975.45H898.41V975.99H904.13V975.50H909.85V976.17" fill="none" stroke="#db7b23" stroke-width="2.0"/>
+<text class="foot" x="784" y="1023">CMA_covariance: 3/150 at budget | diagonal_reference: 1/150 at budget</text>
+<text class="foot" x="58" y="1092">x: true evaluation count. y (per panel): log10(max(regret, 1e-12)). CMA stopped runs are censored; plotted curves end when support falls below 50%.</text>
+<line x1="80" y1="1066" x2="107" y2="1066" stroke="#1769aa" stroke-width="4"/>
+<text class="legend" x="115" y="1071">P02_CMA_covariance</text>
+<line x1="500" y1="1066" x2="527" y2="1066" stroke="#db7b23" stroke-width="4"/>
+<text class="legend" x="535" y="1071">P02_diagonal_reference</text>
+</svg>

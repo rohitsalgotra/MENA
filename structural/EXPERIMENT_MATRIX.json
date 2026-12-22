@@ -1,0 +1,24 @@
+{
+  "protocol": "MENA-TEVC-targeted-reviewer-validation-v1.0-DRAFT",
+  "status": "design_only_not_yet_preregistered_or_run",
+  "immutable_baseline": {
+    "original_experiment_run_records": 377910,
+    "ares_control_run_records": 26400,
+    "ares_controls_count": 11,
+    "existing_structural_cases": 19,
+    "existing_stage2_dossiers": 6
+  },
+  "studies": [
+    {"id":"A","name":"Proof-certified positive and negative structural controls","case_ids":["Q01-Q19","L20","L21"],"new_optimizer_runs":0,"independent_proof_auditors":2,"test_seeds_per_case":100,"priority":"essential"},
+    {"id":"B","name":"Reference class sensitivity","existing_pairs":[["Q08","Q11"],["Q09","Q12"]],"new_case_ids":["R01","R02","R03","R04"],"new_optimizer_runs":0,"priority":"essential"},
+    {"id":"C","name":"Human assessor repeatability","human_raters_target":4,"human_raters_minimum":3,"structural_cases_per_rater":25,"stage2_cases_per_rater":6,"new_optimizer_runs":0,"priority":"essential"},
+    {"id":"D0","name":"Reuse original optimizer statistics and new ARES convergence/cost output","new_optimizer_runs":0,"priority":"essential"},
+    {"id":"D1","name":"Matched-policy full-vs-diagonal CMA confirmatory benchmark","conditional_on":"existing-run matched-horizon analysis insufficient to address reviewer CMA question","functions":[1,8,10,21],"dimensions":[10,20],"fresh_instances_per_function_dim":3,"paired_seeds_per_task":30,"algorithms":["full-covariance-CMA","diagonal-CMA"],"new_optimizer_runs_max":720,"evaluation_budget_by_dimension":{"10":100000,"20":200000},"priority":"conditional_not_automatically_authorized"}
+  ],
+  "analysis": {
+    "agreement_metrics":["exact_agreement","Krippendorff_alpha_nominal","Gwet_AC1_sensitivity","case_cluster_bootstrap_95CI"],
+    "structural_outcomes":["proof_keyed_accuracy","false_positive_N3_structural","appropriate_unknown_on_underdetermined","reference_class_transition_accuracy"],
+    "optimizer_metrics":["paired_log10_regret","run_IQR","run_SD","worst_case","target_success_fraction","checkpoint_AUC","censored_target_hitting_interval","actual_evaluations","wall_time"],
+    "rules":["Freeze all new design before outcomes","Do not change original Q01-Q19 or LLM Stage1 ratings","Do not infer global novelty from within-C distinction","Do not count identical control arms twice","Do not claim human raters until recruited and assessed"]
+  }
+}

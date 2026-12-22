@@ -1,0 +1,4 @@
+setting_a,setting_b,matched,identical_terminal_best_f
+B01_DE_full,B02_constituent_A,2400,2400
+B01_DE_full,P01_DE_full,2400,2400
+B02_constituent_B,P01_attraction_reference,2400,2400
