@@ -1,0 +1,17 @@
+case_id,criterion,cohort,provisional_key,n,matches,A_n,B_n,rating_counts
+S01,T1,unaided,Complete,6,6,2,4,Complete:6
+S01,T1,all,Complete,7,7,3,4,Complete:7
+S02,T1,unaided,Partial,6,4,4,2,Complete:2; Partial:4
+S02,T1,all,Partial,7,5,4,3,Complete:2; Partial:5
+S03,T4,unaided,Not assessed,6,5,2,4,Not assessed:5; Partial:1
+S03,T4,all,Not assessed,7,6,3,4,Not assessed:6; Partial:1
+S04,T4,unaided,Descriptive,6,5,4,2,Descriptive:5; Partial:1
+S04,T4,all,Descriptive,7,6,4,3,Descriptive:6; Partial:1
+S05,T5,unaided,Limited,6,4,2,4,Limited:4; Moderate:1; Strong:1
+S05,T5,all,Limited,7,5,3,4,Limited:5; Moderate:1; Strong:1
+S06,T5,unaided,Moderate,6,5,4,2,Limited:1; Moderate:5
+S06,T5,all,Moderate,7,6,4,3,Limited:1; Moderate:6
+S07,T6,unaided,Incomplete,6,6,2,4,Incomplete:6
+S07,T6,all,Incomplete,7,7,3,4,Incomplete:7
+S08,T6,unaided,Partial,6,6,4,2,Partial:6
+S08,T6,all,Partial,7,7,4,3,Partial:7

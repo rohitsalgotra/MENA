@@ -1,0 +1,94 @@
+{
+  "status": "PASS",
+  "scientific_scope": "run integrity, not evidence of mechanism novelty or inter-rater agreement",
+  "records_verified": 26400,
+  "paired_task_replications": 2400,
+  "validated_duplicate_groups": 2400,
+  "bbob_reference_problems": 80,
+  "nominal_function_evaluations": 3960000000,
+  "actual_function_evaluations": 3363766800,
+  "dimension_counts": {
+    "dimension_10": 13200,
+    "dimension_20": 13200
+  },
+  "settings": {
+    "B01_DE_F0": {
+      "runs": 2400,
+      "evaluations": 360000000,
+      "hits": 0,
+      "early_stops": 0
+    },
+    "B01_DE_full": {
+      "runs": 2400,
+      "evaluations": 360000000,
+      "hits": 569,
+      "early_stops": 0
+    },
+    "B02_constituent_A": {
+      "runs": 2400,
+      "evaluations": 360000000,
+      "hits": 569,
+      "early_stops": 0
+    },
+    "B02_constituent_B": {
+      "runs": 2400,
+      "evaluations": 360000000,
+      "hits": 0,
+      "early_stops": 0
+    },
+    "B02_hybrid": {
+      "runs": 2400,
+      "evaluations": 360000000,
+      "hits": 0,
+      "early_stops": 0
+    },
+    "P01_DE_full": {
+      "runs": 2400,
+      "evaluations": 360000000,
+      "hits": 569,
+      "early_stops": 0
+    },
+    "P01_attraction_reference": {
+      "runs": 2400,
+      "evaluations": 360000000,
+      "hits": 0,
+      "early_stops": 0
+    },
+    "P02_CMA_covariance": {
+      "runs": 2400,
+      "evaluations": 32317920,
+      "hits": 1212,
+      "early_stops": 2400
+    },
+    "P02_diagonal_reference": {
+      "runs": 2400,
+      "evaluations": 91448880,
+      "hits": 624,
+      "early_stops": 2400
+    },
+    "P03_archive_memory": {
+      "runs": 2400,
+      "evaluations": 360000000,
+      "hits": 166,
+      "early_stops": 0
+    },
+    "P03_memoryless_reference": {
+      "runs": 2400,
+      "evaluations": 360000000,
+      "hits": 0,
+      "early_stops": 0
+    }
+  },
+  "manifest_sha256": "751e2c5a3711b62264e7bb1439db89ba3cd57ec48561c750af1da73969c87585",
+  "references_sha256": "5da2d363f0be9d3f6b1907f9bdde4fbce6b74b5412a05d24814a937e38dd2291",
+  "reference_metadata_sha256": "ad73eba6b3065e4ef383277de41c95df43d1654677f5cfb37be50f848e7874f4",
+  "runner_sha256": "5d07c3f4228678153645c1d3c61fce065e2b88cbb10cda2f0c734dc495d6c877",
+  "legacy_code_sha256": "667a4ff965fc2ae5635463650984723884ae2c78473cfd4d72182a16dc88d324",
+  "slurm_job_id": "21786976",
+  "notes": [
+    "Historical original results were not modified.",
+    "No optimizer executions or Slurm operations were performed.",
+    "CMA early stopping can reduce actual evaluations below nominal budget.",
+    "Novelty certificates and inter-rater reliability remain separate."
+  ]
+}

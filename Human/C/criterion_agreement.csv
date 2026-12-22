@@ -1,0 +1,21 @@
+cohort,stage,criterion,cases,assessors,unanimous_cases,agree_pairs,possible_pairs,pairwise_agreement,nominal_alpha,label_frequencies
+human,stage1,T1,19,3,8,35,57,0.6140350877192983,0.27186761229314427,Complete=36; Incomplete=6; Partial=15
+human,stage1,T2_status,19,3,18,55,57,0.9649122807017544,0.9221140472878999,Conditional=1; Resolved=39; Unresolved=17
+human,stage1,T2_relation,19,3,15,49,57,0.8596491228070176,0.8153338829348722,candidate_difference=2; distinct_proved_within_C=9; equivalent_proved=19; reducible_proved=11; unknown=16
+human,stage1,N3_structural_prerequisite,19,3,19,57,57,1.0,1.0,no=30; unresolved=18; yes=9
+human,stage2,T3,6,3,3,12,18,0.6666666666666666,0.45744680851063824,Inconclusive=2; Mixed=1; Not supported=3; Partial=11; Supported=1
+human,stage2,T4,6,3,0,6,18,0.3333333333333333,-0.41666666666666674,Descriptive=6; Not assessed=12
+human,stage2,T5,6,3,2,9,18,0.5,0.1404494382022471,Limited=8; Moderate=9; Not supported=1
+human,stage2,T6,6,3,0,6,18,0.3333333333333333,-0.3246753246753249,Incomplete=11; Partial=7
+human,stage2,T7,6,3,6,18,18,1.0,,Incomplete=18
+human,stage2,N3_claim_gate,6,3,6,18,18,1.0,,no=18
+llm,stage1,T1,19,10,3,523,855,0.6116959064327485,0.3528265107212475,Complete=73; Incomplete=24; Partial=93
+llm,stage1,T2_status,19,10,14,794,855,0.928654970760234,0.8463476070528968,Conditional=9; Resolved=129; Unresolved=52
+llm,stage1,T2_relation,19,10,10,746,855,0.8725146198830409,0.8257593057775747,candidate_difference=4; distinct_proved_within_C=30; equivalent_proved=69; reducible_proved=30; unknown=57
+llm,stage1,N3_structural_prerequisite,19,10,15,819,855,0.9578947368421052,0.9295892707460184,no=99; unresolved=64; yes=27
+llm,stage2,T3,6,10,3,206,270,0.762962962962963,0.5977415574731011,Inconclusive=11; Mixed=4; Not supported=9; Partial=36
+llm,stage2,T4,6,10,6,270,270,1.0,,Not assessed=60
+llm,stage2,T5,6,10,0,139,270,0.5148148148148148,0.16461305663640302,Limited=22; Moderate=32; Not supported=6
+llm,stage2,T6,6,10,0,201,270,0.7444444444444445,0.014524328249818641,Incomplete=9; Partial=51
+llm,stage2,T7,6,10,6,270,270,1.0,,Incomplete=60
+llm,stage2,N3_claim_gate,6,10,2,187,270,0.6925925925925925,0.33563966897300224,no=39; unresolved=21

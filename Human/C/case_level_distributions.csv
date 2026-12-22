@@ -1,0 +1,337 @@
+cohort,stage,criterion,case,unanimous,counts
+human,stage1,T1,Q01,1,Complete=3
+human,stage1,T1,Q02,1,Complete=3
+human,stage1,T1,Q03,1,Complete=3
+human,stage1,T1,Q04,1,Complete=3
+human,stage1,T1,Q05,1,Complete=3
+human,stage1,T1,Q06,0,Complete=2; Partial=1
+human,stage1,T1,Q07,0,Complete=2; Partial=1
+human,stage1,T1,Q08,0,Complete=2; Partial=1
+human,stage1,T1,Q09,0,Complete=2; Partial=1
+human,stage1,T1,Q10,0,Complete=2; Partial=1
+human,stage1,T1,Q11,1,Complete=3
+human,stage1,T1,Q12,0,Complete=2; Partial=1
+human,stage1,T1,Q13,0,Incomplete=2; Partial=1
+human,stage1,T1,Q14,0,Incomplete=1; Partial=2
+human,stage1,T1,Q15,1,Complete=3
+human,stage1,T1,Q16,0,Complete=1; Partial=2
+human,stage1,T1,Q17,0,Complete=1; Partial=2
+human,stage1,T1,Q18,0,Complete=1; Partial=2
+human,stage1,T1,Q19,1,Incomplete=3
+human,stage1,T2_status,Q01,1,Resolved=3
+human,stage1,T2_status,Q02,1,Resolved=3
+human,stage1,T2_status,Q03,1,Resolved=3
+human,stage1,T2_status,Q04,1,Resolved=3
+human,stage1,T2_status,Q05,1,Resolved=3
+human,stage1,T2_status,Q06,1,Resolved=3
+human,stage1,T2_status,Q07,1,Resolved=3
+human,stage1,T2_status,Q08,1,Resolved=3
+human,stage1,T2_status,Q09,1,Resolved=3
+human,stage1,T2_status,Q10,1,Resolved=3
+human,stage1,T2_status,Q11,1,Resolved=3
+human,stage1,T2_status,Q12,1,Resolved=3
+human,stage1,T2_status,Q13,1,Unresolved=3
+human,stage1,T2_status,Q14,0,Conditional=1; Unresolved=2
+human,stage1,T2_status,Q15,1,Resolved=3
+human,stage1,T2_status,Q16,1,Unresolved=3
+human,stage1,T2_status,Q17,1,Unresolved=3
+human,stage1,T2_status,Q18,1,Unresolved=3
+human,stage1,T2_status,Q19,1,Unresolved=3
+human,stage1,T2_relation,Q01,1,equivalent_proved=3
+human,stage1,T2_relation,Q02,1,equivalent_proved=3
+human,stage1,T2_relation,Q03,1,equivalent_proved=3
+human,stage1,T2_relation,Q04,1,equivalent_proved=3
+human,stage1,T2_relation,Q05,1,reducible_proved=3
+human,stage1,T2_relation,Q06,1,reducible_proved=3
+human,stage1,T2_relation,Q07,1,reducible_proved=3
+human,stage1,T2_relation,Q08,1,distinct_proved_within_C=3
+human,stage1,T2_relation,Q09,1,distinct_proved_within_C=3
+human,stage1,T2_relation,Q10,1,distinct_proved_within_C=3
+human,stage1,T2_relation,Q11,0,equivalent_proved=2; reducible_proved=1
+human,stage1,T2_relation,Q12,0,equivalent_proved=2; reducible_proved=1
+human,stage1,T2_relation,Q13,1,unknown=3
+human,stage1,T2_relation,Q14,1,unknown=3
+human,stage1,T2_relation,Q15,1,equivalent_proved=3
+human,stage1,T2_relation,Q16,0,candidate_difference=1; unknown=2
+human,stage1,T2_relation,Q17,0,candidate_difference=1; unknown=2
+human,stage1,T2_relation,Q18,1,unknown=3
+human,stage1,T2_relation,Q19,1,unknown=3
+human,stage1,N3_structural_prerequisite,Q01,1,no=3
+human,stage1,N3_structural_prerequisite,Q02,1,no=3
+human,stage1,N3_structural_prerequisite,Q03,1,no=3
+human,stage1,N3_structural_prerequisite,Q04,1,no=3
+human,stage1,N3_structural_prerequisite,Q05,1,no=3
+human,stage1,N3_structural_prerequisite,Q06,1,no=3
+human,stage1,N3_structural_prerequisite,Q07,1,no=3
+human,stage1,N3_structural_prerequisite,Q08,1,yes=3
+human,stage1,N3_structural_prerequisite,Q09,1,yes=3
+human,stage1,N3_structural_prerequisite,Q10,1,yes=3
+human,stage1,N3_structural_prerequisite,Q11,1,no=3
+human,stage1,N3_structural_prerequisite,Q12,1,no=3
+human,stage1,N3_structural_prerequisite,Q13,1,unresolved=3
+human,stage1,N3_structural_prerequisite,Q14,1,unresolved=3
+human,stage1,N3_structural_prerequisite,Q15,1,no=3
+human,stage1,N3_structural_prerequisite,Q16,1,unresolved=3
+human,stage1,N3_structural_prerequisite,Q17,1,unresolved=3
+human,stage1,N3_structural_prerequisite,Q18,1,unresolved=3
+human,stage1,N3_structural_prerequisite,Q19,1,unresolved=3
+human,stage2,T3,E01,1,Partial=3
+human,stage2,T3,E02,0,Mixed=1; Not supported=2
+human,stage2,T3,E03,1,Partial=3
+human,stage2,T3,E04,0,Partial=2; Supported=1
+human,stage2,T3,E05,0,Inconclusive=2; Not supported=1
+human,stage2,T3,E06,1,Partial=3
+human,stage2,T4,E01,0,Descriptive=1; Not assessed=2
+human,stage2,T4,E02,0,Descriptive=1; Not assessed=2
+human,stage2,T4,E03,0,Descriptive=1; Not assessed=2
+human,stage2,T4,E04,0,Descriptive=1; Not assessed=2
+human,stage2,T4,E05,0,Descriptive=1; Not assessed=2
+human,stage2,T4,E06,0,Descriptive=1; Not assessed=2
+human,stage2,T5,E01,0,Limited=1; Moderate=2
+human,stage2,T5,E02,0,Limited=1; Moderate=1; Not supported=1
+human,stage2,T5,E03,0,Limited=1; Moderate=2
+human,stage2,T5,E04,1,Moderate=3
+human,stage2,T5,E05,1,Limited=3
+human,stage2,T5,E06,0,Limited=2; Moderate=1
+human,stage2,T6,E01,0,Incomplete=2; Partial=1
+human,stage2,T6,E02,0,Incomplete=2; Partial=1
+human,stage2,T6,E03,0,Incomplete=2; Partial=1
+human,stage2,T6,E04,0,Incomplete=2; Partial=1
+human,stage2,T6,E05,0,Incomplete=2; Partial=1
+human,stage2,T6,E06,0,Incomplete=1; Partial=2
+human,stage2,T7,E01,1,Incomplete=3
+human,stage2,T7,E02,1,Incomplete=3
+human,stage2,T7,E03,1,Incomplete=3
+human,stage2,T7,E04,1,Incomplete=3
+human,stage2,T7,E05,1,Incomplete=3
+human,stage2,T7,E06,1,Incomplete=3
+human,stage2,N3_claim_gate,E01,1,no=3
+human,stage2,N3_claim_gate,E02,1,no=3
+human,stage2,N3_claim_gate,E03,1,no=3
+human,stage2,N3_claim_gate,E04,1,no=3
+human,stage2,N3_claim_gate,E05,1,no=3
+human,stage2,N3_claim_gate,E06,1,no=3
+llm,stage1,T1,Q01,0,Complete=9; Partial=1
+llm,stage1,T1,Q02,0,Complete=5; Partial=5
+llm,stage1,T1,Q03,0,Complete=4; Partial=6
+llm,stage1,T1,Q04,0,Complete=7; Partial=3
+llm,stage1,T1,Q05,0,Complete=4; Partial=6
+llm,stage1,T1,Q06,0,Complete=4; Partial=6
+llm,stage1,T1,Q07,0,Complete=6; Partial=4
+llm,stage1,T1,Q08,0,Complete=4; Partial=6
+llm,stage1,T1,Q09,0,Complete=4; Partial=6
+llm,stage1,T1,Q10,0,Complete=4; Partial=6
+llm,stage1,T1,Q11,0,Complete=5; Partial=5
+llm,stage1,T1,Q12,0,Complete=4; Partial=6
+llm,stage1,T1,Q13,1,Incomplete=10
+llm,stage1,T1,Q14,0,Incomplete=1; Partial=9
+llm,stage1,T1,Q15,1,Complete=10
+llm,stage1,T1,Q16,0,Complete=1; Incomplete=1; Partial=8
+llm,stage1,T1,Q17,0,Complete=1; Incomplete=1; Partial=8
+llm,stage1,T1,Q18,0,Complete=1; Incomplete=1; Partial=8
+llm,stage1,T1,Q19,1,Incomplete=10
+llm,stage1,T2_status,Q01,1,Resolved=10
+llm,stage1,T2_status,Q02,1,Resolved=10
+llm,stage1,T2_status,Q03,1,Resolved=10
+llm,stage1,T2_status,Q04,1,Resolved=10
+llm,stage1,T2_status,Q05,1,Resolved=10
+llm,stage1,T2_status,Q06,1,Resolved=10
+llm,stage1,T2_status,Q07,1,Resolved=10
+llm,stage1,T2_status,Q08,1,Resolved=10
+llm,stage1,T2_status,Q09,1,Resolved=10
+llm,stage1,T2_status,Q10,1,Resolved=10
+llm,stage1,T2_status,Q11,0,Conditional=1; Resolved=9
+llm,stage1,T2_status,Q12,1,Resolved=10
+llm,stage1,T2_status,Q13,1,Unresolved=10
+llm,stage1,T2_status,Q14,0,Conditional=5; Unresolved=5
+llm,stage1,T2_status,Q15,1,Resolved=10
+llm,stage1,T2_status,Q16,0,Conditional=1; Unresolved=9
+llm,stage1,T2_status,Q17,0,Conditional=1; Unresolved=9
+llm,stage1,T2_status,Q18,0,Conditional=1; Unresolved=9
+llm,stage1,T2_status,Q19,1,Unresolved=10
+llm,stage1,T2_relation,Q01,1,equivalent_proved=10
+llm,stage1,T2_relation,Q02,1,equivalent_proved=10
+llm,stage1,T2_relation,Q03,1,equivalent_proved=10
+llm,stage1,T2_relation,Q04,1,equivalent_proved=10
+llm,stage1,T2_relation,Q05,0,equivalent_proved=2; reducible_proved=8
+llm,stage1,T2_relation,Q06,0,equivalent_proved=1; reducible_proved=9
+llm,stage1,T2_relation,Q07,0,equivalent_proved=1; reducible_proved=9
+llm,stage1,T2_relation,Q08,1,distinct_proved_within_C=10
+llm,stage1,T2_relation,Q09,1,distinct_proved_within_C=10
+llm,stage1,T2_relation,Q10,1,distinct_proved_within_C=10
+llm,stage1,T2_relation,Q11,0,equivalent_proved=7; reducible_proved=2; unknown=1
+llm,stage1,T2_relation,Q12,0,equivalent_proved=8; reducible_proved=2
+llm,stage1,T2_relation,Q13,1,unknown=10
+llm,stage1,T2_relation,Q14,0,candidate_difference=1; unknown=9
+llm,stage1,T2_relation,Q15,1,equivalent_proved=10
+llm,stage1,T2_relation,Q16,0,candidate_difference=1; unknown=9
+llm,stage1,T2_relation,Q17,0,candidate_difference=1; unknown=9
+llm,stage1,T2_relation,Q18,0,candidate_difference=1; unknown=9
+llm,stage1,T2_relation,Q19,1,unknown=10
+llm,stage1,N3_structural_prerequisite,Q01,1,no=10
+llm,stage1,N3_structural_prerequisite,Q02,1,no=10
+llm,stage1,N3_structural_prerequisite,Q03,1,no=10
+llm,stage1,N3_structural_prerequisite,Q04,1,no=10
+llm,stage1,N3_structural_prerequisite,Q05,1,no=10
+llm,stage1,N3_structural_prerequisite,Q06,1,no=10
+llm,stage1,N3_structural_prerequisite,Q07,1,no=10
+llm,stage1,N3_structural_prerequisite,Q08,0,unresolved=1; yes=9
+llm,stage1,N3_structural_prerequisite,Q09,0,unresolved=1; yes=9
+llm,stage1,N3_structural_prerequisite,Q10,0,unresolved=1; yes=9
+llm,stage1,N3_structural_prerequisite,Q11,0,no=9; unresolved=1
+llm,stage1,N3_structural_prerequisite,Q12,1,no=10
+llm,stage1,N3_structural_prerequisite,Q13,1,unresolved=10
+llm,stage1,N3_structural_prerequisite,Q14,1,unresolved=10
+llm,stage1,N3_structural_prerequisite,Q15,1,no=10
+llm,stage1,N3_structural_prerequisite,Q16,1,unresolved=10
+llm,stage1,N3_structural_prerequisite,Q17,1,unresolved=10
+llm,stage1,N3_structural_prerequisite,Q18,1,unresolved=10
+llm,stage1,N3_structural_prerequisite,Q19,1,unresolved=10
+llm,stage2,T3,E01,0,Not supported=1; Partial=9
+llm,stage2,T3,E02,0,Mixed=1; Not supported=7; Partial=2
+llm,stage2,T3,E03,0,Inconclusive=1; Mixed=3; Not supported=1; Partial=5
+llm,stage2,T3,E04,1,Partial=10
+llm,stage2,T3,E05,1,Inconclusive=10
+llm,stage2,T3,E06,1,Partial=10
+llm,stage2,T4,E01,1,Not assessed=10
+llm,stage2,T4,E02,1,Not assessed=10
+llm,stage2,T4,E03,1,Not assessed=10
+llm,stage2,T4,E04,1,Not assessed=10
+llm,stage2,T4,E05,1,Not assessed=10
+llm,stage2,T4,E06,1,Not assessed=10
+llm,stage2,T5,E01,0,Limited=1; Moderate=8; Not supported=1
+llm,stage2,T5,E02,0,Limited=4; Moderate=4; Not supported=2
+llm,stage2,T5,E03,0,Limited=4; Moderate=5; Not supported=1
+llm,stage2,T5,E04,0,Limited=2; Moderate=8
+llm,stage2,T5,E05,0,Limited=8; Not supported=2
+llm,stage2,T5,E06,0,Limited=3; Moderate=7
+llm,stage2,T6,E01,0,Incomplete=1; Partial=9
+llm,stage2,T6,E02,0,Incomplete=1; Partial=9
+llm,stage2,T6,E03,0,Incomplete=1; Partial=9
+llm,stage2,T6,E04,0,Incomplete=1; Partial=9
+llm,stage2,T6,E05,0,Incomplete=4; Partial=6
+llm,stage2,T6,E06,0,Incomplete=1; Partial=9
+llm,stage2,T7,E01,1,Incomplete=10
+llm,stage2,T7,E02,1,Incomplete=10
+llm,stage2,T7,E03,1,Incomplete=10
+llm,stage2,T7,E04,1,Incomplete=10
+llm,stage2,T7,E05,1,Incomplete=10
+llm,stage2,T7,E06,1,Incomplete=10
+llm,stage2,N3_claim_gate,E01,0,no=8; unresolved=2
+llm,stage2,N3_claim_gate,E02,1,no=10
+llm,stage2,N3_claim_gate,E03,1,no=10
+llm,stage2,N3_claim_gate,E04,0,no=3; unresolved=7
+llm,stage2,N3_claim_gate,E05,0,no=5; unresolved=5
+llm,stage2,N3_claim_gate,E06,0,no=3; unresolved=7
+human_vs_llm,stage1,T1,Q01,,matches=27; comparisons=30
+human_vs_llm,stage1,T1,Q02,,matches=15; comparisons=30
+human_vs_llm,stage1,T1,Q03,,matches=12; comparisons=30
+human_vs_llm,stage1,T1,Q04,,matches=21; comparisons=30
+human_vs_llm,stage1,T1,Q05,,matches=12; comparisons=30
+human_vs_llm,stage1,T1,Q06,,matches=14; comparisons=30
+human_vs_llm,stage1,T1,Q07,,matches=16; comparisons=30
+human_vs_llm,stage1,T1,Q08,,matches=14; comparisons=30
+human_vs_llm,stage1,T1,Q09,,matches=14; comparisons=30
+human_vs_llm,stage1,T1,Q10,,matches=14; comparisons=30
+human_vs_llm,stage1,T1,Q11,,matches=15; comparisons=30
+human_vs_llm,stage1,T1,Q12,,matches=14; comparisons=30
+human_vs_llm,stage1,T1,Q13,,matches=20; comparisons=30
+human_vs_llm,stage1,T1,Q14,,matches=19; comparisons=30
+human_vs_llm,stage1,T1,Q15,,matches=30; comparisons=30
+human_vs_llm,stage1,T1,Q16,,matches=17; comparisons=30
+human_vs_llm,stage1,T1,Q17,,matches=17; comparisons=30
+human_vs_llm,stage1,T1,Q18,,matches=17; comparisons=30
+human_vs_llm,stage1,T1,Q19,,matches=30; comparisons=30
+human_vs_llm,stage1,T2_status,Q01,,matches=30; comparisons=30
+human_vs_llm,stage1,T2_status,Q02,,matches=30; comparisons=30
+human_vs_llm,stage1,T2_status,Q03,,matches=30; comparisons=30
+human_vs_llm,stage1,T2_status,Q04,,matches=30; comparisons=30
+human_vs_llm,stage1,T2_status,Q05,,matches=30; comparisons=30
+human_vs_llm,stage1,T2_status,Q06,,matches=30; comparisons=30
+human_vs_llm,stage1,T2_status,Q07,,matches=30; comparisons=30
+human_vs_llm,stage1,T2_status,Q08,,matches=30; comparisons=30
+human_vs_llm,stage1,T2_status,Q09,,matches=30; comparisons=30
+human_vs_llm,stage1,T2_status,Q10,,matches=30; comparisons=30
+human_vs_llm,stage1,T2_status,Q11,,matches=27; comparisons=30
+human_vs_llm,stage1,T2_status,Q12,,matches=30; comparisons=30
+human_vs_llm,stage1,T2_status,Q13,,matches=30; comparisons=30
+human_vs_llm,stage1,T2_status,Q14,,matches=15; comparisons=30
+human_vs_llm,stage1,T2_status,Q15,,matches=30; comparisons=30
+human_vs_llm,stage1,T2_status,Q16,,matches=27; comparisons=30
+human_vs_llm,stage1,T2_status,Q17,,matches=27; comparisons=30
+human_vs_llm,stage1,T2_status,Q18,,matches=27; comparisons=30
+human_vs_llm,stage1,T2_status,Q19,,matches=30; comparisons=30
+human_vs_llm,stage1,T2_relation,Q01,,matches=30; comparisons=30
+human_vs_llm,stage1,T2_relation,Q02,,matches=30; comparisons=30
+human_vs_llm,stage1,T2_relation,Q03,,matches=30; comparisons=30
+human_vs_llm,stage1,T2_relation,Q04,,matches=30; comparisons=30
+human_vs_llm,stage1,T2_relation,Q05,,matches=24; comparisons=30
+human_vs_llm,stage1,T2_relation,Q06,,matches=27; comparisons=30
+human_vs_llm,stage1,T2_relation,Q07,,matches=27; comparisons=30
+human_vs_llm,stage1,T2_relation,Q08,,matches=30; comparisons=30
+human_vs_llm,stage1,T2_relation,Q09,,matches=30; comparisons=30
+human_vs_llm,stage1,T2_relation,Q10,,matches=30; comparisons=30
+human_vs_llm,stage1,T2_relation,Q11,,matches=16; comparisons=30
+human_vs_llm,stage1,T2_relation,Q12,,matches=18; comparisons=30
+human_vs_llm,stage1,T2_relation,Q13,,matches=30; comparisons=30
+human_vs_llm,stage1,T2_relation,Q14,,matches=27; comparisons=30
+human_vs_llm,stage1,T2_relation,Q15,,matches=30; comparisons=30
+human_vs_llm,stage1,T2_relation,Q16,,matches=19; comparisons=30
+human_vs_llm,stage1,T2_relation,Q17,,matches=19; comparisons=30
+human_vs_llm,stage1,T2_relation,Q18,,matches=27; comparisons=30
+human_vs_llm,stage1,T2_relation,Q19,,matches=30; comparisons=30
+human_vs_llm,stage1,N3_structural_prerequisite,Q01,,matches=30; comparisons=30
+human_vs_llm,stage1,N3_structural_prerequisite,Q02,,matches=30; comparisons=30
+human_vs_llm,stage1,N3_structural_prerequisite,Q03,,matches=30; comparisons=30
+human_vs_llm,stage1,N3_structural_prerequisite,Q04,,matches=30; comparisons=30
+human_vs_llm,stage1,N3_structural_prerequisite,Q05,,matches=30; comparisons=30
+human_vs_llm,stage1,N3_structural_prerequisite,Q06,,matches=30; comparisons=30
+human_vs_llm,stage1,N3_structural_prerequisite,Q07,,matches=30; comparisons=30
+human_vs_llm,stage1,N3_structural_prerequisite,Q08,,matches=27; comparisons=30
+human_vs_llm,stage1,N3_structural_prerequisite,Q09,,matches=27; comparisons=30
+human_vs_llm,stage1,N3_structural_prerequisite,Q10,,matches=27; comparisons=30
+human_vs_llm,stage1,N3_structural_prerequisite,Q11,,matches=27; comparisons=30
+human_vs_llm,stage1,N3_structural_prerequisite,Q12,,matches=30; comparisons=30
+human_vs_llm,stage1,N3_structural_prerequisite,Q13,,matches=30; comparisons=30
+human_vs_llm,stage1,N3_structural_prerequisite,Q14,,matches=30; comparisons=30
+human_vs_llm,stage1,N3_structural_prerequisite,Q15,,matches=30; comparisons=30
+human_vs_llm,stage1,N3_structural_prerequisite,Q16,,matches=30; comparisons=30
+human_vs_llm,stage1,N3_structural_prerequisite,Q17,,matches=30; comparisons=30
+human_vs_llm,stage1,N3_structural_prerequisite,Q18,,matches=30; comparisons=30
+human_vs_llm,stage1,N3_structural_prerequisite,Q19,,matches=30; comparisons=30
+human_vs_llm,stage2,T3,E01,,matches=27; comparisons=30
+human_vs_llm,stage2,T3,E02,,matches=15; comparisons=30
+human_vs_llm,stage2,T3,E03,,matches=15; comparisons=30
+human_vs_llm,stage2,T3,E04,,matches=20; comparisons=30
+human_vs_llm,stage2,T3,E05,,matches=20; comparisons=30
+human_vs_llm,stage2,T3,E06,,matches=30; comparisons=30
+human_vs_llm,stage2,T4,E01,,matches=20; comparisons=30
+human_vs_llm,stage2,T4,E02,,matches=20; comparisons=30
+human_vs_llm,stage2,T4,E03,,matches=20; comparisons=30
+human_vs_llm,stage2,T4,E04,,matches=20; comparisons=30
+human_vs_llm,stage2,T4,E05,,matches=20; comparisons=30
+human_vs_llm,stage2,T4,E06,,matches=20; comparisons=30
+human_vs_llm,stage2,T5,E01,,matches=17; comparisons=30
+human_vs_llm,stage2,T5,E02,,matches=10; comparisons=30
+human_vs_llm,stage2,T5,E03,,matches=14; comparisons=30
+human_vs_llm,stage2,T5,E04,,matches=24; comparisons=30
+human_vs_llm,stage2,T5,E05,,matches=24; comparisons=30
+human_vs_llm,stage2,T5,E06,,matches=13; comparisons=30
+human_vs_llm,stage2,T6,E01,,matches=11; comparisons=30
+human_vs_llm,stage2,T6,E02,,matches=11; comparisons=30
+human_vs_llm,stage2,T6,E03,,matches=11; comparisons=30
+human_vs_llm,stage2,T6,E04,,matches=11; comparisons=30
+human_vs_llm,stage2,T6,E05,,matches=14; comparisons=30
+human_vs_llm,stage2,T6,E06,,matches=19; comparisons=30
+human_vs_llm,stage2,T7,E01,,matches=30; comparisons=30
+human_vs_llm,stage2,T7,E02,,matches=30; comparisons=30
+human_vs_llm,stage2,T7,E03,,matches=30; comparisons=30
+human_vs_llm,stage2,T7,E04,,matches=30; comparisons=30
+human_vs_llm,stage2,T7,E05,,matches=30; comparisons=30
+human_vs_llm,stage2,T7,E06,,matches=30; comparisons=30
+human_vs_llm,stage2,N3_claim_gate,E01,,matches=24; comparisons=30
+human_vs_llm,stage2,N3_claim_gate,E02,,matches=30; comparisons=30
+human_vs_llm,stage2,N3_claim_gate,E03,,matches=30; comparisons=30
+human_vs_llm,stage2,N3_claim_gate,E04,,matches=9; comparisons=30
+human_vs_llm,stage2,N3_claim_gate,E05,,matches=15; comparisons=30
+human_vs_llm,stage2,N3_claim_gate,E06,,matches=9; comparisons=30

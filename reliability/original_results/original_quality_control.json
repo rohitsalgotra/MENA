@@ -1,0 +1,105 @@
+{
+  "convergence_histories": "NOT PRESENT IN ORIGINAL CSV \u2014 neither precise convergence curves nor anytime AUC can be reconstructed.",
+  "early_stop_by_benchmark_algorithm": [
+    {
+      "algorithm": "cmaes",
+      "benchmark_family": "bbob",
+      "runs": 7152
+    },
+    {
+      "algorithm": "cmaes",
+      "benchmark_family": "cec2017",
+      "runs": 1641
+    },
+    {
+      "algorithm": "cmaes",
+      "benchmark_family": "classical",
+      "runs": 540
+    },
+    {
+      "algorithm": "cmaes",
+      "benchmark_family": "engineering",
+      "runs": 90
+    },
+    {
+      "algorithm": "cmaes",
+      "benchmark_family": "transformed",
+      "runs": 180
+    }
+  ],
+  "excluded_source_sha256": "16446cc7c77ab67d407fe0866b2eb0906ee692d8930abfaeaada5d6bcfb511a7",
+  "excluded_tasks": [
+    {
+      "benchmark_family": "cec2017",
+      "dimension": 10,
+      "excluded_runs": 1170,
+      "problem": "cec2017_f17"
+    },
+    {
+      "benchmark_family": "cec2017",
+      "dimension": 10,
+      "excluded_runs": 1170,
+      "problem": "cec2017_f29"
+    }
+  ],
+  "nonfinite_excluded": 2340,
+  "quality_flags": {
+    "early_stop": 9603,
+    "excluded_status_ok": 2340
+  },
+  "reference_handling": "Original BBOB error and success flags are unverified and not used. Source-zero optima used for classical/transformed except rounded Schwefel. Within-task best_f spread is valid without objective offset. CEC F17/F29 10D nonfinite records excluded and retained separately.",
+  "replicates_per_group": 30,
+  "settings": 39,
+  "source_archive": "MENA_original_377910_valid_runs_recovered(1).zip",
+  "source_columns": [
+    "algorithm",
+    "variant",
+    "root_family",
+    "novelty_role",
+    "benchmark_family",
+    "problem",
+    "dim",
+    "seed",
+    "budget",
+    "pop_size",
+    "best_f",
+    "error",
+    "runtime_sec",
+    "evaluations",
+    "boundary_hits",
+    "success_1e_3",
+    "success_1e_5",
+    "success_1e_8",
+    "mean_diversity",
+    "final_diversity",
+    "mean_step",
+    "final_step",
+    "stagnation_fraction",
+    "status",
+    "error_message"
+  ],
+  "status_counts": {
+    "ok": 377910
+  },
+  "success_not_verified_for": [
+    "bbob",
+    "cec2017",
+    "engineering",
+    "schwefel"
+  ],
+  "task_setting_groups": 12597,
+  "tasks": 323,
+  "total_generated": 380250,
+  "unique_run_keys": 377910,
+  "valid_runs": 377910,
+  "valid_runs_by_benchmark": {
+    "bbob": 280800,
+    "cec2017": 65520,
+    "classical": 21060,
+    "engineering": 3510,
+    "transformed": 7020
+  },
+  "valid_source_sha256": "2743daa47e70320f20a3bc1fcc2a2934a04ae38d9a65fbd737103223f2253f47",
+  "verified_success_runs": 25740,
+  "verified_success_tasks": 22
+}
