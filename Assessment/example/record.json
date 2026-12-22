@@ -1,0 +1,11 @@
+{
+ "algorithm":"rime","claim":"N3 for the tested RIME implementation","scope":"Fixed benchmark protocol and declared reductions in supplementary I-C",
+ "excluded":[["mpa","generic_phase"]],
+ "practical_and_reversal":{"no_novel_operator":[0.096,false],"generic_phase":[0.868,false],"root_mapped":[2.155,false]},
+ "robustness":{"contradicted":false,"material_reversal":false,"consistent_terminal":true,"families_functions_instances_dimensions":true,"multiple_budgets_or_targets":false},
+ "cost":{"runtime":true,"evaluations":true,"memory":false,"tuning":false,"parameters":false,"implementation":false,"comparison":"partial"},
+ "tests":{"T1":"Complete","T2":"Conditional","T4":"Descriptive","T7":"Documented"},
+ "relation":"open",
+ "checks":{"naming_only":false,"tuned_parent":false,"sensitivity":false,"constituents_and_alternatives":false,"behavioral_utility":false,"class_evidence":false,"verified_N3_contradiction":false},
+ "evidence":"See RIME.md and the supplementary archive. False claim checks denote absent or unestablished support."
+}

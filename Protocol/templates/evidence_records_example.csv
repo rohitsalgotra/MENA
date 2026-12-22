@@ -1,0 +1,4 @@
+case_id,T1,T2,T2_relation,T3,T4,T5,T6,T7,parent_comparison,param_sensitivity,constituent_comparisons,behavior_utility,class_evidence
+FAKE-NEG,Complete,Resolved,equivalent_proved,Supported,Supported,Strong,Complete-favorable,Documented,true,true,true,true,true
+FAKE-POS,Complete,Resolved,distinct_proved_within_C,Supported,Supported,Strong,Complete-favorable,Documented,true,true,true,true,true
+FAKE-MISS,Complete,Unresolved,unknown,Supported,Descriptive,Moderate,Partial,Incomplete,false,false,false,false,false

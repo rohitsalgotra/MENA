@@ -1,0 +1,85 @@
+algorithm,variant,layer,blocks,shift
+gwo,no_novel_operator,BBOB-10D,24,0.20833333333333326
+gwo,no_novel_operator,BBOB-20D,24,0.5916666666666667
+gwo,no_novel_operator,CEC 2017,56,0.07142857142857142
+gwo,no_novel_operator,Core,27,0.0
+gwo,generic_phase,BBOB-10D,24,0.3916666666666666
+gwo,generic_phase,BBOB-20D,24,0.6083333333333334
+gwo,generic_phase,CEC 2017,56,0.4107142857142857
+gwo,generic_phase,Core,27,0.3148148148148148
+gwo,root_mapped,BBOB-10D,24,2.1999999999999997
+gwo,root_mapped,BBOB-20D,24,2.4
+gwo,root_mapped,CEC 2017,56,2.1607142857142856
+gwo,root_mapped,Core,27,1.9074074074074074
+woa,no_novel_operator,BBOB-10D,24,1.2833333333333332
+woa,no_novel_operator,BBOB-20D,24,1.3125
+woa,no_novel_operator,CEC 2017,56,1.1428571428571428
+woa,no_novel_operator,Core,27,0.7037037037037037
+woa,generic_phase,BBOB-10D,24,-0.025000000000000022
+woa,generic_phase,BBOB-20D,24,-0.375
+woa,generic_phase,CEC 2017,56,-0.44642857142857145
+woa,generic_phase,Core,27,0.18518518518518517
+woa,root_mapped,BBOB-10D,24,2.408333333333333
+woa,root_mapped,BBOB-20D,24,2.3125
+woa,root_mapped,CEC 2017,56,2.232142857142857
+woa,root_mapped,Core,27,2.2962962962962963
+hho,no_novel_operator,BBOB-10D,24,1.8125
+hho,no_novel_operator,BBOB-20D,24,1.7749999999999997
+hho,no_novel_operator,CEC 2017,56,2.107142857142857
+hho,no_novel_operator,Core,27,1.962962962962963
+hho,generic_phase,BBOB-10D,24,1.2166666666666666
+hho,generic_phase,BBOB-20D,24,1.25
+hho,generic_phase,CEC 2017,56,1.6071428571428572
+hho,generic_phase,Core,27,1.1481481481481481
+hho,root_mapped,BBOB-10D,24,-0.4458333333333333
+hho,root_mapped,BBOB-20D,24,-0.5583333333333333
+hho,root_mapped,CEC 2017,56,0.14285714285714285
+hho,root_mapped,Core,27,-0.07407407407407407
+mpa,no_novel_operator,BBOB-10D,24,0.225
+mpa,no_novel_operator,BBOB-20D,24,-1.1375
+mpa,no_novel_operator,CEC 2017,56,-0.44642857142857145
+mpa,no_novel_operator,Core,27,0.037037037037037035
+mpa,generic_phase,BBOB-10D,24,0.12500000000000003
+mpa,generic_phase,BBOB-20D,24,-0.09999999999999994
+mpa,generic_phase,CEC 2017,56,-0.14285714285714285
+mpa,generic_phase,Core,27,0.07407407407407407
+mpa,root_mapped,BBOB-10D,24,2.1166666666666667
+mpa,root_mapped,BBOB-20D,24,1.5875000000000001
+mpa,root_mapped,CEC 2017,56,1.8035714285714286
+mpa,root_mapped,Core,27,2.037037037037037
+sma,no_novel_operator,BBOB-10D,24,0.17916666666666659
+sma,no_novel_operator,BBOB-20D,24,0.3416666666666666
+sma,no_novel_operator,CEC 2017,56,0.07142857142857142
+sma,no_novel_operator,Core,27,0.37037037037037035
+sma,generic_phase,BBOB-10D,24,-1.2166666666666666
+sma,generic_phase,BBOB-20D,24,-1.1
+sma,generic_phase,CEC 2017,56,-1.1071428571428572
+sma,generic_phase,Core,27,-1.2222222222222223
+sma,root_mapped,BBOB-10D,24,-1.8125
+sma,root_mapped,BBOB-20D,24,-1.8416666666666668
+sma,root_mapped,CEC 2017,56,-1.3928571428571428
+sma,root_mapped,Core,27,-1.2962962962962963
+eo,no_novel_operator,BBOB-10D,24,-0.9083333333333332
+eo,no_novel_operator,BBOB-20D,24,-0.5083333333333333
+eo,no_novel_operator,CEC 2017,56,-0.6607142857142857
+eo,no_novel_operator,Core,27,0.6296296296296297
+eo,generic_phase,BBOB-10D,24,0.39999999999999997
+eo,generic_phase,BBOB-20D,24,0.47500000000000003
+eo,generic_phase,CEC 2017,56,0.6964285714285714
+eo,generic_phase,Core,27,-0.14814814814814814
+eo,root_mapped,BBOB-10D,24,-0.725
+eo,root_mapped,BBOB-20D,24,-0.06666666666666668
+eo,root_mapped,CEC 2017,56,-0.4642857142857143
+eo,root_mapped,Core,27,1.0740740740740742
+rime,no_novel_operator,BBOB-10D,24,0.7583333333333332
+rime,no_novel_operator,BBOB-20D,24,0.775
+rime,no_novel_operator,CEC 2017,56,0.5178571428571429
+rime,no_novel_operator,Core,27,1.1111111111111112
+rime,generic_phase,BBOB-10D,24,1.6416666666666668
+rime,generic_phase,BBOB-20D,24,1.8500000000000003
+rime,generic_phase,CEC 2017,56,1.6785714285714286
+rime,generic_phase,Core,27,1.8888888888888888
+rime,root_mapped,BBOB-10D,24,2.8000000000000003
+rime,root_mapped,BBOB-20D,24,2.875
+rime,root_mapped,CEC 2017,56,2.732142857142857
+rime,root_mapped,Core,27,2.8518518518518516

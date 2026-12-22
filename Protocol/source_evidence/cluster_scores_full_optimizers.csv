@@ -1,0 +1,2359 @@
+layer,cluster,algorithm,cluster_mean_task_rank
+BBOB-10D,bbob|f10|d10,aco,8.8
+BBOB-10D,bbob|f10|d10,cmaes,1.0
+BBOB-10D,bbob|f10|d10,de,2.8
+BBOB-10D,bbob|f10|d10,eda,14.0
+BBOB-10D,bbob|f10|d10,eo,17.6
+BBOB-10D,bbob|f10|d10,es,7.4
+BBOB-10D,bbob|f10|d10,ga,5.8
+BBOB-10D,bbob|f10|d10,gwo,11.2
+BBOB-10D,bbob|f10|d10,hho,16.0
+BBOB-10D,bbob|f10|d10,ls,2.2
+BBOB-10D,bbob|f10|d10,mpa,10.6
+BBOB-10D,bbob|f10|d10,pso,5.0
+BBOB-10D,bbob|f10|d10,rime,4.2
+BBOB-10D,bbob|f10|d10,rs,14.8
+BBOB-10D,bbob|f10|d10,sa,13.2
+BBOB-10D,bbob|f10|d10,sma,17.4
+BBOB-10D,bbob|f10|d10,ts,11.2
+BBOB-10D,bbob|f10|d10,woa,7.8
+BBOB-10D,bbob|f11|d10,aco,4.8
+BBOB-10D,bbob|f11|d10,cmaes,1.0
+BBOB-10D,bbob|f11|d10,de,2.0
+BBOB-10D,bbob|f11|d10,eda,14.6
+BBOB-10D,bbob|f11|d10,eo,13.2
+BBOB-10D,bbob|f11|d10,es,14.2
+BBOB-10D,bbob|f11|d10,ga,3.0
+BBOB-10D,bbob|f11|d10,gwo,11.2
+BBOB-10D,bbob|f11|d10,hho,17.4
+BBOB-10D,bbob|f11|d10,ls,16.0
+BBOB-10D,bbob|f11|d10,mpa,7.2
+BBOB-10D,bbob|f11|d10,pso,4.2
+BBOB-10D,bbob|f11|d10,rime,7.2
+BBOB-10D,bbob|f11|d10,rs,10.6
+BBOB-10D,bbob|f11|d10,sa,9.4
+BBOB-10D,bbob|f11|d10,sma,17.6
+BBOB-10D,bbob|f11|d10,ts,8.8
+BBOB-10D,bbob|f11|d10,woa,8.6
+BBOB-10D,bbob|f12|d10,aco,7.6
+BBOB-10D,bbob|f12|d10,cmaes,1.0
+BBOB-10D,bbob|f12|d10,de,3.2
+BBOB-10D,bbob|f12|d10,eda,10.8
+BBOB-10D,bbob|f12|d10,eo,16.8
+BBOB-10D,bbob|f12|d10,es,2.0
+BBOB-10D,bbob|f12|d10,ga,9.4
+BBOB-10D,bbob|f12|d10,gwo,11.0
+BBOB-10D,bbob|f12|d10,hho,16.2
+BBOB-10D,bbob|f12|d10,ls,3.8
+BBOB-10D,bbob|f12|d10,mpa,6.6
+BBOB-10D,bbob|f12|d10,pso,6.6
+BBOB-10D,bbob|f12|d10,rime,5.4
+BBOB-10D,bbob|f12|d10,rs,15.0
+BBOB-10D,bbob|f12|d10,sa,14.0
+BBOB-10D,bbob|f12|d10,sma,18.0
+BBOB-10D,bbob|f12|d10,ts,13.0
+BBOB-10D,bbob|f12|d10,woa,10.6
+BBOB-10D,bbob|f13|d10,aco,5.0
+BBOB-10D,bbob|f13|d10,cmaes,1.0
+BBOB-10D,bbob|f13|d10,de,2.4
+BBOB-10D,bbob|f13|d10,eda,10.4
+BBOB-10D,bbob|f13|d10,eo,16.6
+BBOB-10D,bbob|f13|d10,es,2.6
+BBOB-10D,bbob|f13|d10,ga,8.0
+BBOB-10D,bbob|f13|d10,gwo,11.8
+BBOB-10D,bbob|f13|d10,hho,16.0
+BBOB-10D,bbob|f13|d10,ls,6.0
+BBOB-10D,bbob|f13|d10,mpa,9.0
+BBOB-10D,bbob|f13|d10,pso,8.8
+BBOB-10D,bbob|f13|d10,rime,4.0
+BBOB-10D,bbob|f13|d10,rs,15.4
+BBOB-10D,bbob|f13|d10,sa,14.0
+BBOB-10D,bbob|f13|d10,sma,18.0
+BBOB-10D,bbob|f13|d10,ts,12.6
+BBOB-10D,bbob|f13|d10,woa,9.4
+BBOB-10D,bbob|f14|d10,aco,5.2
+BBOB-10D,bbob|f14|d10,cmaes,1.0
+BBOB-10D,bbob|f14|d10,de,2.8
+BBOB-10D,bbob|f14|d10,eda,12.2
+BBOB-10D,bbob|f14|d10,eo,16.8
+BBOB-10D,bbob|f14|d10,es,4.2
+BBOB-10D,bbob|f14|d10,ga,7.6
+BBOB-10D,bbob|f14|d10,gwo,10.6
+BBOB-10D,bbob|f14|d10,hho,16.2
+BBOB-10D,bbob|f14|d10,ls,2.6
+BBOB-10D,bbob|f14|d10,mpa,8.2
+BBOB-10D,bbob|f14|d10,pso,10.0
+BBOB-10D,bbob|f14|d10,rime,6.6
+BBOB-10D,bbob|f14|d10,rs,15.2
+BBOB-10D,bbob|f14|d10,sa,13.6
+BBOB-10D,bbob|f14|d10,sma,17.8
+BBOB-10D,bbob|f14|d10,ts,11.4
+BBOB-10D,bbob|f14|d10,woa,9.0
+BBOB-10D,bbob|f15|d10,aco,7.4
+BBOB-10D,bbob|f15|d10,cmaes,1.0
+BBOB-10D,bbob|f15|d10,de,2.2
+BBOB-10D,bbob|f15|d10,eda,5.2
+BBOB-10D,bbob|f15|d10,eo,15.6
+BBOB-10D,bbob|f15|d10,es,2.8
+BBOB-10D,bbob|f15|d10,ga,6.4
+BBOB-10D,bbob|f15|d10,gwo,9.8
+BBOB-10D,bbob|f15|d10,hho,16.8
+BBOB-10D,bbob|f15|d10,ls,9.6
+BBOB-10D,bbob|f15|d10,mpa,12.6
+BBOB-10D,bbob|f15|d10,pso,7.0
+BBOB-10D,bbob|f15|d10,rime,4.4
+BBOB-10D,bbob|f15|d10,rs,15.6
+BBOB-10D,bbob|f15|d10,sa,14.0
+BBOB-10D,bbob|f15|d10,sma,18.0
+BBOB-10D,bbob|f15|d10,ts,11.6
+BBOB-10D,bbob|f15|d10,woa,11.0
+BBOB-10D,bbob|f16|d10,aco,14.4
+BBOB-10D,bbob|f16|d10,cmaes,2.4
+BBOB-10D,bbob|f16|d10,de,6.6
+BBOB-10D,bbob|f16|d10,eda,9.8
+BBOB-10D,bbob|f16|d10,eo,17.4
+BBOB-10D,bbob|f16|d10,es,1.0
+BBOB-10D,bbob|f16|d10,ga,6.2
+BBOB-10D,bbob|f16|d10,gwo,9.6
+BBOB-10D,bbob|f16|d10,hho,16.6
+BBOB-10D,bbob|f16|d10,ls,5.4
+BBOB-10D,bbob|f16|d10,mpa,10.6
+BBOB-10D,bbob|f16|d10,pso,4.4
+BBOB-10D,bbob|f16|d10,rime,2.6
+BBOB-10D,bbob|f16|d10,rs,13.8
+BBOB-10D,bbob|f16|d10,sa,13.2
+BBOB-10D,bbob|f16|d10,sma,17.0
+BBOB-10D,bbob|f16|d10,ts,12.6
+BBOB-10D,bbob|f16|d10,woa,7.4
+BBOB-10D,bbob|f17|d10,aco,1.0
+BBOB-10D,bbob|f17|d10,cmaes,2.0
+BBOB-10D,bbob|f17|d10,de,3.0
+BBOB-10D,bbob|f17|d10,eda,9.0
+BBOB-10D,bbob|f17|d10,eo,15.2
+BBOB-10D,bbob|f17|d10,es,4.0
+BBOB-10D,bbob|f17|d10,ga,6.4
+BBOB-10D,bbob|f17|d10,gwo,7.6
+BBOB-10D,bbob|f17|d10,hho,17.0
+BBOB-10D,bbob|f17|d10,ls,13.8
+BBOB-10D,bbob|f17|d10,mpa,12.8
+BBOB-10D,bbob|f17|d10,pso,8.2
+BBOB-10D,bbob|f17|d10,rime,5.0
+BBOB-10D,bbob|f17|d10,rs,15.0
+BBOB-10D,bbob|f17|d10,sa,12.6
+BBOB-10D,bbob|f17|d10,sma,18.0
+BBOB-10D,bbob|f17|d10,ts,11.0
+BBOB-10D,bbob|f17|d10,woa,9.4
+BBOB-10D,bbob|f18|d10,aco,2.8
+BBOB-10D,bbob|f18|d10,cmaes,1.4
+BBOB-10D,bbob|f18|d10,de,3.2
+BBOB-10D,bbob|f18|d10,eda,8.2
+BBOB-10D,bbob|f18|d10,eo,15.2
+BBOB-10D,bbob|f18|d10,es,2.6
+BBOB-10D,bbob|f18|d10,ga,6.2
+BBOB-10D,bbob|f18|d10,gwo,7.6
+BBOB-10D,bbob|f18|d10,hho,16.8
+BBOB-10D,bbob|f18|d10,ls,14.6
+BBOB-10D,bbob|f18|d10,mpa,12.4
+BBOB-10D,bbob|f18|d10,pso,8.6
+BBOB-10D,bbob|f18|d10,rime,5.0
+BBOB-10D,bbob|f18|d10,rs,15.0
+BBOB-10D,bbob|f18|d10,sa,13.0
+BBOB-10D,bbob|f18|d10,sma,18.0
+BBOB-10D,bbob|f18|d10,ts,11.0
+BBOB-10D,bbob|f18|d10,woa,9.4
+BBOB-10D,bbob|f19|d10,aco,11.8
+BBOB-10D,bbob|f19|d10,cmaes,2.2
+BBOB-10D,bbob|f19|d10,de,10.2
+BBOB-10D,bbob|f19|d10,eda,3.6
+BBOB-10D,bbob|f19|d10,eo,13.6
+BBOB-10D,bbob|f19|d10,es,5.0
+BBOB-10D,bbob|f19|d10,ga,7.0
+BBOB-10D,bbob|f19|d10,gwo,3.2
+BBOB-10D,bbob|f19|d10,hho,17.0
+BBOB-10D,bbob|f19|d10,ls,9.8
+BBOB-10D,bbob|f19|d10,mpa,9.4
+BBOB-10D,bbob|f19|d10,pso,6.0
+BBOB-10D,bbob|f19|d10,rime,8.8
+BBOB-10D,bbob|f19|d10,rs,16.0
+BBOB-10D,bbob|f19|d10,sa,15.0
+BBOB-10D,bbob|f19|d10,sma,18.0
+BBOB-10D,bbob|f19|d10,ts,13.4
+BBOB-10D,bbob|f19|d10,woa,1.0
+BBOB-10D,bbob|f1|d10,aco,2.6
+BBOB-10D,bbob|f1|d10,cmaes,6.2
+BBOB-10D,bbob|f1|d10,de,2.6
+BBOB-10D,bbob|f1|d10,eda,8.8
+BBOB-10D,bbob|f1|d10,eo,16.6
+BBOB-10D,bbob|f1|d10,es,2.6
+BBOB-10D,bbob|f1|d10,ga,8.8
+BBOB-10D,bbob|f1|d10,gwo,12.0
+BBOB-10D,bbob|f1|d10,hho,15.8
+BBOB-10D,bbob|f1|d10,ls,4.1
+BBOB-10D,bbob|f1|d10,mpa,6.8
+BBOB-10D,bbob|f1|d10,pso,6.9
+BBOB-10D,bbob|f1|d10,rime,7.2
+BBOB-10D,bbob|f1|d10,rs,15.8
+BBOB-10D,bbob|f1|d10,sa,13.8
+BBOB-10D,bbob|f1|d10,sma,17.8
+BBOB-10D,bbob|f1|d10,ts,12.4
+BBOB-10D,bbob|f1|d10,woa,10.2
+BBOB-10D,bbob|f20|d10,aco,9.2
+BBOB-10D,bbob|f20|d10,cmaes,6.0
+BBOB-10D,bbob|f20|d10,de,1.0
+BBOB-10D,bbob|f20|d10,eda,12.0
+BBOB-10D,bbob|f20|d10,eo,14.0
+BBOB-10D,bbob|f20|d10,es,5.0
+BBOB-10D,bbob|f20|d10,ga,8.0
+BBOB-10D,bbob|f20|d10,gwo,11.0
+BBOB-10D,bbob|f20|d10,hho,16.6
+BBOB-10D,bbob|f20|d10,ls,7.0
+BBOB-10D,bbob|f20|d10,mpa,2.0
+BBOB-10D,bbob|f20|d10,pso,4.0
+BBOB-10D,bbob|f20|d10,rime,3.0
+BBOB-10D,bbob|f20|d10,rs,16.2
+BBOB-10D,bbob|f20|d10,sa,15.2
+BBOB-10D,bbob|f20|d10,sma,18.0
+BBOB-10D,bbob|f20|d10,ts,13.0
+BBOB-10D,bbob|f20|d10,woa,9.8
+BBOB-10D,bbob|f21|d10,aco,3.6
+BBOB-10D,bbob|f21|d10,cmaes,8.6
+BBOB-10D,bbob|f21|d10,de,3.2
+BBOB-10D,bbob|f21|d10,eda,12.6
+BBOB-10D,bbob|f21|d10,eo,17.0
+BBOB-10D,bbob|f21|d10,es,5.4
+BBOB-10D,bbob|f21|d10,ga,4.2
+BBOB-10D,bbob|f21|d10,gwo,9.0
+BBOB-10D,bbob|f21|d10,hho,16.0
+BBOB-10D,bbob|f21|d10,ls,13.6
+BBOB-10D,bbob|f21|d10,mpa,11.0
+BBOB-10D,bbob|f21|d10,pso,10.6
+BBOB-10D,bbob|f21|d10,rime,5.0
+BBOB-10D,bbob|f21|d10,rs,14.8
+BBOB-10D,bbob|f21|d10,sa,10.2
+BBOB-10D,bbob|f21|d10,sma,18.0
+BBOB-10D,bbob|f21|d10,ts,5.8
+BBOB-10D,bbob|f21|d10,woa,2.4
+BBOB-10D,bbob|f22|d10,aco,3.1
+BBOB-10D,bbob|f22|d10,cmaes,8.2
+BBOB-10D,bbob|f22|d10,de,3.2
+BBOB-10D,bbob|f22|d10,eda,12.0
+BBOB-10D,bbob|f22|d10,eo,17.0
+BBOB-10D,bbob|f22|d10,es,4.1
+BBOB-10D,bbob|f22|d10,ga,6.0
+BBOB-10D,bbob|f22|d10,gwo,8.4
+BBOB-10D,bbob|f22|d10,hho,16.0
+BBOB-10D,bbob|f22|d10,ls,13.4
+BBOB-10D,bbob|f22|d10,mpa,9.0
+BBOB-10D,bbob|f22|d10,pso,10.4
+BBOB-10D,bbob|f22|d10,rime,7.0
+BBOB-10D,bbob|f22|d10,rs,13.8
+BBOB-10D,bbob|f22|d10,sa,8.4
+BBOB-10D,bbob|f22|d10,sma,18.0
+BBOB-10D,bbob|f22|d10,ts,8.6
+BBOB-10D,bbob|f22|d10,woa,4.4
+BBOB-10D,bbob|f23|d10,aco,10.0
+BBOB-10D,bbob|f23|d10,cmaes,15.0
+BBOB-10D,bbob|f23|d10,de,13.4
+BBOB-10D,bbob|f23|d10,eda,5.4
+BBOB-10D,bbob|f23|d10,eo,17.2
+BBOB-10D,bbob|f23|d10,es,1.0
+BBOB-10D,bbob|f23|d10,ga,10.8
+BBOB-10D,bbob|f23|d10,gwo,10.0
+BBOB-10D,bbob|f23|d10,hho,17.6
+BBOB-10D,bbob|f23|d10,ls,3.2
+BBOB-10D,bbob|f23|d10,mpa,6.2
+BBOB-10D,bbob|f23|d10,pso,4.2
+BBOB-10D,bbob|f23|d10,rime,2.0
+BBOB-10D,bbob|f23|d10,rs,10.2
+BBOB-10D,bbob|f23|d10,sa,11.0
+BBOB-10D,bbob|f23|d10,sma,16.2
+BBOB-10D,bbob|f23|d10,ts,11.6
+BBOB-10D,bbob|f23|d10,woa,6.0
+BBOB-10D,bbob|f24|d10,aco,8.0
+BBOB-10D,bbob|f24|d10,cmaes,1.0
+BBOB-10D,bbob|f24|d10,de,6.6
+BBOB-10D,bbob|f24|d10,eda,2.8
+BBOB-10D,bbob|f24|d10,eo,14.2
+BBOB-10D,bbob|f24|d10,es,2.2
+BBOB-10D,bbob|f24|d10,ga,6.0
+BBOB-10D,bbob|f24|d10,gwo,12.6
+BBOB-10D,bbob|f24|d10,hho,17.0
+BBOB-10D,bbob|f24|d10,ls,9.4
+BBOB-10D,bbob|f24|d10,mpa,9.8
+BBOB-10D,bbob|f24|d10,pso,4.0
+BBOB-10D,bbob|f24|d10,rime,5.4
+BBOB-10D,bbob|f24|d10,rs,16.0
+BBOB-10D,bbob|f24|d10,sa,14.8
+BBOB-10D,bbob|f24|d10,sma,18.0
+BBOB-10D,bbob|f24|d10,ts,11.0
+BBOB-10D,bbob|f24|d10,woa,12.2
+BBOB-10D,bbob|f2|d10,aco,1.5
+BBOB-10D,bbob|f2|d10,cmaes,3.0
+BBOB-10D,bbob|f2|d10,de,1.5
+BBOB-10D,bbob|f2|d10,eda,9.8
+BBOB-10D,bbob|f2|d10,eo,17.2
+BBOB-10D,bbob|f2|d10,es,9.4
+BBOB-10D,bbob|f2|d10,ga,8.0
+BBOB-10D,bbob|f2|d10,gwo,11.6
+BBOB-10D,bbob|f2|d10,hho,16.0
+BBOB-10D,bbob|f2|d10,ls,4.0
+BBOB-10D,bbob|f2|d10,mpa,9.2
+BBOB-10D,bbob|f2|d10,pso,7.2
+BBOB-10D,bbob|f2|d10,rime,5.0
+BBOB-10D,bbob|f2|d10,rs,15.2
+BBOB-10D,bbob|f2|d10,sa,13.8
+BBOB-10D,bbob|f2|d10,sma,17.6
+BBOB-10D,bbob|f2|d10,ts,12.6
+BBOB-10D,bbob|f2|d10,woa,8.4
+BBOB-10D,bbob|f3|d10,aco,9.0
+BBOB-10D,bbob|f3|d10,cmaes,2.2
+BBOB-10D,bbob|f3|d10,de,1.0
+BBOB-10D,bbob|f3|d10,eda,4.2
+BBOB-10D,bbob|f3|d10,eo,15.6
+BBOB-10D,bbob|f3|d10,es,3.6
+BBOB-10D,bbob|f3|d10,ga,8.0
+BBOB-10D,bbob|f3|d10,gwo,10.0
+BBOB-10D,bbob|f3|d10,hho,16.6
+BBOB-10D,bbob|f3|d10,ls,11.6
+BBOB-10D,bbob|f3|d10,mpa,5.6
+BBOB-10D,bbob|f3|d10,pso,6.8
+BBOB-10D,bbob|f3|d10,rime,5.0
+BBOB-10D,bbob|f3|d10,rs,15.8
+BBOB-10D,bbob|f3|d10,sa,14.0
+BBOB-10D,bbob|f3|d10,sma,18.0
+BBOB-10D,bbob|f3|d10,ts,12.8
+BBOB-10D,bbob|f3|d10,woa,11.2
+BBOB-10D,bbob|f4|d10,aco,7.0
+BBOB-10D,bbob|f4|d10,cmaes,2.6
+BBOB-10D,bbob|f4|d10,de,1.2
+BBOB-10D,bbob|f4|d10,eda,8.4
+BBOB-10D,bbob|f4|d10,eo,15.6
+BBOB-10D,bbob|f4|d10,es,4.2
+BBOB-10D,bbob|f4|d10,ga,9.2
+BBOB-10D,bbob|f4|d10,gwo,10.0
+BBOB-10D,bbob|f4|d10,hho,16.8
+BBOB-10D,bbob|f4|d10,ls,11.2
+BBOB-10D,bbob|f4|d10,mpa,2.6
+BBOB-10D,bbob|f4|d10,pso,4.8
+BBOB-10D,bbob|f4|d10,rime,5.6
+BBOB-10D,bbob|f4|d10,rs,15.6
+BBOB-10D,bbob|f4|d10,sa,14.0
+BBOB-10D,bbob|f4|d10,sma,18.0
+BBOB-10D,bbob|f4|d10,ts,13.0
+BBOB-10D,bbob|f4|d10,woa,11.2
+BBOB-10D,bbob|f5|d10,aco,4.9
+BBOB-10D,bbob|f5|d10,cmaes,9.3
+BBOB-10D,bbob|f5|d10,de,4.9
+BBOB-10D,bbob|f5|d10,eda,14.4
+BBOB-10D,bbob|f5|d10,eo,18.0
+BBOB-10D,bbob|f5|d10,es,7.6
+BBOB-10D,bbob|f5|d10,ga,4.9
+BBOB-10D,bbob|f5|d10,gwo,11.4
+BBOB-10D,bbob|f5|d10,hho,15.9
+BBOB-10D,bbob|f5|d10,ls,12.8
+BBOB-10D,bbob|f5|d10,mpa,4.9
+BBOB-10D,bbob|f5|d10,pso,4.9
+BBOB-10D,bbob|f5|d10,rime,4.9
+BBOB-10D,bbob|f5|d10,rs,17.0
+BBOB-10D,bbob|f5|d10,sa,12.4
+BBOB-10D,bbob|f5|d10,sma,13.0
+BBOB-10D,bbob|f5|d10,ts,4.9
+BBOB-10D,bbob|f5|d10,woa,4.9
+BBOB-10D,bbob|f6|d10,aco,1.3
+BBOB-10D,bbob|f6|d10,cmaes,4.0
+BBOB-10D,bbob|f6|d10,de,4.1
+BBOB-10D,bbob|f6|d10,eda,13.4
+BBOB-10D,bbob|f6|d10,eo,17.6
+BBOB-10D,bbob|f6|d10,es,1.9
+BBOB-10D,bbob|f6|d10,ga,7.2
+BBOB-10D,bbob|f6|d10,gwo,10.0
+BBOB-10D,bbob|f6|d10,hho,16.0
+BBOB-10D,bbob|f6|d10,ls,4.1
+BBOB-10D,bbob|f6|d10,mpa,11.0
+BBOB-10D,bbob|f6|d10,pso,11.6
+BBOB-10D,bbob|f6|d10,rime,6.2
+BBOB-10D,bbob|f6|d10,rs,15.2
+BBOB-10D,bbob|f6|d10,sa,12.6
+BBOB-10D,bbob|f6|d10,sma,17.0
+BBOB-10D,bbob|f6|d10,ts,9.6
+BBOB-10D,bbob|f6|d10,woa,8.2
+BBOB-10D,bbob|f7|d10,aco,2.0
+BBOB-10D,bbob|f7|d10,cmaes,1.0
+BBOB-10D,bbob|f7|d10,de,4.0
+BBOB-10D,bbob|f7|d10,eda,12.6
+BBOB-10D,bbob|f7|d10,eo,16.8
+BBOB-10D,bbob|f7|d10,es,5.0
+BBOB-10D,bbob|f7|d10,ga,6.0
+BBOB-10D,bbob|f7|d10,gwo,9.8
+BBOB-10D,bbob|f7|d10,hho,16.0
+BBOB-10D,bbob|f7|d10,ls,8.4
+BBOB-10D,bbob|f7|d10,mpa,13.2
+BBOB-10D,bbob|f7|d10,pso,9.6
+BBOB-10D,bbob|f7|d10,rime,3.0
+BBOB-10D,bbob|f7|d10,rs,15.2
+BBOB-10D,bbob|f7|d10,sa,13.0
+BBOB-10D,bbob|f7|d10,sma,18.0
+BBOB-10D,bbob|f7|d10,ts,10.0
+BBOB-10D,bbob|f7|d10,woa,7.4
+BBOB-10D,bbob|f8|d10,aco,3.4
+BBOB-10D,bbob|f8|d10,cmaes,1.0
+BBOB-10D,bbob|f8|d10,de,7.4
+BBOB-10D,bbob|f8|d10,eda,10.4
+BBOB-10D,bbob|f8|d10,eo,15.6
+BBOB-10D,bbob|f8|d10,es,6.4
+BBOB-10D,bbob|f8|d10,ga,9.2
+BBOB-10D,bbob|f8|d10,gwo,11.8
+BBOB-10D,bbob|f8|d10,hho,16.8
+BBOB-10D,bbob|f8|d10,ls,2.0
+BBOB-10D,bbob|f8|d10,mpa,6.4
+BBOB-10D,bbob|f8|d10,pso,5.6
+BBOB-10D,bbob|f8|d10,rime,4.8
+BBOB-10D,bbob|f8|d10,rs,15.6
+BBOB-10D,bbob|f8|d10,sa,14.0
+BBOB-10D,bbob|f8|d10,sma,18.0
+BBOB-10D,bbob|f8|d10,ts,12.4
+BBOB-10D,bbob|f8|d10,woa,10.2
+BBOB-10D,bbob|f9|d10,aco,3.0
+BBOB-10D,bbob|f9|d10,cmaes,1.0
+BBOB-10D,bbob|f9|d10,de,7.8
+BBOB-10D,bbob|f9|d10,eda,11.6
+BBOB-10D,bbob|f9|d10,eo,13.6
+BBOB-10D,bbob|f9|d10,es,6.2
+BBOB-10D,bbob|f9|d10,ga,11.4
+BBOB-10D,bbob|f9|d10,gwo,9.6
+BBOB-10D,bbob|f9|d10,hho,14.8
+BBOB-10D,bbob|f9|d10,ls,2.0
+BBOB-10D,bbob|f9|d10,mpa,8.6
+BBOB-10D,bbob|f9|d10,pso,4.0
+BBOB-10D,bbob|f9|d10,rime,5.0
+BBOB-10D,bbob|f9|d10,rs,17.0
+BBOB-10D,bbob|f9|d10,sa,15.8
+BBOB-10D,bbob|f9|d10,sma,18.0
+BBOB-10D,bbob|f9|d10,ts,13.8
+BBOB-10D,bbob|f9|d10,woa,7.8
+BBOB-20D,bbob|f10|d20,aco,10.4
+BBOB-20D,bbob|f10|d20,cmaes,1.0
+BBOB-20D,bbob|f10|d20,de,3.0
+BBOB-20D,bbob|f10|d20,eda,11.8
+BBOB-20D,bbob|f10|d20,eo,16.4
+BBOB-20D,bbob|f10|d20,es,5.0
+BBOB-20D,bbob|f10|d20,ga,6.8
+BBOB-20D,bbob|f10|d20,gwo,10.6
+BBOB-20D,bbob|f10|d20,hho,16.4
+BBOB-20D,bbob|f10|d20,ls,2.0
+BBOB-20D,bbob|f10|d20,mpa,9.8
+BBOB-20D,bbob|f10|d20,pso,6.6
+BBOB-20D,bbob|f10|d20,rime,4.0
+BBOB-20D,bbob|f10|d20,rs,15.4
+BBOB-20D,bbob|f10|d20,sa,14.0
+BBOB-20D,bbob|f10|d20,sma,17.8
+BBOB-20D,bbob|f10|d20,ts,12.4
+BBOB-20D,bbob|f10|d20,woa,7.6
+BBOB-20D,bbob|f11|d20,aco,5.0
+BBOB-20D,bbob|f11|d20,cmaes,1.0
+BBOB-20D,bbob|f11|d20,de,2.0
+BBOB-20D,bbob|f11|d20,eda,13.8
+BBOB-20D,bbob|f11|d20,eo,12.8
+BBOB-20D,bbob|f11|d20,es,15.8
+BBOB-20D,bbob|f11|d20,ga,3.0
+BBOB-20D,bbob|f11|d20,gwo,8.6
+BBOB-20D,bbob|f11|d20,hho,17.2
+BBOB-20D,bbob|f11|d20,ls,15.2
+BBOB-20D,bbob|f11|d20,mpa,6.0
+BBOB-20D,bbob|f11|d20,pso,4.0
+BBOB-20D,bbob|f11|d20,rime,7.8
+BBOB-20D,bbob|f11|d20,rs,10.8
+BBOB-20D,bbob|f11|d20,sa,11.6
+BBOB-20D,bbob|f11|d20,sma,17.8
+BBOB-20D,bbob|f11|d20,ts,11.0
+BBOB-20D,bbob|f11|d20,woa,7.6
+BBOB-20D,bbob|f12|d20,aco,3.4
+BBOB-20D,bbob|f12|d20,cmaes,1.0
+BBOB-20D,bbob|f12|d20,de,4.2
+BBOB-20D,bbob|f12|d20,eda,9.2
+BBOB-20D,bbob|f12|d20,eo,15.6
+BBOB-20D,bbob|f12|d20,es,2.0
+BBOB-20D,bbob|f12|d20,ga,7.0
+BBOB-20D,bbob|f12|d20,gwo,10.0
+BBOB-20D,bbob|f12|d20,hho,17.0
+BBOB-20D,bbob|f12|d20,ls,4.4
+BBOB-20D,bbob|f12|d20,mpa,12.8
+BBOB-20D,bbob|f12|d20,pso,11.4
+BBOB-20D,bbob|f12|d20,rime,6.0
+BBOB-20D,bbob|f12|d20,rs,15.4
+BBOB-20D,bbob|f12|d20,sa,13.8
+BBOB-20D,bbob|f12|d20,sma,18.0
+BBOB-20D,bbob|f12|d20,ts,11.4
+BBOB-20D,bbob|f12|d20,woa,8.4
+BBOB-20D,bbob|f13|d20,aco,2.2
+BBOB-20D,bbob|f13|d20,cmaes,1.0
+BBOB-20D,bbob|f13|d20,de,5.4
+BBOB-20D,bbob|f13|d20,eda,8.2
+BBOB-20D,bbob|f13|d20,eo,16.2
+BBOB-20D,bbob|f13|d20,es,3.2
+BBOB-20D,bbob|f13|d20,ga,7.0
+BBOB-20D,bbob|f13|d20,gwo,11.0
+BBOB-20D,bbob|f13|d20,hho,16.8
+BBOB-20D,bbob|f13|d20,ls,5.0
+BBOB-20D,bbob|f13|d20,mpa,13.6
+BBOB-20D,bbob|f13|d20,pso,10.4
+BBOB-20D,bbob|f13|d20,rime,4.2
+BBOB-20D,bbob|f13|d20,rs,15.0
+BBOB-20D,bbob|f13|d20,sa,12.4
+BBOB-20D,bbob|f13|d20,sma,18.0
+BBOB-20D,bbob|f13|d20,ts,11.6
+BBOB-20D,bbob|f13|d20,woa,9.8
+BBOB-20D,bbob|f14|d20,aco,6.0
+BBOB-20D,bbob|f14|d20,cmaes,1.0
+BBOB-20D,bbob|f14|d20,de,3.0
+BBOB-20D,bbob|f14|d20,eda,11.0
+BBOB-20D,bbob|f14|d20,eo,15.6
+BBOB-20D,bbob|f14|d20,es,4.0
+BBOB-20D,bbob|f14|d20,ga,7.0
+BBOB-20D,bbob|f14|d20,gwo,9.6
+BBOB-20D,bbob|f14|d20,hho,16.8
+BBOB-20D,bbob|f14|d20,ls,2.0
+BBOB-20D,bbob|f14|d20,mpa,14.0
+BBOB-20D,bbob|f14|d20,pso,12.2
+BBOB-20D,bbob|f14|d20,rime,5.0
+BBOB-20D,bbob|f14|d20,rs,15.6
+BBOB-20D,bbob|f14|d20,sa,11.4
+BBOB-20D,bbob|f14|d20,sma,18.0
+BBOB-20D,bbob|f14|d20,ts,10.2
+BBOB-20D,bbob|f14|d20,woa,8.6
+BBOB-20D,bbob|f15|d20,aco,8.0
+BBOB-20D,bbob|f15|d20,cmaes,1.0
+BBOB-20D,bbob|f15|d20,de,2.2
+BBOB-20D,bbob|f15|d20,eda,4.8
+BBOB-20D,bbob|f15|d20,eo,15.2
+BBOB-20D,bbob|f15|d20,es,2.8
+BBOB-20D,bbob|f15|d20,ga,6.0
+BBOB-20D,bbob|f15|d20,gwo,10.0
+BBOB-20D,bbob|f15|d20,hho,17.0
+BBOB-20D,bbob|f15|d20,ls,8.2
+BBOB-20D,bbob|f15|d20,mpa,13.4
+BBOB-20D,bbob|f15|d20,pso,7.8
+BBOB-20D,bbob|f15|d20,rime,4.2
+BBOB-20D,bbob|f15|d20,rs,15.8
+BBOB-20D,bbob|f15|d20,sa,13.6
+BBOB-20D,bbob|f15|d20,sma,18.0
+BBOB-20D,bbob|f15|d20,ts,11.4
+BBOB-20D,bbob|f15|d20,woa,11.6
+BBOB-20D,bbob|f16|d20,aco,14.0
+BBOB-20D,bbob|f16|d20,cmaes,2.4
+BBOB-20D,bbob|f16|d20,de,7.6
+BBOB-20D,bbob|f16|d20,eda,7.8
+BBOB-20D,bbob|f16|d20,eo,18.0
+BBOB-20D,bbob|f16|d20,es,2.2
+BBOB-20D,bbob|f16|d20,ga,6.4
+BBOB-20D,bbob|f16|d20,gwo,10.4
+BBOB-20D,bbob|f16|d20,hho,16.0
+BBOB-20D,bbob|f16|d20,ls,4.6
+BBOB-20D,bbob|f16|d20,mpa,10.6
+BBOB-20D,bbob|f16|d20,pso,5.0
+BBOB-20D,bbob|f16|d20,rime,1.4
+BBOB-20D,bbob|f16|d20,rs,13.6
+BBOB-20D,bbob|f16|d20,sa,13.4
+BBOB-20D,bbob|f16|d20,sma,17.0
+BBOB-20D,bbob|f16|d20,ts,13.0
+BBOB-20D,bbob|f16|d20,woa,7.6
+BBOB-20D,bbob|f17|d20,aco,2.0
+BBOB-20D,bbob|f17|d20,cmaes,1.0
+BBOB-20D,bbob|f17|d20,de,4.8
+BBOB-20D,bbob|f17|d20,eda,7.2
+BBOB-20D,bbob|f17|d20,eo,15.4
+BBOB-20D,bbob|f17|d20,es,3.0
+BBOB-20D,bbob|f17|d20,ga,6.0
+BBOB-20D,bbob|f17|d20,gwo,7.8
+BBOB-20D,bbob|f17|d20,hho,17.0
+BBOB-20D,bbob|f17|d20,ls,14.0
+BBOB-20D,bbob|f17|d20,mpa,13.0
+BBOB-20D,bbob|f17|d20,pso,10.6
+BBOB-20D,bbob|f17|d20,rime,4.2
+BBOB-20D,bbob|f17|d20,rs,15.2
+BBOB-20D,bbob|f17|d20,sa,12.4
+BBOB-20D,bbob|f17|d20,sma,18.0
+BBOB-20D,bbob|f17|d20,ts,10.0
+BBOB-20D,bbob|f17|d20,woa,9.4
+BBOB-20D,bbob|f18|d20,aco,4.4
+BBOB-20D,bbob|f18|d20,cmaes,1.0
+BBOB-20D,bbob|f18|d20,de,4.2
+BBOB-20D,bbob|f18|d20,eda,7.8
+BBOB-20D,bbob|f18|d20,eo,15.4
+BBOB-20D,bbob|f18|d20,es,2.0
+BBOB-20D,bbob|f18|d20,ga,6.0
+BBOB-20D,bbob|f18|d20,gwo,7.4
+BBOB-20D,bbob|f18|d20,hho,16.8
+BBOB-20D,bbob|f18|d20,ls,14.2
+BBOB-20D,bbob|f18|d20,mpa,13.0
+BBOB-20D,bbob|f18|d20,pso,9.8
+BBOB-20D,bbob|f18|d20,rime,3.4
+BBOB-20D,bbob|f18|d20,rs,15.6
+BBOB-20D,bbob|f18|d20,sa,12.0
+BBOB-20D,bbob|f18|d20,sma,18.0
+BBOB-20D,bbob|f18|d20,ts,10.4
+BBOB-20D,bbob|f18|d20,woa,9.6
+BBOB-20D,bbob|f19|d20,aco,12.6
+BBOB-20D,bbob|f19|d20,cmaes,3.0
+BBOB-20D,bbob|f19|d20,de,9.2
+BBOB-20D,bbob|f19|d20,eda,4.0
+BBOB-20D,bbob|f19|d20,eo,11.8
+BBOB-20D,bbob|f19|d20,es,5.0
+BBOB-20D,bbob|f19|d20,ga,7.8
+BBOB-20D,bbob|f19|d20,gwo,2.0
+BBOB-20D,bbob|f19|d20,hho,16.0
+BBOB-20D,bbob|f19|d20,ls,6.6
+BBOB-20D,bbob|f19|d20,mpa,11.6
+BBOB-20D,bbob|f19|d20,pso,6.6
+BBOB-20D,bbob|f19|d20,rime,9.8
+BBOB-20D,bbob|f19|d20,rs,17.0
+BBOB-20D,bbob|f19|d20,sa,15.0
+BBOB-20D,bbob|f19|d20,sma,18.0
+BBOB-20D,bbob|f19|d20,ts,14.0
+BBOB-20D,bbob|f19|d20,woa,1.0
+BBOB-20D,bbob|f1|d20,aco,1.3
+BBOB-20D,bbob|f1|d20,cmaes,4.0
+BBOB-20D,bbob|f1|d20,de,5.0
+BBOB-20D,bbob|f1|d20,eda,7.8
+BBOB-20D,bbob|f1|d20,eo,16.4
+BBOB-20D,bbob|f1|d20,es,2.0
+BBOB-20D,bbob|f1|d20,ga,7.2
+BBOB-20D,bbob|f1|d20,gwo,10.2
+BBOB-20D,bbob|f1|d20,hho,15.4
+BBOB-20D,bbob|f1|d20,ls,2.7
+BBOB-20D,bbob|f1|d20,mpa,12.8
+BBOB-20D,bbob|f1|d20,pso,11.2
+BBOB-20D,bbob|f1|d20,rime,6.0
+BBOB-20D,bbob|f1|d20,rs,16.2
+BBOB-20D,bbob|f1|d20,sa,13.2
+BBOB-20D,bbob|f1|d20,sma,18.0
+BBOB-20D,bbob|f1|d20,ts,12.4
+BBOB-20D,bbob|f1|d20,woa,9.2
+BBOB-20D,bbob|f20|d20,aco,9.0
+BBOB-20D,bbob|f20|d20,cmaes,5.8
+BBOB-20D,bbob|f20|d20,de,1.0
+BBOB-20D,bbob|f20|d20,eda,7.0
+BBOB-20D,bbob|f20|d20,eo,13.4
+BBOB-20D,bbob|f20|d20,es,4.0
+BBOB-20D,bbob|f20|d20,ga,8.0
+BBOB-20D,bbob|f20|d20,gwo,11.0
+BBOB-20D,bbob|f20|d20,hho,17.0
+BBOB-20D,bbob|f20|d20,ls,5.0
+BBOB-20D,bbob|f20|d20,mpa,13.8
+BBOB-20D,bbob|f20|d20,pso,3.2
+BBOB-20D,bbob|f20|d20,rime,2.0
+BBOB-20D,bbob|f20|d20,rs,16.0
+BBOB-20D,bbob|f20|d20,sa,14.6
+BBOB-20D,bbob|f20|d20,sma,18.0
+BBOB-20D,bbob|f20|d20,ts,12.2
+BBOB-20D,bbob|f20|d20,woa,10.0
+BBOB-20D,bbob|f21|d20,aco,1.4
+BBOB-20D,bbob|f21|d20,cmaes,6.4
+BBOB-20D,bbob|f21|d20,de,3.0
+BBOB-20D,bbob|f21|d20,eda,12.4
+BBOB-20D,bbob|f21|d20,eo,16.6
+BBOB-20D,bbob|f21|d20,es,2.6
+BBOB-20D,bbob|f21|d20,ga,8.2
+BBOB-20D,bbob|f21|d20,gwo,9.0
+BBOB-20D,bbob|f21|d20,hho,16.4
+BBOB-20D,bbob|f21|d20,ls,9.8
+BBOB-20D,bbob|f21|d20,mpa,12.4
+BBOB-20D,bbob|f21|d20,pso,11.0
+BBOB-20D,bbob|f21|d20,rime,3.6
+BBOB-20D,bbob|f21|d20,rs,15.0
+BBOB-20D,bbob|f21|d20,sa,9.4
+BBOB-20D,bbob|f21|d20,sma,18.0
+BBOB-20D,bbob|f21|d20,ts,10.0
+BBOB-20D,bbob|f21|d20,woa,5.8
+BBOB-20D,bbob|f22|d20,aco,1.7
+BBOB-20D,bbob|f22|d20,cmaes,6.2
+BBOB-20D,bbob|f22|d20,de,3.2
+BBOB-20D,bbob|f22|d20,eda,10.8
+BBOB-20D,bbob|f22|d20,eo,16.8
+BBOB-20D,bbob|f22|d20,es,1.7
+BBOB-20D,bbob|f22|d20,ga,4.4
+BBOB-20D,bbob|f22|d20,gwo,9.6
+BBOB-20D,bbob|f22|d20,hho,16.2
+BBOB-20D,bbob|f22|d20,ls,10.2
+BBOB-20D,bbob|f22|d20,mpa,11.4
+BBOB-20D,bbob|f22|d20,pso,11.4
+BBOB-20D,bbob|f22|d20,rime,5.2
+BBOB-20D,bbob|f22|d20,rs,15.0
+BBOB-20D,bbob|f22|d20,sa,10.8
+BBOB-20D,bbob|f22|d20,sma,18.0
+BBOB-20D,bbob|f22|d20,ts,10.2
+BBOB-20D,bbob|f22|d20,woa,8.2
+BBOB-20D,bbob|f23|d20,aco,10.4
+BBOB-20D,bbob|f23|d20,cmaes,15.0
+BBOB-20D,bbob|f23|d20,de,12.0
+BBOB-20D,bbob|f23|d20,eda,3.0
+BBOB-20D,bbob|f23|d20,eo,16.8
+BBOB-20D,bbob|f23|d20,es,1.0
+BBOB-20D,bbob|f23|d20,ga,11.2
+BBOB-20D,bbob|f23|d20,gwo,9.2
+BBOB-20D,bbob|f23|d20,hho,18.0
+BBOB-20D,bbob|f23|d20,ls,3.8
+BBOB-20D,bbob|f23|d20,mpa,6.0
+BBOB-20D,bbob|f23|d20,pso,5.4
+BBOB-20D,bbob|f23|d20,rime,2.2
+BBOB-20D,bbob|f23|d20,rs,12.6
+BBOB-20D,bbob|f23|d20,sa,11.0
+BBOB-20D,bbob|f23|d20,sma,16.2
+BBOB-20D,bbob|f23|d20,ts,10.6
+BBOB-20D,bbob|f23|d20,woa,6.6
+BBOB-20D,bbob|f24|d20,aco,8.2
+BBOB-20D,bbob|f24|d20,cmaes,3.8
+BBOB-20D,bbob|f24|d20,de,5.6
+BBOB-20D,bbob|f24|d20,eda,2.4
+BBOB-20D,bbob|f24|d20,eo,13.0
+BBOB-20D,bbob|f24|d20,es,1.4
+BBOB-20D,bbob|f24|d20,ga,6.8
+BBOB-20D,bbob|f24|d20,gwo,11.6
+BBOB-20D,bbob|f24|d20,hho,16.4
+BBOB-20D,bbob|f24|d20,ls,8.8
+BBOB-20D,bbob|f24|d20,mpa,11.4
+BBOB-20D,bbob|f24|d20,pso,3.4
+BBOB-20D,bbob|f24|d20,rime,4.6
+BBOB-20D,bbob|f24|d20,rs,16.6
+BBOB-20D,bbob|f24|d20,sa,15.0
+BBOB-20D,bbob|f24|d20,sma,18.0
+BBOB-20D,bbob|f24|d20,ts,14.0
+BBOB-20D,bbob|f24|d20,woa,10.0
+BBOB-20D,bbob|f2|d20,aco,1.0
+BBOB-20D,bbob|f2|d20,cmaes,2.0
+BBOB-20D,bbob|f2|d20,de,3.0
+BBOB-20D,bbob|f2|d20,eda,7.8
+BBOB-20D,bbob|f2|d20,eo,17.0
+BBOB-20D,bbob|f2|d20,es,6.0
+BBOB-20D,bbob|f2|d20,ga,7.2
+BBOB-20D,bbob|f2|d20,gwo,12.8
+BBOB-20D,bbob|f2|d20,hho,16.2
+BBOB-20D,bbob|f2|d20,ls,4.0
+BBOB-20D,bbob|f2|d20,mpa,10.8
+BBOB-20D,bbob|f2|d20,pso,9.8
+BBOB-20D,bbob|f2|d20,rime,5.0
+BBOB-20D,bbob|f2|d20,rs,15.0
+BBOB-20D,bbob|f2|d20,sa,14.0
+BBOB-20D,bbob|f2|d20,sma,17.8
+BBOB-20D,bbob|f2|d20,ts,12.0
+BBOB-20D,bbob|f2|d20,woa,9.6
+BBOB-20D,bbob|f3|d20,aco,8.2
+BBOB-20D,bbob|f3|d20,cmaes,2.0
+BBOB-20D,bbob|f3|d20,de,1.0
+BBOB-20D,bbob|f3|d20,eda,4.6
+BBOB-20D,bbob|f3|d20,eo,15.6
+BBOB-20D,bbob|f3|d20,es,3.0
+BBOB-20D,bbob|f3|d20,ga,6.8
+BBOB-20D,bbob|f3|d20,gwo,11.2
+BBOB-20D,bbob|f3|d20,hho,17.0
+BBOB-20D,bbob|f3|d20,ls,9.2
+BBOB-20D,bbob|f3|d20,mpa,8.0
+BBOB-20D,bbob|f3|d20,pso,7.8
+BBOB-20D,bbob|f3|d20,rime,4.4
+BBOB-20D,bbob|f3|d20,rs,15.4
+BBOB-20D,bbob|f3|d20,sa,14.0
+BBOB-20D,bbob|f3|d20,sma,18.0
+BBOB-20D,bbob|f3|d20,ts,13.0
+BBOB-20D,bbob|f3|d20,woa,11.8
+BBOB-20D,bbob|f4|d20,aco,5.8
+BBOB-20D,bbob|f4|d20,cmaes,1.8
+BBOB-20D,bbob|f4|d20,de,1.2
+BBOB-20D,bbob|f4|d20,eda,8.2
+BBOB-20D,bbob|f4|d20,eo,15.4
+BBOB-20D,bbob|f4|d20,es,3.0
+BBOB-20D,bbob|f4|d20,ga,6.0
+BBOB-20D,bbob|f4|d20,gwo,10.8
+BBOB-20D,bbob|f4|d20,hho,17.0
+BBOB-20D,bbob|f4|d20,ls,11.0
+BBOB-20D,bbob|f4|d20,mpa,8.0
+BBOB-20D,bbob|f4|d20,pso,7.0
+BBOB-20D,bbob|f4|d20,rime,4.0
+BBOB-20D,bbob|f4|d20,rs,15.6
+BBOB-20D,bbob|f4|d20,sa,14.0
+BBOB-20D,bbob|f4|d20,sma,18.0
+BBOB-20D,bbob|f4|d20,ts,13.0
+BBOB-20D,bbob|f4|d20,woa,11.2
+BBOB-20D,bbob|f5|d20,aco,5.0
+BBOB-20D,bbob|f5|d20,cmaes,4.0
+BBOB-20D,bbob|f5|d20,de,2.0
+BBOB-20D,bbob|f5|d20,eda,14.0
+BBOB-20D,bbob|f5|d20,eo,18.0
+BBOB-20D,bbob|f5|d20,es,8.0
+BBOB-20D,bbob|f5|d20,ga,7.0
+BBOB-20D,bbob|f5|d20,gwo,12.8
+BBOB-20D,bbob|f5|d20,hho,15.4
+BBOB-20D,bbob|f5|d20,ls,10.8
+BBOB-20D,bbob|f5|d20,mpa,2.0
+BBOB-20D,bbob|f5|d20,pso,12.2
+BBOB-20D,bbob|f5|d20,rime,6.0
+BBOB-20D,bbob|f5|d20,rs,17.0
+BBOB-20D,bbob|f5|d20,sa,10.0
+BBOB-20D,bbob|f5|d20,sma,15.6
+BBOB-20D,bbob|f5|d20,ts,9.2
+BBOB-20D,bbob|f5|d20,woa,2.0
+BBOB-20D,bbob|f6|d20,aco,4.0
+BBOB-20D,bbob|f6|d20,cmaes,1.4
+BBOB-20D,bbob|f6|d20,de,1.6
+BBOB-20D,bbob|f6|d20,eda,10.2
+BBOB-20D,bbob|f6|d20,eo,17.4
+BBOB-20D,bbob|f6|d20,es,6.0
+BBOB-20D,bbob|f6|d20,ga,7.0
+BBOB-20D,bbob|f6|d20,gwo,9.4
+BBOB-20D,bbob|f6|d20,hho,15.4
+BBOB-20D,bbob|f6|d20,ls,3.0
+BBOB-20D,bbob|f6|d20,mpa,12.6
+BBOB-20D,bbob|f6|d20,pso,13.2
+BBOB-20D,bbob|f6|d20,rime,5.0
+BBOB-20D,bbob|f6|d20,rs,15.8
+BBOB-20D,bbob|f6|d20,sa,13.2
+BBOB-20D,bbob|f6|d20,sma,17.4
+BBOB-20D,bbob|f6|d20,ts,10.4
+BBOB-20D,bbob|f6|d20,woa,8.0
+BBOB-20D,bbob|f7|d20,aco,3.2
+BBOB-20D,bbob|f7|d20,cmaes,1.8
+BBOB-20D,bbob|f7|d20,de,5.2
+BBOB-20D,bbob|f7|d20,eda,9.6
+BBOB-20D,bbob|f7|d20,eo,16.4
+BBOB-20D,bbob|f7|d20,es,4.0
+BBOB-20D,bbob|f7|d20,ga,5.6
+BBOB-20D,bbob|f7|d20,gwo,8.8
+BBOB-20D,bbob|f7|d20,hho,16.6
+BBOB-20D,bbob|f7|d20,ls,7.8
+BBOB-20D,bbob|f7|d20,mpa,13.8
+BBOB-20D,bbob|f7|d20,pso,12.6
+BBOB-20D,bbob|f7|d20,rime,1.2
+BBOB-20D,bbob|f7|d20,rs,15.2
+BBOB-20D,bbob|f7|d20,sa,12.6
+BBOB-20D,bbob|f7|d20,sma,17.8
+BBOB-20D,bbob|f7|d20,ts,11.0
+BBOB-20D,bbob|f7|d20,woa,7.8
+BBOB-20D,bbob|f8|d20,aco,3.0
+BBOB-20D,bbob|f8|d20,cmaes,1.0
+BBOB-20D,bbob|f8|d20,de,4.8
+BBOB-20D,bbob|f8|d20,eda,8.2
+BBOB-20D,bbob|f8|d20,eo,15.0
+BBOB-20D,bbob|f8|d20,es,5.8
+BBOB-20D,bbob|f8|d20,ga,7.0
+BBOB-20D,bbob|f8|d20,gwo,10.2
+BBOB-20D,bbob|f8|d20,hho,17.0
+BBOB-20D,bbob|f8|d20,ls,2.0
+BBOB-20D,bbob|f8|d20,mpa,13.0
+BBOB-20D,bbob|f8|d20,pso,10.0
+BBOB-20D,bbob|f8|d20,rime,4.4
+BBOB-20D,bbob|f8|d20,rs,16.0
+BBOB-20D,bbob|f8|d20,sa,13.8
+BBOB-20D,bbob|f8|d20,sma,18.0
+BBOB-20D,bbob|f8|d20,ts,11.8
+BBOB-20D,bbob|f8|d20,woa,10.0
+BBOB-20D,bbob|f9|d20,aco,3.8
+BBOB-20D,bbob|f9|d20,cmaes,1.0
+BBOB-20D,bbob|f9|d20,de,6.0
+BBOB-20D,bbob|f9|d20,eda,10.2
+BBOB-20D,bbob|f9|d20,eo,12.4
+BBOB-20D,bbob|f9|d20,es,7.4
+BBOB-20D,bbob|f9|d20,ga,10.8
+BBOB-20D,bbob|f9|d20,gwo,8.8
+BBOB-20D,bbob|f9|d20,hho,16.0
+BBOB-20D,bbob|f9|d20,ls,2.0
+BBOB-20D,bbob|f9|d20,mpa,12.6
+BBOB-20D,bbob|f9|d20,pso,3.2
+BBOB-20D,bbob|f9|d20,rime,5.0
+BBOB-20D,bbob|f9|d20,rs,17.0
+BBOB-20D,bbob|f9|d20,sa,15.0
+BBOB-20D,bbob|f9|d20,sma,18.0
+BBOB-20D,bbob|f9|d20,ts,14.0
+BBOB-20D,bbob|f9|d20,woa,7.8
+CEC 2017,cec2017|cec2017_f10|d10,aco,3.0
+CEC 2017,cec2017|cec2017_f10|d10,cmaes,1.0
+CEC 2017,cec2017|cec2017_f10|d10,de,2.0
+CEC 2017,cec2017|cec2017_f10|d10,eda,14.0
+CEC 2017,cec2017|cec2017_f10|d10,eo,16.0
+CEC 2017,cec2017|cec2017_f10|d10,es,6.0
+CEC 2017,cec2017|cec2017_f10|d10,ga,7.0
+CEC 2017,cec2017|cec2017_f10|d10,gwo,12.0
+CEC 2017,cec2017|cec2017_f10|d10,hho,17.0
+CEC 2017,cec2017|cec2017_f10|d10,ls,8.0
+CEC 2017,cec2017|cec2017_f10|d10,mpa,11.0
+CEC 2017,cec2017|cec2017_f10|d10,pso,5.0
+CEC 2017,cec2017|cec2017_f10|d10,rime,4.0
+CEC 2017,cec2017|cec2017_f10|d10,rs,15.0
+CEC 2017,cec2017|cec2017_f10|d10,sa,13.0
+CEC 2017,cec2017|cec2017_f10|d10,sma,18.0
+CEC 2017,cec2017|cec2017_f10|d10,ts,10.0
+CEC 2017,cec2017|cec2017_f10|d10,woa,9.0
+CEC 2017,cec2017|cec2017_f10|d30,aco,5.0
+CEC 2017,cec2017|cec2017_f10|d30,cmaes,1.0
+CEC 2017,cec2017|cec2017_f10|d30,de,3.0
+CEC 2017,cec2017|cec2017_f10|d30,eda,6.0
+CEC 2017,cec2017|cec2017_f10|d30,eo,18.0
+CEC 2017,cec2017|cec2017_f10|d30,es,9.0
+CEC 2017,cec2017|cec2017_f10|d30,ga,7.0
+CEC 2017,cec2017|cec2017_f10|d30,gwo,10.0
+CEC 2017,cec2017|cec2017_f10|d30,hho,15.0
+CEC 2017,cec2017|cec2017_f10|d30,ls,4.0
+CEC 2017,cec2017|cec2017_f10|d30,mpa,12.0
+CEC 2017,cec2017|cec2017_f10|d30,pso,11.0
+CEC 2017,cec2017|cec2017_f10|d30,rime,2.0
+CEC 2017,cec2017|cec2017_f10|d30,rs,16.0
+CEC 2017,cec2017|cec2017_f10|d30,sa,14.0
+CEC 2017,cec2017|cec2017_f10|d30,sma,17.0
+CEC 2017,cec2017|cec2017_f10|d30,ts,13.0
+CEC 2017,cec2017|cec2017_f10|d30,woa,8.0
+CEC 2017,cec2017|cec2017_f11|d10,aco,9.0
+CEC 2017,cec2017|cec2017_f11|d10,cmaes,1.0
+CEC 2017,cec2017|cec2017_f11|d10,de,2.0
+CEC 2017,cec2017|cec2017_f11|d10,eda,8.0
+CEC 2017,cec2017|cec2017_f11|d10,eo,17.0
+CEC 2017,cec2017|cec2017_f11|d10,es,6.0
+CEC 2017,cec2017|cec2017_f11|d10,ga,11.0
+CEC 2017,cec2017|cec2017_f11|d10,gwo,12.0
+CEC 2017,cec2017|cec2017_f11|d10,hho,16.0
+CEC 2017,cec2017|cec2017_f11|d10,ls,3.0
+CEC 2017,cec2017|cec2017_f11|d10,mpa,5.0
+CEC 2017,cec2017|cec2017_f11|d10,pso,4.0
+CEC 2017,cec2017|cec2017_f11|d10,rime,7.0
+CEC 2017,cec2017|cec2017_f11|d10,rs,15.0
+CEC 2017,cec2017|cec2017_f11|d10,sa,14.0
+CEC 2017,cec2017|cec2017_f11|d10,sma,18.0
+CEC 2017,cec2017|cec2017_f11|d10,ts,13.0
+CEC 2017,cec2017|cec2017_f11|d10,woa,10.0
+CEC 2017,cec2017|cec2017_f11|d30,aco,6.0
+CEC 2017,cec2017|cec2017_f11|d30,cmaes,1.0
+CEC 2017,cec2017|cec2017_f11|d30,de,2.0
+CEC 2017,cec2017|cec2017_f11|d30,eda,7.0
+CEC 2017,cec2017|cec2017_f11|d30,eo,17.0
+CEC 2017,cec2017|cec2017_f11|d30,es,5.0
+CEC 2017,cec2017|cec2017_f11|d30,ga,8.0
+CEC 2017,cec2017|cec2017_f11|d30,gwo,10.0
+CEC 2017,cec2017|cec2017_f11|d30,hho,16.0
+CEC 2017,cec2017|cec2017_f11|d30,ls,3.0
+CEC 2017,cec2017|cec2017_f11|d30,mpa,11.0
+CEC 2017,cec2017|cec2017_f11|d30,pso,13.0
+CEC 2017,cec2017|cec2017_f11|d30,rime,4.0
+CEC 2017,cec2017|cec2017_f11|d30,rs,15.0
+CEC 2017,cec2017|cec2017_f11|d30,sa,14.0
+CEC 2017,cec2017|cec2017_f11|d30,sma,18.0
+CEC 2017,cec2017|cec2017_f11|d30,ts,12.0
+CEC 2017,cec2017|cec2017_f11|d30,woa,9.0
+CEC 2017,cec2017|cec2017_f12|d10,aco,12.0
+CEC 2017,cec2017|cec2017_f12|d10,cmaes,1.0
+CEC 2017,cec2017|cec2017_f12|d10,de,2.0
+CEC 2017,cec2017|cec2017_f12|d10,eda,3.0
+CEC 2017,cec2017|cec2017_f12|d10,eo,17.0
+CEC 2017,cec2017|cec2017_f12|d10,es,9.0
+CEC 2017,cec2017|cec2017_f12|d10,ga,10.0
+CEC 2017,cec2017|cec2017_f12|d10,gwo,11.0
+CEC 2017,cec2017|cec2017_f12|d10,hho,15.0
+CEC 2017,cec2017|cec2017_f12|d10,ls,5.0
+CEC 2017,cec2017|cec2017_f12|d10,mpa,8.0
+CEC 2017,cec2017|cec2017_f12|d10,pso,6.0
+CEC 2017,cec2017|cec2017_f12|d10,rime,4.0
+CEC 2017,cec2017|cec2017_f12|d10,rs,16.0
+CEC 2017,cec2017|cec2017_f12|d10,sa,14.0
+CEC 2017,cec2017|cec2017_f12|d10,sma,18.0
+CEC 2017,cec2017|cec2017_f12|d10,ts,13.0
+CEC 2017,cec2017|cec2017_f12|d10,woa,7.0
+CEC 2017,cec2017|cec2017_f12|d30,aco,3.0
+CEC 2017,cec2017|cec2017_f12|d30,cmaes,1.0
+CEC 2017,cec2017|cec2017_f12|d30,de,2.0
+CEC 2017,cec2017|cec2017_f12|d30,eda,7.0
+CEC 2017,cec2017|cec2017_f12|d30,eo,17.0
+CEC 2017,cec2017|cec2017_f12|d30,es,5.0
+CEC 2017,cec2017|cec2017_f12|d30,ga,8.0
+CEC 2017,cec2017|cec2017_f12|d30,gwo,13.0
+CEC 2017,cec2017|cec2017_f12|d30,hho,16.0
+CEC 2017,cec2017|cec2017_f12|d30,ls,4.0
+CEC 2017,cec2017|cec2017_f12|d30,mpa,10.0
+CEC 2017,cec2017|cec2017_f12|d30,pso,11.0
+CEC 2017,cec2017|cec2017_f12|d30,rime,6.0
+CEC 2017,cec2017|cec2017_f12|d30,rs,15.0
+CEC 2017,cec2017|cec2017_f12|d30,sa,14.0
+CEC 2017,cec2017|cec2017_f12|d30,sma,18.0
+CEC 2017,cec2017|cec2017_f12|d30,ts,12.0
+CEC 2017,cec2017|cec2017_f12|d30,woa,9.0
+CEC 2017,cec2017|cec2017_f13|d10,aco,5.0
+CEC 2017,cec2017|cec2017_f13|d10,cmaes,1.0
+CEC 2017,cec2017|cec2017_f13|d10,de,2.0
+CEC 2017,cec2017|cec2017_f13|d10,eda,14.0
+CEC 2017,cec2017|cec2017_f13|d10,eo,16.0
+CEC 2017,cec2017|cec2017_f13|d10,es,13.0
+CEC 2017,cec2017|cec2017_f13|d10,ga,4.0
+CEC 2017,cec2017|cec2017_f13|d10,gwo,12.0
+CEC 2017,cec2017|cec2017_f13|d10,hho,15.0
+CEC 2017,cec2017|cec2017_f13|d10,ls,17.0
+CEC 2017,cec2017|cec2017_f13|d10,mpa,9.0
+CEC 2017,cec2017|cec2017_f13|d10,pso,3.0
+CEC 2017,cec2017|cec2017_f13|d10,rime,6.0
+CEC 2017,cec2017|cec2017_f13|d10,rs,11.0
+CEC 2017,cec2017|cec2017_f13|d10,sa,10.0
+CEC 2017,cec2017|cec2017_f13|d10,sma,18.0
+CEC 2017,cec2017|cec2017_f13|d10,ts,8.0
+CEC 2017,cec2017|cec2017_f13|d10,woa,7.0
+CEC 2017,cec2017|cec2017_f13|d30,aco,9.0
+CEC 2017,cec2017|cec2017_f13|d30,cmaes,1.0
+CEC 2017,cec2017|cec2017_f13|d30,de,2.0
+CEC 2017,cec2017|cec2017_f13|d30,eda,15.0
+CEC 2017,cec2017|cec2017_f13|d30,eo,16.0
+CEC 2017,cec2017|cec2017_f13|d30,es,11.0
+CEC 2017,cec2017|cec2017_f13|d30,ga,5.0
+CEC 2017,cec2017|cec2017_f13|d30,gwo,13.0
+CEC 2017,cec2017|cec2017_f13|d30,hho,17.0
+CEC 2017,cec2017|cec2017_f13|d30,ls,4.0
+CEC 2017,cec2017|cec2017_f13|d30,mpa,8.0
+CEC 2017,cec2017|cec2017_f13|d30,pso,3.0
+CEC 2017,cec2017|cec2017_f13|d30,rime,6.0
+CEC 2017,cec2017|cec2017_f13|d30,rs,14.0
+CEC 2017,cec2017|cec2017_f13|d30,sa,12.0
+CEC 2017,cec2017|cec2017_f13|d30,sma,18.0
+CEC 2017,cec2017|cec2017_f13|d30,ts,10.0
+CEC 2017,cec2017|cec2017_f13|d30,woa,7.0
+CEC 2017,cec2017|cec2017_f14|d10,aco,6.0
+CEC 2017,cec2017|cec2017_f14|d10,cmaes,1.0
+CEC 2017,cec2017|cec2017_f14|d10,de,2.0
+CEC 2017,cec2017|cec2017_f14|d10,eda,15.0
+CEC 2017,cec2017|cec2017_f14|d10,eo,17.0
+CEC 2017,cec2017|cec2017_f14|d10,es,11.0
+CEC 2017,cec2017|cec2017_f14|d10,ga,4.0
+CEC 2017,cec2017|cec2017_f14|d10,gwo,13.0
+CEC 2017,cec2017|cec2017_f14|d10,hho,16.0
+CEC 2017,cec2017|cec2017_f14|d10,ls,8.0
+CEC 2017,cec2017|cec2017_f14|d10,mpa,9.0
+CEC 2017,cec2017|cec2017_f14|d10,pso,3.0
+CEC 2017,cec2017|cec2017_f14|d10,rime,5.0
+CEC 2017,cec2017|cec2017_f14|d10,rs,14.0
+CEC 2017,cec2017|cec2017_f14|d10,sa,12.0
+CEC 2017,cec2017|cec2017_f14|d10,sma,18.0
+CEC 2017,cec2017|cec2017_f14|d10,ts,10.0
+CEC 2017,cec2017|cec2017_f14|d10,woa,7.0
+CEC 2017,cec2017|cec2017_f14|d30,aco,7.0
+CEC 2017,cec2017|cec2017_f14|d30,cmaes,1.0
+CEC 2017,cec2017|cec2017_f14|d30,de,2.0
+CEC 2017,cec2017|cec2017_f14|d30,eda,3.0
+CEC 2017,cec2017|cec2017_f14|d30,eo,17.0
+CEC 2017,cec2017|cec2017_f14|d30,es,6.0
+CEC 2017,cec2017|cec2017_f14|d30,ga,9.0
+CEC 2017,cec2017|cec2017_f14|d30,gwo,12.0
+CEC 2017,cec2017|cec2017_f14|d30,hho,16.0
+CEC 2017,cec2017|cec2017_f14|d30,ls,5.0
+CEC 2017,cec2017|cec2017_f14|d30,mpa,11.0
+CEC 2017,cec2017|cec2017_f14|d30,pso,8.0
+CEC 2017,cec2017|cec2017_f14|d30,rime,4.0
+CEC 2017,cec2017|cec2017_f14|d30,rs,15.0
+CEC 2017,cec2017|cec2017_f14|d30,sa,14.0
+CEC 2017,cec2017|cec2017_f14|d30,sma,18.0
+CEC 2017,cec2017|cec2017_f14|d30,ts,13.0
+CEC 2017,cec2017|cec2017_f14|d30,woa,10.0
+CEC 2017,cec2017|cec2017_f15|d10,aco,1.0
+CEC 2017,cec2017|cec2017_f15|d10,cmaes,3.0
+CEC 2017,cec2017|cec2017_f15|d10,de,2.0
+CEC 2017,cec2017|cec2017_f15|d10,eda,12.0
+CEC 2017,cec2017|cec2017_f15|d10,eo,16.0
+CEC 2017,cec2017|cec2017_f15|d10,es,8.0
+CEC 2017,cec2017|cec2017_f15|d10,ga,7.0
+CEC 2017,cec2017|cec2017_f15|d10,gwo,11.0
+CEC 2017,cec2017|cec2017_f15|d10,hho,17.0
+CEC 2017,cec2017|cec2017_f15|d10,ls,9.0
+CEC 2017,cec2017|cec2017_f15|d10,mpa,10.0
+CEC 2017,cec2017|cec2017_f15|d10,pso,5.0
+CEC 2017,cec2017|cec2017_f15|d10,rime,4.0
+CEC 2017,cec2017|cec2017_f15|d10,rs,15.0
+CEC 2017,cec2017|cec2017_f15|d10,sa,14.0
+CEC 2017,cec2017|cec2017_f15|d10,sma,18.0
+CEC 2017,cec2017|cec2017_f15|d10,ts,13.0
+CEC 2017,cec2017|cec2017_f15|d10,woa,6.0
+CEC 2017,cec2017|cec2017_f15|d30,aco,1.0
+CEC 2017,cec2017|cec2017_f15|d30,cmaes,2.0
+CEC 2017,cec2017|cec2017_f15|d30,de,3.0
+CEC 2017,cec2017|cec2017_f15|d30,eda,10.0
+CEC 2017,cec2017|cec2017_f15|d30,eo,17.0
+CEC 2017,cec2017|cec2017_f15|d30,es,6.0
+CEC 2017,cec2017|cec2017_f15|d30,ga,8.0
+CEC 2017,cec2017|cec2017_f15|d30,gwo,13.0
+CEC 2017,cec2017|cec2017_f15|d30,hho,16.0
+CEC 2017,cec2017|cec2017_f15|d30,ls,4.0
+CEC 2017,cec2017|cec2017_f15|d30,mpa,9.0
+CEC 2017,cec2017|cec2017_f15|d30,pso,7.0
+CEC 2017,cec2017|cec2017_f15|d30,rime,5.0
+CEC 2017,cec2017|cec2017_f15|d30,rs,15.0
+CEC 2017,cec2017|cec2017_f15|d30,sa,14.0
+CEC 2017,cec2017|cec2017_f15|d30,sma,18.0
+CEC 2017,cec2017|cec2017_f15|d30,ts,12.0
+CEC 2017,cec2017|cec2017_f15|d30,woa,11.0
+CEC 2017,cec2017|cec2017_f16|d10,aco,3.0
+CEC 2017,cec2017|cec2017_f16|d10,cmaes,2.0
+CEC 2017,cec2017|cec2017_f16|d10,de,1.0
+CEC 2017,cec2017|cec2017_f16|d10,eda,15.0
+CEC 2017,cec2017|cec2017_f16|d10,eo,16.0
+CEC 2017,cec2017|cec2017_f16|d10,es,11.0
+CEC 2017,cec2017|cec2017_f16|d10,ga,5.0
+CEC 2017,cec2017|cec2017_f16|d10,gwo,14.0
+CEC 2017,cec2017|cec2017_f16|d10,hho,17.0
+CEC 2017,cec2017|cec2017_f16|d10,ls,8.0
+CEC 2017,cec2017|cec2017_f16|d10,mpa,10.0
+CEC 2017,cec2017|cec2017_f16|d10,pso,6.0
+CEC 2017,cec2017|cec2017_f16|d10,rime,4.0
+CEC 2017,cec2017|cec2017_f16|d10,rs,13.0
+CEC 2017,cec2017|cec2017_f16|d10,sa,12.0
+CEC 2017,cec2017|cec2017_f16|d10,sma,18.0
+CEC 2017,cec2017|cec2017_f16|d10,ts,9.0
+CEC 2017,cec2017|cec2017_f16|d10,woa,7.0
+CEC 2017,cec2017|cec2017_f16|d30,aco,11.0
+CEC 2017,cec2017|cec2017_f16|d30,cmaes,2.0
+CEC 2017,cec2017|cec2017_f16|d30,de,1.0
+CEC 2017,cec2017|cec2017_f16|d30,eda,5.0
+CEC 2017,cec2017|cec2017_f16|d30,eo,18.0
+CEC 2017,cec2017|cec2017_f16|d30,es,7.0
+CEC 2017,cec2017|cec2017_f16|d30,ga,8.0
+CEC 2017,cec2017|cec2017_f16|d30,gwo,13.0
+CEC 2017,cec2017|cec2017_f16|d30,hho,15.0
+CEC 2017,cec2017|cec2017_f16|d30,ls,4.0
+CEC 2017,cec2017|cec2017_f16|d30,mpa,10.0
+CEC 2017,cec2017|cec2017_f16|d30,pso,9.0
+CEC 2017,cec2017|cec2017_f16|d30,rime,3.0
+CEC 2017,cec2017|cec2017_f16|d30,rs,16.0
+CEC 2017,cec2017|cec2017_f16|d30,sa,14.0
+CEC 2017,cec2017|cec2017_f16|d30,sma,17.0
+CEC 2017,cec2017|cec2017_f16|d30,ts,12.0
+CEC 2017,cec2017|cec2017_f16|d30,woa,6.0
+CEC 2017,cec2017|cec2017_f17|d30,aco,8.0
+CEC 2017,cec2017|cec2017_f17|d30,cmaes,1.0
+CEC 2017,cec2017|cec2017_f17|d30,de,2.0
+CEC 2017,cec2017|cec2017_f17|d30,eda,16.0
+CEC 2017,cec2017|cec2017_f17|d30,eo,17.0
+CEC 2017,cec2017|cec2017_f17|d30,es,10.0
+CEC 2017,cec2017|cec2017_f17|d30,ga,4.0
+CEC 2017,cec2017|cec2017_f17|d30,gwo,13.0
+CEC 2017,cec2017|cec2017_f17|d30,hho,14.0
+CEC 2017,cec2017|cec2017_f17|d30,ls,7.0
+CEC 2017,cec2017|cec2017_f17|d30,mpa,9.0
+CEC 2017,cec2017|cec2017_f17|d30,pso,3.0
+CEC 2017,cec2017|cec2017_f17|d30,rime,6.0
+CEC 2017,cec2017|cec2017_f17|d30,rs,15.0
+CEC 2017,cec2017|cec2017_f17|d30,sa,12.0
+CEC 2017,cec2017|cec2017_f17|d30,sma,18.0
+CEC 2017,cec2017|cec2017_f17|d30,ts,11.0
+CEC 2017,cec2017|cec2017_f17|d30,woa,5.0
+CEC 2017,cec2017|cec2017_f18|d10,aco,5.0
+CEC 2017,cec2017|cec2017_f18|d10,cmaes,2.0
+CEC 2017,cec2017|cec2017_f18|d10,de,1.0
+CEC 2017,cec2017|cec2017_f18|d10,eda,8.0
+CEC 2017,cec2017|cec2017_f18|d10,eo,17.0
+CEC 2017,cec2017|cec2017_f18|d10,es,10.0
+CEC 2017,cec2017|cec2017_f18|d10,ga,6.0
+CEC 2017,cec2017|cec2017_f18|d10,gwo,4.0
+CEC 2017,cec2017|cec2017_f18|d10,hho,16.0
+CEC 2017,cec2017|cec2017_f18|d10,ls,12.0
+CEC 2017,cec2017|cec2017_f18|d10,mpa,11.0
+CEC 2017,cec2017|cec2017_f18|d10,pso,9.0
+CEC 2017,cec2017|cec2017_f18|d10,rime,7.0
+CEC 2017,cec2017|cec2017_f18|d10,rs,15.0
+CEC 2017,cec2017|cec2017_f18|d10,sa,14.0
+CEC 2017,cec2017|cec2017_f18|d10,sma,18.0
+CEC 2017,cec2017|cec2017_f18|d10,ts,13.0
+CEC 2017,cec2017|cec2017_f18|d10,woa,3.0
+CEC 2017,cec2017|cec2017_f18|d30,aco,6.0
+CEC 2017,cec2017|cec2017_f18|d30,cmaes,1.0
+CEC 2017,cec2017|cec2017_f18|d30,de,2.0
+CEC 2017,cec2017|cec2017_f18|d30,eda,8.0
+CEC 2017,cec2017|cec2017_f18|d30,eo,17.0
+CEC 2017,cec2017|cec2017_f18|d30,es,4.0
+CEC 2017,cec2017|cec2017_f18|d30,ga,7.0
+CEC 2017,cec2017|cec2017_f18|d30,gwo,13.0
+CEC 2017,cec2017|cec2017_f18|d30,hho,16.0
+CEC 2017,cec2017|cec2017_f18|d30,ls,3.0
+CEC 2017,cec2017|cec2017_f18|d30,mpa,12.0
+CEC 2017,cec2017|cec2017_f18|d30,pso,10.0
+CEC 2017,cec2017|cec2017_f18|d30,rime,5.0
+CEC 2017,cec2017|cec2017_f18|d30,rs,15.0
+CEC 2017,cec2017|cec2017_f18|d30,sa,14.0
+CEC 2017,cec2017|cec2017_f18|d30,sma,18.0
+CEC 2017,cec2017|cec2017_f18|d30,ts,11.0
+CEC 2017,cec2017|cec2017_f18|d30,woa,9.0
+CEC 2017,cec2017|cec2017_f19|d10,aco,2.0
+CEC 2017,cec2017|cec2017_f19|d10,cmaes,7.0
+CEC 2017,cec2017|cec2017_f19|d10,de,1.0
+CEC 2017,cec2017|cec2017_f19|d10,eda,12.0
+CEC 2017,cec2017|cec2017_f19|d10,eo,16.0
+CEC 2017,cec2017|cec2017_f19|d10,es,8.0
+CEC 2017,cec2017|cec2017_f19|d10,ga,11.0
+CEC 2017,cec2017|cec2017_f19|d10,gwo,9.0
+CEC 2017,cec2017|cec2017_f19|d10,hho,17.0
+CEC 2017,cec2017|cec2017_f19|d10,ls,13.0
+CEC 2017,cec2017|cec2017_f19|d10,mpa,5.0
+CEC 2017,cec2017|cec2017_f19|d10,pso,4.0
+CEC 2017,cec2017|cec2017_f19|d10,rime,6.0
+CEC 2017,cec2017|cec2017_f19|d10,rs,15.0
+CEC 2017,cec2017|cec2017_f19|d10,sa,14.0
+CEC 2017,cec2017|cec2017_f19|d10,sma,18.0
+CEC 2017,cec2017|cec2017_f19|d10,ts,10.0
+CEC 2017,cec2017|cec2017_f19|d10,woa,3.0
+CEC 2017,cec2017|cec2017_f19|d30,aco,1.0
+CEC 2017,cec2017|cec2017_f19|d30,cmaes,3.0
+CEC 2017,cec2017|cec2017_f19|d30,de,2.0
+CEC 2017,cec2017|cec2017_f19|d30,eda,10.0
+CEC 2017,cec2017|cec2017_f19|d30,eo,16.0
+CEC 2017,cec2017|cec2017_f19|d30,es,5.0
+CEC 2017,cec2017|cec2017_f19|d30,ga,6.0
+CEC 2017,cec2017|cec2017_f19|d30,gwo,11.0
+CEC 2017,cec2017|cec2017_f19|d30,hho,17.0
+CEC 2017,cec2017|cec2017_f19|d30,ls,14.0
+CEC 2017,cec2017|cec2017_f19|d30,mpa,9.0
+CEC 2017,cec2017|cec2017_f19|d30,pso,7.0
+CEC 2017,cec2017|cec2017_f19|d30,rime,4.0
+CEC 2017,cec2017|cec2017_f19|d30,rs,15.0
+CEC 2017,cec2017|cec2017_f19|d30,sa,13.0
+CEC 2017,cec2017|cec2017_f19|d30,sma,18.0
+CEC 2017,cec2017|cec2017_f19|d30,ts,12.0
+CEC 2017,cec2017|cec2017_f19|d30,woa,8.0
+CEC 2017,cec2017|cec2017_f1|d10,aco,7.0
+CEC 2017,cec2017|cec2017_f1|d10,cmaes,1.0
+CEC 2017,cec2017|cec2017_f1|d10,de,2.0
+CEC 2017,cec2017|cec2017_f1|d10,eda,11.0
+CEC 2017,cec2017|cec2017_f1|d10,eo,17.0
+CEC 2017,cec2017|cec2017_f1|d10,es,4.0
+CEC 2017,cec2017|cec2017_f1|d10,ga,8.0
+CEC 2017,cec2017|cec2017_f1|d10,gwo,13.0
+CEC 2017,cec2017|cec2017_f1|d10,hho,16.0
+CEC 2017,cec2017|cec2017_f1|d10,ls,3.0
+CEC 2017,cec2017|cec2017_f1|d10,mpa,6.0
+CEC 2017,cec2017|cec2017_f1|d10,pso,9.0
+CEC 2017,cec2017|cec2017_f1|d10,rime,5.0
+CEC 2017,cec2017|cec2017_f1|d10,rs,15.0
+CEC 2017,cec2017|cec2017_f1|d10,sa,14.0
+CEC 2017,cec2017|cec2017_f1|d10,sma,18.0
+CEC 2017,cec2017|cec2017_f1|d10,ts,12.0
+CEC 2017,cec2017|cec2017_f1|d10,woa,10.0
+CEC 2017,cec2017|cec2017_f1|d30,aco,4.0
+CEC 2017,cec2017|cec2017_f1|d30,cmaes,1.0
+CEC 2017,cec2017|cec2017_f1|d30,de,6.0
+CEC 2017,cec2017|cec2017_f1|d30,eda,8.0
+CEC 2017,cec2017|cec2017_f1|d30,eo,15.0
+CEC 2017,cec2017|cec2017_f1|d30,es,2.0
+CEC 2017,cec2017|cec2017_f1|d30,ga,7.0
+CEC 2017,cec2017|cec2017_f1|d30,gwo,10.0
+CEC 2017,cec2017|cec2017_f1|d30,hho,16.0
+CEC 2017,cec2017|cec2017_f1|d30,ls,3.0
+CEC 2017,cec2017|cec2017_f1|d30,mpa,14.0
+CEC 2017,cec2017|cec2017_f1|d30,pso,9.0
+CEC 2017,cec2017|cec2017_f1|d30,rime,5.0
+CEC 2017,cec2017|cec2017_f1|d30,rs,17.0
+CEC 2017,cec2017|cec2017_f1|d30,sa,12.0
+CEC 2017,cec2017|cec2017_f1|d30,sma,18.0
+CEC 2017,cec2017|cec2017_f1|d30,ts,13.0
+CEC 2017,cec2017|cec2017_f1|d30,woa,11.0
+CEC 2017,cec2017|cec2017_f20|d10,aco,3.0
+CEC 2017,cec2017|cec2017_f20|d10,cmaes,4.0
+CEC 2017,cec2017|cec2017_f20|d10,de,1.0
+CEC 2017,cec2017|cec2017_f20|d10,eda,10.0
+CEC 2017,cec2017|cec2017_f20|d10,eo,18.0
+CEC 2017,cec2017|cec2017_f20|d10,es,2.0
+CEC 2017,cec2017|cec2017_f20|d10,ga,6.0
+CEC 2017,cec2017|cec2017_f20|d10,gwo,9.0
+CEC 2017,cec2017|cec2017_f20|d10,hho,16.0
+CEC 2017,cec2017|cec2017_f20|d10,ls,7.0
+CEC 2017,cec2017|cec2017_f20|d10,mpa,11.0
+CEC 2017,cec2017|cec2017_f20|d10,pso,12.0
+CEC 2017,cec2017|cec2017_f20|d10,rime,5.0
+CEC 2017,cec2017|cec2017_f20|d10,rs,15.0
+CEC 2017,cec2017|cec2017_f20|d10,sa,13.0
+CEC 2017,cec2017|cec2017_f20|d10,sma,17.0
+CEC 2017,cec2017|cec2017_f20|d10,ts,14.0
+CEC 2017,cec2017|cec2017_f20|d10,woa,8.0
+CEC 2017,cec2017|cec2017_f20|d30,aco,1.0
+CEC 2017,cec2017|cec2017_f20|d30,cmaes,2.0
+CEC 2017,cec2017|cec2017_f20|d30,de,3.0
+CEC 2017,cec2017|cec2017_f20|d30,eda,9.0
+CEC 2017,cec2017|cec2017_f20|d30,eo,17.0
+CEC 2017,cec2017|cec2017_f20|d30,es,4.0
+CEC 2017,cec2017|cec2017_f20|d30,ga,7.0
+CEC 2017,cec2017|cec2017_f20|d30,gwo,13.0
+CEC 2017,cec2017|cec2017_f20|d30,hho,16.0
+CEC 2017,cec2017|cec2017_f20|d30,ls,6.0
+CEC 2017,cec2017|cec2017_f20|d30,mpa,11.0
+CEC 2017,cec2017|cec2017_f20|d30,pso,10.0
+CEC 2017,cec2017|cec2017_f20|d30,rime,5.0
+CEC 2017,cec2017|cec2017_f20|d30,rs,15.0
+CEC 2017,cec2017|cec2017_f20|d30,sa,8.0
+CEC 2017,cec2017|cec2017_f20|d30,sma,18.0
+CEC 2017,cec2017|cec2017_f20|d30,ts,14.0
+CEC 2017,cec2017|cec2017_f20|d30,woa,12.0
+CEC 2017,cec2017|cec2017_f21|d10,aco,10.0
+CEC 2017,cec2017|cec2017_f21|d10,cmaes,9.0
+CEC 2017,cec2017|cec2017_f21|d10,de,7.0
+CEC 2017,cec2017|cec2017_f21|d10,eda,12.0
+CEC 2017,cec2017|cec2017_f21|d10,eo,17.0
+CEC 2017,cec2017|cec2017_f21|d10,es,6.0
+CEC 2017,cec2017|cec2017_f21|d10,ga,13.0
+CEC 2017,cec2017|cec2017_f21|d10,gwo,11.0
+CEC 2017,cec2017|cec2017_f21|d10,hho,16.0
+CEC 2017,cec2017|cec2017_f21|d10,ls,5.0
+CEC 2017,cec2017|cec2017_f21|d10,mpa,1.0
+CEC 2017,cec2017|cec2017_f21|d10,pso,14.0
+CEC 2017,cec2017|cec2017_f21|d10,rime,8.0
+CEC 2017,cec2017|cec2017_f21|d10,rs,3.0
+CEC 2017,cec2017|cec2017_f21|d10,sa,2.0
+CEC 2017,cec2017|cec2017_f21|d10,sma,18.0
+CEC 2017,cec2017|cec2017_f21|d10,ts,15.0
+CEC 2017,cec2017|cec2017_f21|d10,woa,4.0
+CEC 2017,cec2017|cec2017_f21|d30,aco,10.0
+CEC 2017,cec2017|cec2017_f21|d30,cmaes,6.0
+CEC 2017,cec2017|cec2017_f21|d30,de,4.0
+CEC 2017,cec2017|cec2017_f21|d30,eda,8.0
+CEC 2017,cec2017|cec2017_f21|d30,eo,16.0
+CEC 2017,cec2017|cec2017_f21|d30,es,7.0
+CEC 2017,cec2017|cec2017_f21|d30,ga,9.0
+CEC 2017,cec2017|cec2017_f21|d30,gwo,11.0
+CEC 2017,cec2017|cec2017_f21|d30,hho,17.0
+CEC 2017,cec2017|cec2017_f21|d30,ls,2.0
+CEC 2017,cec2017|cec2017_f21|d30,mpa,1.0
+CEC 2017,cec2017|cec2017_f21|d30,pso,3.0
+CEC 2017,cec2017|cec2017_f21|d30,rime,5.0
+CEC 2017,cec2017|cec2017_f21|d30,rs,15.0
+CEC 2017,cec2017|cec2017_f21|d30,sa,14.0
+CEC 2017,cec2017|cec2017_f21|d30,sma,18.0
+CEC 2017,cec2017|cec2017_f21|d30,ts,13.0
+CEC 2017,cec2017|cec2017_f21|d30,woa,12.0
+CEC 2017,cec2017|cec2017_f22|d10,aco,3.0
+CEC 2017,cec2017|cec2017_f22|d10,cmaes,4.0
+CEC 2017,cec2017|cec2017_f22|d10,de,1.0
+CEC 2017,cec2017|cec2017_f22|d10,eda,9.0
+CEC 2017,cec2017|cec2017_f22|d10,eo,18.0
+CEC 2017,cec2017|cec2017_f22|d10,es,2.0
+CEC 2017,cec2017|cec2017_f22|d10,ga,7.0
+CEC 2017,cec2017|cec2017_f22|d10,gwo,10.0
+CEC 2017,cec2017|cec2017_f22|d10,hho,16.0
+CEC 2017,cec2017|cec2017_f22|d10,ls,6.0
+CEC 2017,cec2017|cec2017_f22|d10,mpa,11.0
+CEC 2017,cec2017|cec2017_f22|d10,pso,14.0
+CEC 2017,cec2017|cec2017_f22|d10,rime,5.0
+CEC 2017,cec2017|cec2017_f22|d10,rs,15.0
+CEC 2017,cec2017|cec2017_f22|d10,sa,13.0
+CEC 2017,cec2017|cec2017_f22|d10,sma,17.0
+CEC 2017,cec2017|cec2017_f22|d10,ts,12.0
+CEC 2017,cec2017|cec2017_f22|d10,woa,8.0
+CEC 2017,cec2017|cec2017_f22|d30,aco,2.0
+CEC 2017,cec2017|cec2017_f22|d30,cmaes,3.0
+CEC 2017,cec2017|cec2017_f22|d30,de,5.0
+CEC 2017,cec2017|cec2017_f22|d30,eda,8.0
+CEC 2017,cec2017|cec2017_f22|d30,eo,17.0
+CEC 2017,cec2017|cec2017_f22|d30,es,1.0
+CEC 2017,cec2017|cec2017_f22|d30,ga,7.0
+CEC 2017,cec2017|cec2017_f22|d30,gwo,10.0
+CEC 2017,cec2017|cec2017_f22|d30,hho,15.0
+CEC 2017,cec2017|cec2017_f22|d30,ls,6.0
+CEC 2017,cec2017|cec2017_f22|d30,mpa,14.0
+CEC 2017,cec2017|cec2017_f22|d30,pso,13.0
+CEC 2017,cec2017|cec2017_f22|d30,rime,4.0
+CEC 2017,cec2017|cec2017_f22|d30,rs,16.0
+CEC 2017,cec2017|cec2017_f22|d30,sa,12.0
+CEC 2017,cec2017|cec2017_f22|d30,sma,18.0
+CEC 2017,cec2017|cec2017_f22|d30,ts,11.0
+CEC 2017,cec2017|cec2017_f22|d30,woa,9.0
+CEC 2017,cec2017|cec2017_f23|d10,aco,4.0
+CEC 2017,cec2017|cec2017_f23|d10,cmaes,5.0
+CEC 2017,cec2017|cec2017_f23|d10,de,1.0
+CEC 2017,cec2017|cec2017_f23|d10,eda,9.0
+CEC 2017,cec2017|cec2017_f23|d10,eo,18.0
+CEC 2017,cec2017|cec2017_f23|d10,es,3.0
+CEC 2017,cec2017|cec2017_f23|d10,ga,7.0
+CEC 2017,cec2017|cec2017_f23|d10,gwo,10.0
+CEC 2017,cec2017|cec2017_f23|d10,hho,16.0
+CEC 2017,cec2017|cec2017_f23|d10,ls,2.0
+CEC 2017,cec2017|cec2017_f23|d10,mpa,14.0
+CEC 2017,cec2017|cec2017_f23|d10,pso,12.0
+CEC 2017,cec2017|cec2017_f23|d10,rime,6.0
+CEC 2017,cec2017|cec2017_f23|d10,rs,15.0
+CEC 2017,cec2017|cec2017_f23|d10,sa,13.0
+CEC 2017,cec2017|cec2017_f23|d10,sma,17.0
+CEC 2017,cec2017|cec2017_f23|d10,ts,11.0
+CEC 2017,cec2017|cec2017_f23|d10,woa,8.0
+CEC 2017,cec2017|cec2017_f23|d30,aco,3.0
+CEC 2017,cec2017|cec2017_f23|d30,cmaes,4.0
+CEC 2017,cec2017|cec2017_f23|d30,de,6.0
+CEC 2017,cec2017|cec2017_f23|d30,eda,8.0
+CEC 2017,cec2017|cec2017_f23|d30,eo,16.0
+CEC 2017,cec2017|cec2017_f23|d30,es,1.0
+CEC 2017,cec2017|cec2017_f23|d30,ga,7.0
+CEC 2017,cec2017|cec2017_f23|d30,gwo,9.0
+CEC 2017,cec2017|cec2017_f23|d30,hho,17.0
+CEC 2017,cec2017|cec2017_f23|d30,ls,2.0
+CEC 2017,cec2017|cec2017_f23|d30,mpa,13.0
+CEC 2017,cec2017|cec2017_f23|d30,pso,14.0
+CEC 2017,cec2017|cec2017_f23|d30,rime,5.0
+CEC 2017,cec2017|cec2017_f23|d30,rs,15.0
+CEC 2017,cec2017|cec2017_f23|d30,sa,12.0
+CEC 2017,cec2017|cec2017_f23|d30,sma,18.0
+CEC 2017,cec2017|cec2017_f23|d30,ts,10.0
+CEC 2017,cec2017|cec2017_f23|d30,woa,11.0
+CEC 2017,cec2017|cec2017_f24|d10,aco,5.0
+CEC 2017,cec2017|cec2017_f24|d10,cmaes,1.0
+CEC 2017,cec2017|cec2017_f24|d10,de,3.0
+CEC 2017,cec2017|cec2017_f24|d10,eda,14.0
+CEC 2017,cec2017|cec2017_f24|d10,eo,16.0
+CEC 2017,cec2017|cec2017_f24|d10,es,2.0
+CEC 2017,cec2017|cec2017_f24|d10,ga,6.0
+CEC 2017,cec2017|cec2017_f24|d10,gwo,8.0
+CEC 2017,cec2017|cec2017_f24|d10,hho,17.0
+CEC 2017,cec2017|cec2017_f24|d10,ls,11.0
+CEC 2017,cec2017|cec2017_f24|d10,mpa,10.0
+CEC 2017,cec2017|cec2017_f24|d10,pso,9.0
+CEC 2017,cec2017|cec2017_f24|d10,rime,4.0
+CEC 2017,cec2017|cec2017_f24|d10,rs,15.0
+CEC 2017,cec2017|cec2017_f24|d10,sa,13.0
+CEC 2017,cec2017|cec2017_f24|d10,sma,18.0
+CEC 2017,cec2017|cec2017_f24|d10,ts,12.0
+CEC 2017,cec2017|cec2017_f24|d10,woa,7.0
+CEC 2017,cec2017|cec2017_f24|d30,aco,3.0
+CEC 2017,cec2017|cec2017_f24|d30,cmaes,1.0
+CEC 2017,cec2017|cec2017_f24|d30,de,4.0
+CEC 2017,cec2017|cec2017_f24|d30,eda,11.0
+CEC 2017,cec2017|cec2017_f24|d30,eo,15.0
+CEC 2017,cec2017|cec2017_f24|d30,es,5.0
+CEC 2017,cec2017|cec2017_f24|d30,ga,6.0
+CEC 2017,cec2017|cec2017_f24|d30,gwo,9.0
+CEC 2017,cec2017|cec2017_f24|d30,hho,17.0
+CEC 2017,cec2017|cec2017_f24|d30,ls,7.0
+CEC 2017,cec2017|cec2017_f24|d30,mpa,13.0
+CEC 2017,cec2017|cec2017_f24|d30,pso,10.0
+CEC 2017,cec2017|cec2017_f24|d30,rime,2.0
+CEC 2017,cec2017|cec2017_f24|d30,rs,16.0
+CEC 2017,cec2017|cec2017_f24|d30,sa,14.0
+CEC 2017,cec2017|cec2017_f24|d30,sma,18.0
+CEC 2017,cec2017|cec2017_f24|d30,ts,12.0
+CEC 2017,cec2017|cec2017_f24|d30,woa,8.0
+CEC 2017,cec2017|cec2017_f25|d10,aco,2.0
+CEC 2017,cec2017|cec2017_f25|d10,cmaes,5.0
+CEC 2017,cec2017|cec2017_f25|d10,de,9.0
+CEC 2017,cec2017|cec2017_f25|d10,eda,15.0
+CEC 2017,cec2017|cec2017_f25|d10,eo,18.0
+CEC 2017,cec2017|cec2017_f25|d10,es,6.0
+CEC 2017,cec2017|cec2017_f25|d10,ga,3.0
+CEC 2017,cec2017|cec2017_f25|d10,gwo,11.0
+CEC 2017,cec2017|cec2017_f25|d10,hho,16.0
+CEC 2017,cec2017|cec2017_f25|d10,ls,10.0
+CEC 2017,cec2017|cec2017_f25|d10,mpa,7.0
+CEC 2017,cec2017|cec2017_f25|d10,pso,12.0
+CEC 2017,cec2017|cec2017_f25|d10,rime,4.0
+CEC 2017,cec2017|cec2017_f25|d10,rs,17.0
+CEC 2017,cec2017|cec2017_f25|d10,sa,13.0
+CEC 2017,cec2017|cec2017_f25|d10,sma,14.0
+CEC 2017,cec2017|cec2017_f25|d10,ts,8.0
+CEC 2017,cec2017|cec2017_f25|d10,woa,1.0
+CEC 2017,cec2017|cec2017_f25|d30,aco,2.0
+CEC 2017,cec2017|cec2017_f25|d30,cmaes,3.0
+CEC 2017,cec2017|cec2017_f25|d30,de,5.0
+CEC 2017,cec2017|cec2017_f25|d30,eda,13.0
+CEC 2017,cec2017|cec2017_f25|d30,eo,18.0
+CEC 2017,cec2017|cec2017_f25|d30,es,6.0
+CEC 2017,cec2017|cec2017_f25|d30,ga,4.0
+CEC 2017,cec2017|cec2017_f25|d30,gwo,11.0
+CEC 2017,cec2017|cec2017_f25|d30,hho,15.0
+CEC 2017,cec2017|cec2017_f25|d30,ls,8.0
+CEC 2017,cec2017|cec2017_f25|d30,mpa,9.0
+CEC 2017,cec2017|cec2017_f25|d30,pso,12.0
+CEC 2017,cec2017|cec2017_f25|d30,rime,1.0
+CEC 2017,cec2017|cec2017_f25|d30,rs,17.0
+CEC 2017,cec2017|cec2017_f25|d30,sa,14.0
+CEC 2017,cec2017|cec2017_f25|d30,sma,16.0
+CEC 2017,cec2017|cec2017_f25|d30,ts,10.0
+CEC 2017,cec2017|cec2017_f25|d30,woa,7.0
+CEC 2017,cec2017|cec2017_f26|d10,aco,1.0
+CEC 2017,cec2017|cec2017_f26|d10,cmaes,11.0
+CEC 2017,cec2017|cec2017_f26|d10,de,8.0
+CEC 2017,cec2017|cec2017_f26|d10,eda,14.0
+CEC 2017,cec2017|cec2017_f26|d10,eo,18.0
+CEC 2017,cec2017|cec2017_f26|d10,es,10.0
+CEC 2017,cec2017|cec2017_f26|d10,ga,5.0
+CEC 2017,cec2017|cec2017_f26|d10,gwo,7.0
+CEC 2017,cec2017|cec2017_f26|d10,hho,16.0
+CEC 2017,cec2017|cec2017_f26|d10,ls,13.0
+CEC 2017,cec2017|cec2017_f26|d10,mpa,4.0
+CEC 2017,cec2017|cec2017_f26|d10,pso,12.0
+CEC 2017,cec2017|cec2017_f26|d10,rime,2.0
+CEC 2017,cec2017|cec2017_f26|d10,rs,15.0
+CEC 2017,cec2017|cec2017_f26|d10,sa,6.0
+CEC 2017,cec2017|cec2017_f26|d10,sma,17.0
+CEC 2017,cec2017|cec2017_f26|d10,ts,9.0
+CEC 2017,cec2017|cec2017_f26|d10,woa,3.0
+CEC 2017,cec2017|cec2017_f26|d30,aco,2.0
+CEC 2017,cec2017|cec2017_f26|d30,cmaes,4.0
+CEC 2017,cec2017|cec2017_f26|d30,de,3.0
+CEC 2017,cec2017|cec2017_f26|d30,eda,11.0
+CEC 2017,cec2017|cec2017_f26|d30,eo,18.0
+CEC 2017,cec2017|cec2017_f26|d30,es,5.0
+CEC 2017,cec2017|cec2017_f26|d30,ga,6.0
+CEC 2017,cec2017|cec2017_f26|d30,gwo,12.0
+CEC 2017,cec2017|cec2017_f26|d30,hho,15.0
+CEC 2017,cec2017|cec2017_f26|d30,ls,9.0
+CEC 2017,cec2017|cec2017_f26|d30,mpa,8.0
+CEC 2017,cec2017|cec2017_f26|d30,pso,13.0
+CEC 2017,cec2017|cec2017_f26|d30,rime,1.0
+CEC 2017,cec2017|cec2017_f26|d30,rs,16.0
+CEC 2017,cec2017|cec2017_f26|d30,sa,14.0
+CEC 2017,cec2017|cec2017_f26|d30,sma,17.0
+CEC 2017,cec2017|cec2017_f26|d30,ts,10.0
+CEC 2017,cec2017|cec2017_f26|d30,woa,7.0
+CEC 2017,cec2017|cec2017_f27|d10,aco,4.0
+CEC 2017,cec2017|cec2017_f27|d10,cmaes,5.0
+CEC 2017,cec2017|cec2017_f27|d10,de,1.0
+CEC 2017,cec2017|cec2017_f27|d10,eda,13.0
+CEC 2017,cec2017|cec2017_f27|d10,eo,18.0
+CEC 2017,cec2017|cec2017_f27|d10,es,3.0
+CEC 2017,cec2017|cec2017_f27|d10,ga,7.0
+CEC 2017,cec2017|cec2017_f27|d10,gwo,9.0
+CEC 2017,cec2017|cec2017_f27|d10,hho,16.0
+CEC 2017,cec2017|cec2017_f27|d10,ls,2.0
+CEC 2017,cec2017|cec2017_f27|d10,mpa,12.0
+CEC 2017,cec2017|cec2017_f27|d10,pso,15.0
+CEC 2017,cec2017|cec2017_f27|d10,rime,6.0
+CEC 2017,cec2017|cec2017_f27|d10,rs,14.0
+CEC 2017,cec2017|cec2017_f27|d10,sa,11.0
+CEC 2017,cec2017|cec2017_f27|d10,sma,17.0
+CEC 2017,cec2017|cec2017_f27|d10,ts,10.0
+CEC 2017,cec2017|cec2017_f27|d10,woa,8.0
+CEC 2017,cec2017|cec2017_f27|d30,aco,2.0
+CEC 2017,cec2017|cec2017_f27|d30,cmaes,1.0
+CEC 2017,cec2017|cec2017_f27|d30,de,5.0
+CEC 2017,cec2017|cec2017_f27|d30,eda,8.0
+CEC 2017,cec2017|cec2017_f27|d30,eo,18.0
+CEC 2017,cec2017|cec2017_f27|d30,es,7.0
+CEC 2017,cec2017|cec2017_f27|d30,ga,6.0
+CEC 2017,cec2017|cec2017_f27|d30,gwo,10.0
+CEC 2017,cec2017|cec2017_f27|d30,hho,16.0
+CEC 2017,cec2017|cec2017_f27|d30,ls,4.0
+CEC 2017,cec2017|cec2017_f27|d30,mpa,13.0
+CEC 2017,cec2017|cec2017_f27|d30,pso,14.0
+CEC 2017,cec2017|cec2017_f27|d30,rime,3.0
+CEC 2017,cec2017|cec2017_f27|d30,rs,15.0
+CEC 2017,cec2017|cec2017_f27|d30,sa,12.0
+CEC 2017,cec2017|cec2017_f27|d30,sma,17.0
+CEC 2017,cec2017|cec2017_f27|d30,ts,11.0
+CEC 2017,cec2017|cec2017_f27|d30,woa,9.0
+CEC 2017,cec2017|cec2017_f28|d10,aco,1.0
+CEC 2017,cec2017|cec2017_f28|d10,cmaes,2.0
+CEC 2017,cec2017|cec2017_f28|d10,de,3.0
+CEC 2017,cec2017|cec2017_f28|d10,eda,15.0
+CEC 2017,cec2017|cec2017_f28|d10,eo,18.0
+CEC 2017,cec2017|cec2017_f28|d10,es,11.0
+CEC 2017,cec2017|cec2017_f28|d10,ga,5.0
+CEC 2017,cec2017|cec2017_f28|d10,gwo,12.0
+CEC 2017,cec2017|cec2017_f28|d10,hho,16.0
+CEC 2017,cec2017|cec2017_f28|d10,ls,10.0
+CEC 2017,cec2017|cec2017_f28|d10,mpa,8.0
+CEC 2017,cec2017|cec2017_f28|d10,pso,9.0
+CEC 2017,cec2017|cec2017_f28|d10,rime,4.0
+CEC 2017,cec2017|cec2017_f28|d10,rs,14.0
+CEC 2017,cec2017|cec2017_f28|d10,sa,13.0
+CEC 2017,cec2017|cec2017_f28|d10,sma,17.0
+CEC 2017,cec2017|cec2017_f28|d10,ts,7.0
+CEC 2017,cec2017|cec2017_f28|d10,woa,6.0
+CEC 2017,cec2017|cec2017_f28|d30,aco,3.0
+CEC 2017,cec2017|cec2017_f28|d30,cmaes,1.0
+CEC 2017,cec2017|cec2017_f28|d30,de,2.0
+CEC 2017,cec2017|cec2017_f28|d30,eda,11.0
+CEC 2017,cec2017|cec2017_f28|d30,eo,17.0
+CEC 2017,cec2017|cec2017_f28|d30,es,7.0
+CEC 2017,cec2017|cec2017_f28|d30,ga,6.0
+CEC 2017,cec2017|cec2017_f28|d30,gwo,13.0
+CEC 2017,cec2017|cec2017_f28|d30,hho,15.0
+CEC 2017,cec2017|cec2017_f28|d30,ls,5.0
+CEC 2017,cec2017|cec2017_f28|d30,mpa,9.0
+CEC 2017,cec2017|cec2017_f28|d30,pso,10.0
+CEC 2017,cec2017|cec2017_f28|d30,rime,4.0
+CEC 2017,cec2017|cec2017_f28|d30,rs,16.0
+CEC 2017,cec2017|cec2017_f28|d30,sa,14.0
+CEC 2017,cec2017|cec2017_f28|d30,sma,18.0
+CEC 2017,cec2017|cec2017_f28|d30,ts,12.0
+CEC 2017,cec2017|cec2017_f28|d30,woa,8.0
+CEC 2017,cec2017|cec2017_f29|d30,aco,3.0
+CEC 2017,cec2017|cec2017_f29|d30,cmaes,1.0
+CEC 2017,cec2017|cec2017_f29|d30,de,2.0
+CEC 2017,cec2017|cec2017_f29|d30,eda,9.0
+CEC 2017,cec2017|cec2017_f29|d30,eo,17.0
+CEC 2017,cec2017|cec2017_f29|d30,es,6.0
+CEC 2017,cec2017|cec2017_f29|d30,ga,7.0
+CEC 2017,cec2017|cec2017_f29|d30,gwo,11.0
+CEC 2017,cec2017|cec2017_f29|d30,hho,16.0
+CEC 2017,cec2017|cec2017_f29|d30,ls,4.0
+CEC 2017,cec2017|cec2017_f29|d30,mpa,13.0
+CEC 2017,cec2017|cec2017_f29|d30,pso,10.0
+CEC 2017,cec2017|cec2017_f29|d30,rime,5.0
+CEC 2017,cec2017|cec2017_f29|d30,rs,15.0
+CEC 2017,cec2017|cec2017_f29|d30,sa,14.0
+CEC 2017,cec2017|cec2017_f29|d30,sma,18.0
+CEC 2017,cec2017|cec2017_f29|d30,ts,12.0
+CEC 2017,cec2017|cec2017_f29|d30,woa,8.0
+CEC 2017,cec2017|cec2017_f2|d10,aco,2.5
+CEC 2017,cec2017|cec2017_f2|d10,cmaes,6.0
+CEC 2017,cec2017|cec2017_f2|d10,de,2.5
+CEC 2017,cec2017|cec2017_f2|d10,eda,15.0
+CEC 2017,cec2017|cec2017_f2|d10,eo,16.0
+CEC 2017,cec2017|cec2017_f2|d10,es,2.5
+CEC 2017,cec2017|cec2017_f2|d10,ga,8.0
+CEC 2017,cec2017|cec2017_f2|d10,gwo,10.0
+CEC 2017,cec2017|cec2017_f2|d10,hho,17.0
+CEC 2017,cec2017|cec2017_f2|d10,ls,5.0
+CEC 2017,cec2017|cec2017_f2|d10,mpa,11.0
+CEC 2017,cec2017|cec2017_f2|d10,pso,2.5
+CEC 2017,cec2017|cec2017_f2|d10,rime,7.0
+CEC 2017,cec2017|cec2017_f2|d10,rs,14.0
+CEC 2017,cec2017|cec2017_f2|d10,sa,13.0
+CEC 2017,cec2017|cec2017_f2|d10,sma,18.0
+CEC 2017,cec2017|cec2017_f2|d10,ts,12.0
+CEC 2017,cec2017|cec2017_f2|d10,woa,9.0
+CEC 2017,cec2017|cec2017_f2|d30,aco,3.0
+CEC 2017,cec2017|cec2017_f2|d30,cmaes,2.0
+CEC 2017,cec2017|cec2017_f2|d30,de,5.0
+CEC 2017,cec2017|cec2017_f2|d30,eda,16.0
+CEC 2017,cec2017|cec2017_f2|d30,eo,15.0
+CEC 2017,cec2017|cec2017_f2|d30,es,8.0
+CEC 2017,cec2017|cec2017_f2|d30,ga,6.0
+CEC 2017,cec2017|cec2017_f2|d30,gwo,11.0
+CEC 2017,cec2017|cec2017_f2|d30,hho,18.0
+CEC 2017,cec2017|cec2017_f2|d30,ls,1.0
+CEC 2017,cec2017|cec2017_f2|d30,mpa,10.0
+CEC 2017,cec2017|cec2017_f2|d30,pso,7.0
+CEC 2017,cec2017|cec2017_f2|d30,rime,4.0
+CEC 2017,cec2017|cec2017_f2|d30,rs,13.0
+CEC 2017,cec2017|cec2017_f2|d30,sa,14.0
+CEC 2017,cec2017|cec2017_f2|d30,sma,17.0
+CEC 2017,cec2017|cec2017_f2|d30,ts,12.0
+CEC 2017,cec2017|cec2017_f2|d30,woa,9.0
+CEC 2017,cec2017|cec2017_f3|d10,aco,3.0
+CEC 2017,cec2017|cec2017_f3|d10,cmaes,1.0
+CEC 2017,cec2017|cec2017_f3|d10,de,5.0
+CEC 2017,cec2017|cec2017_f3|d10,eda,13.0
+CEC 2017,cec2017|cec2017_f3|d10,eo,16.0
+CEC 2017,cec2017|cec2017_f3|d10,es,6.0
+CEC 2017,cec2017|cec2017_f3|d10,ga,9.0
+CEC 2017,cec2017|cec2017_f3|d10,gwo,12.0
+CEC 2017,cec2017|cec2017_f3|d10,hho,17.0
+CEC 2017,cec2017|cec2017_f3|d10,ls,2.0
+CEC 2017,cec2017|cec2017_f3|d10,mpa,8.0
+CEC 2017,cec2017|cec2017_f3|d10,pso,7.0
+CEC 2017,cec2017|cec2017_f3|d10,rime,4.0
+CEC 2017,cec2017|cec2017_f3|d10,rs,15.0
+CEC 2017,cec2017|cec2017_f3|d10,sa,14.0
+CEC 2017,cec2017|cec2017_f3|d10,sma,18.0
+CEC 2017,cec2017|cec2017_f3|d10,ts,11.0
+CEC 2017,cec2017|cec2017_f3|d10,woa,10.0
+CEC 2017,cec2017|cec2017_f3|d30,aco,1.0
+CEC 2017,cec2017|cec2017_f3|d30,cmaes,2.0
+CEC 2017,cec2017|cec2017_f3|d30,de,6.0
+CEC 2017,cec2017|cec2017_f3|d30,eda,8.0
+CEC 2017,cec2017|cec2017_f3|d30,eo,16.0
+CEC 2017,cec2017|cec2017_f3|d30,es,5.0
+CEC 2017,cec2017|cec2017_f3|d30,ga,7.0
+CEC 2017,cec2017|cec2017_f3|d30,gwo,10.0
+CEC 2017,cec2017|cec2017_f3|d30,hho,17.0
+CEC 2017,cec2017|cec2017_f3|d30,ls,4.0
+CEC 2017,cec2017|cec2017_f3|d30,mpa,14.0
+CEC 2017,cec2017|cec2017_f3|d30,pso,11.0
+CEC 2017,cec2017|cec2017_f3|d30,rime,3.0
+CEC 2017,cec2017|cec2017_f3|d30,rs,15.0
+CEC 2017,cec2017|cec2017_f3|d30,sa,13.0
+CEC 2017,cec2017|cec2017_f3|d30,sma,18.0
+CEC 2017,cec2017|cec2017_f3|d30,ts,12.0
+CEC 2017,cec2017|cec2017_f3|d30,woa,9.0
+CEC 2017,cec2017|cec2017_f4|d10,aco,5.0
+CEC 2017,cec2017|cec2017_f4|d10,cmaes,1.0
+CEC 2017,cec2017|cec2017_f4|d10,de,2.0
+CEC 2017,cec2017|cec2017_f4|d10,eda,8.0
+CEC 2017,cec2017|cec2017_f4|d10,eo,17.0
+CEC 2017,cec2017|cec2017_f4|d10,es,3.0
+CEC 2017,cec2017|cec2017_f4|d10,ga,9.0
+CEC 2017,cec2017|cec2017_f4|d10,gwo,11.0
+CEC 2017,cec2017|cec2017_f4|d10,hho,16.0
+CEC 2017,cec2017|cec2017_f4|d10,ls,6.0
+CEC 2017,cec2017|cec2017_f4|d10,mpa,10.0
+CEC 2017,cec2017|cec2017_f4|d10,pso,12.0
+CEC 2017,cec2017|cec2017_f4|d10,rime,4.0
+CEC 2017,cec2017|cec2017_f4|d10,rs,15.0
+CEC 2017,cec2017|cec2017_f4|d10,sa,14.0
+CEC 2017,cec2017|cec2017_f4|d10,sma,18.0
+CEC 2017,cec2017|cec2017_f4|d10,ts,13.0
+CEC 2017,cec2017|cec2017_f4|d10,woa,7.0
+CEC 2017,cec2017|cec2017_f4|d30,aco,5.0
+CEC 2017,cec2017|cec2017_f4|d30,cmaes,1.0
+CEC 2017,cec2017|cec2017_f4|d30,de,3.0
+CEC 2017,cec2017|cec2017_f4|d30,eda,8.0
+CEC 2017,cec2017|cec2017_f4|d30,eo,16.0
+CEC 2017,cec2017|cec2017_f4|d30,es,2.0
+CEC 2017,cec2017|cec2017_f4|d30,ga,7.0
+CEC 2017,cec2017|cec2017_f4|d30,gwo,10.0
+CEC 2017,cec2017|cec2017_f4|d30,hho,17.0
+CEC 2017,cec2017|cec2017_f4|d30,ls,6.0
+CEC 2017,cec2017|cec2017_f4|d30,mpa,14.0
+CEC 2017,cec2017|cec2017_f4|d30,pso,11.0
+CEC 2017,cec2017|cec2017_f4|d30,rime,4.0
+CEC 2017,cec2017|cec2017_f4|d30,rs,15.0
+CEC 2017,cec2017|cec2017_f4|d30,sa,13.0
+CEC 2017,cec2017|cec2017_f4|d30,sma,18.0
+CEC 2017,cec2017|cec2017_f4|d30,ts,12.0
+CEC 2017,cec2017|cec2017_f4|d30,woa,9.0
+CEC 2017,cec2017|cec2017_f5|d10,aco,12.0
+CEC 2017,cec2017|cec2017_f5|d10,cmaes,1.0
+CEC 2017,cec2017|cec2017_f5|d10,de,2.0
+CEC 2017,cec2017|cec2017_f5|d10,eda,7.0
+CEC 2017,cec2017|cec2017_f5|d10,eo,16.0
+CEC 2017,cec2017|cec2017_f5|d10,es,3.0
+CEC 2017,cec2017|cec2017_f5|d10,ga,10.0
+CEC 2017,cec2017|cec2017_f5|d10,gwo,11.0
+CEC 2017,cec2017|cec2017_f5|d10,hho,17.0
+CEC 2017,cec2017|cec2017_f5|d10,ls,4.0
+CEC 2017,cec2017|cec2017_f5|d10,mpa,9.0
+CEC 2017,cec2017|cec2017_f5|d10,pso,5.0
+CEC 2017,cec2017|cec2017_f5|d10,rime,6.0
+CEC 2017,cec2017|cec2017_f5|d10,rs,14.0
+CEC 2017,cec2017|cec2017_f5|d10,sa,15.0
+CEC 2017,cec2017|cec2017_f5|d10,sma,18.0
+CEC 2017,cec2017|cec2017_f5|d10,ts,13.0
+CEC 2017,cec2017|cec2017_f5|d10,woa,8.0
+CEC 2017,cec2017|cec2017_f5|d30,aco,12.0
+CEC 2017,cec2017|cec2017_f5|d30,cmaes,1.0
+CEC 2017,cec2017|cec2017_f5|d30,de,2.0
+CEC 2017,cec2017|cec2017_f5|d30,eda,6.0
+CEC 2017,cec2017|cec2017_f5|d30,eo,15.0
+CEC 2017,cec2017|cec2017_f5|d30,es,3.0
+CEC 2017,cec2017|cec2017_f5|d30,ga,8.0
+CEC 2017,cec2017|cec2017_f5|d30,gwo,11.0
+CEC 2017,cec2017|cec2017_f5|d30,hho,17.0
+CEC 2017,cec2017|cec2017_f5|d30,ls,7.0
+CEC 2017,cec2017|cec2017_f5|d30,mpa,9.0
+CEC 2017,cec2017|cec2017_f5|d30,pso,5.0
+CEC 2017,cec2017|cec2017_f5|d30,rime,4.0
+CEC 2017,cec2017|cec2017_f5|d30,rs,14.0
+CEC 2017,cec2017|cec2017_f5|d30,sa,16.0
+CEC 2017,cec2017|cec2017_f5|d30,sma,18.0
+CEC 2017,cec2017|cec2017_f5|d30,ts,13.0
+CEC 2017,cec2017|cec2017_f5|d30,woa,10.0
+CEC 2017,cec2017|cec2017_f6|d10,aco,5.0
+CEC 2017,cec2017|cec2017_f6|d10,cmaes,1.0
+CEC 2017,cec2017|cec2017_f6|d10,de,3.0
+CEC 2017,cec2017|cec2017_f6|d10,eda,9.0
+CEC 2017,cec2017|cec2017_f6|d10,eo,17.0
+CEC 2017,cec2017|cec2017_f6|d10,es,2.0
+CEC 2017,cec2017|cec2017_f6|d10,ga,8.0
+CEC 2017,cec2017|cec2017_f6|d10,gwo,11.0
+CEC 2017,cec2017|cec2017_f6|d10,hho,16.0
+CEC 2017,cec2017|cec2017_f6|d10,ls,6.0
+CEC 2017,cec2017|cec2017_f6|d10,mpa,12.0
+CEC 2017,cec2017|cec2017_f6|d10,pso,4.0
+CEC 2017,cec2017|cec2017_f6|d10,rime,7.0
+CEC 2017,cec2017|cec2017_f6|d10,rs,15.0
+CEC 2017,cec2017|cec2017_f6|d10,sa,14.0
+CEC 2017,cec2017|cec2017_f6|d10,sma,18.0
+CEC 2017,cec2017|cec2017_f6|d10,ts,13.0
+CEC 2017,cec2017|cec2017_f6|d10,woa,10.0
+CEC 2017,cec2017|cec2017_f6|d30,aco,5.0
+CEC 2017,cec2017|cec2017_f6|d30,cmaes,1.0
+CEC 2017,cec2017|cec2017_f6|d30,de,2.0
+CEC 2017,cec2017|cec2017_f6|d30,eda,8.0
+CEC 2017,cec2017|cec2017_f6|d30,eo,17.0
+CEC 2017,cec2017|cec2017_f6|d30,es,3.0
+CEC 2017,cec2017|cec2017_f6|d30,ga,7.0
+CEC 2017,cec2017|cec2017_f6|d30,gwo,10.0
+CEC 2017,cec2017|cec2017_f6|d30,hho,15.0
+CEC 2017,cec2017|cec2017_f6|d30,ls,6.0
+CEC 2017,cec2017|cec2017_f6|d30,mpa,14.0
+CEC 2017,cec2017|cec2017_f6|d30,pso,13.0
+CEC 2017,cec2017|cec2017_f6|d30,rime,4.0
+CEC 2017,cec2017|cec2017_f6|d30,rs,16.0
+CEC 2017,cec2017|cec2017_f6|d30,sa,11.0
+CEC 2017,cec2017|cec2017_f6|d30,sma,18.0
+CEC 2017,cec2017|cec2017_f6|d30,ts,12.0
+CEC 2017,cec2017|cec2017_f6|d30,woa,9.0
+CEC 2017,cec2017|cec2017_f7|d10,aco,8.0
+CEC 2017,cec2017|cec2017_f7|d10,cmaes,2.5
+CEC 2017,cec2017|cec2017_f7|d10,de,2.5
+CEC 2017,cec2017|cec2017_f7|d10,eda,1.0
+CEC 2017,cec2017|cec2017_f7|d10,eo,13.0
+CEC 2017,cec2017|cec2017_f7|d10,es,4.0
+CEC 2017,cec2017|cec2017_f7|d10,ga,5.0
+CEC 2017,cec2017|cec2017_f7|d10,gwo,9.0
+CEC 2017,cec2017|cec2017_f7|d10,hho,17.0
+CEC 2017,cec2017|cec2017_f7|d10,ls,16.0
+CEC 2017,cec2017|cec2017_f7|d10,mpa,10.0
+CEC 2017,cec2017|cec2017_f7|d10,pso,7.0
+CEC 2017,cec2017|cec2017_f7|d10,rime,6.0
+CEC 2017,cec2017|cec2017_f7|d10,rs,15.0
+CEC 2017,cec2017|cec2017_f7|d10,sa,14.0
+CEC 2017,cec2017|cec2017_f7|d10,sma,18.0
+CEC 2017,cec2017|cec2017_f7|d10,ts,12.0
+CEC 2017,cec2017|cec2017_f7|d10,woa,11.0
+CEC 2017,cec2017|cec2017_f7|d30,aco,11.0
+CEC 2017,cec2017|cec2017_f7|d30,cmaes,1.0
+CEC 2017,cec2017|cec2017_f7|d30,de,2.0
+CEC 2017,cec2017|cec2017_f7|d30,eda,4.0
+CEC 2017,cec2017|cec2017_f7|d30,eo,13.0
+CEC 2017,cec2017|cec2017_f7|d30,es,3.0
+CEC 2017,cec2017|cec2017_f7|d30,ga,6.0
+CEC 2017,cec2017|cec2017_f7|d30,gwo,8.0
+CEC 2017,cec2017|cec2017_f7|d30,hho,17.0
+CEC 2017,cec2017|cec2017_f7|d30,ls,15.0
+CEC 2017,cec2017|cec2017_f7|d30,mpa,10.0
+CEC 2017,cec2017|cec2017_f7|d30,pso,7.0
+CEC 2017,cec2017|cec2017_f7|d30,rime,5.0
+CEC 2017,cec2017|cec2017_f7|d30,rs,16.0
+CEC 2017,cec2017|cec2017_f7|d30,sa,14.0
+CEC 2017,cec2017|cec2017_f7|d30,sma,18.0
+CEC 2017,cec2017|cec2017_f7|d30,ts,12.0
+CEC 2017,cec2017|cec2017_f7|d30,woa,9.0
+CEC 2017,cec2017|cec2017_f8|d10,aco,2.0
+CEC 2017,cec2017|cec2017_f8|d10,cmaes,4.0
+CEC 2017,cec2017|cec2017_f8|d10,de,2.0
+CEC 2017,cec2017|cec2017_f8|d10,eda,7.0
+CEC 2017,cec2017|cec2017_f8|d10,eo,13.0
+CEC 2017,cec2017|cec2017_f8|d10,es,2.0
+CEC 2017,cec2017|cec2017_f8|d10,ga,6.0
+CEC 2017,cec2017|cec2017_f8|d10,gwo,8.0
+CEC 2017,cec2017|cec2017_f8|d10,hho,16.0
+CEC 2017,cec2017|cec2017_f8|d10,ls,17.0
+CEC 2017,cec2017|cec2017_f8|d10,mpa,12.0
+CEC 2017,cec2017|cec2017_f8|d10,pso,10.0
+CEC 2017,cec2017|cec2017_f8|d10,rime,5.0
+CEC 2017,cec2017|cec2017_f8|d10,rs,15.0
+CEC 2017,cec2017|cec2017_f8|d10,sa,14.0
+CEC 2017,cec2017|cec2017_f8|d10,sma,18.0
+CEC 2017,cec2017|cec2017_f8|d10,ts,11.0
+CEC 2017,cec2017|cec2017_f8|d10,woa,9.0
+CEC 2017,cec2017|cec2017_f8|d30,aco,1.0
+CEC 2017,cec2017|cec2017_f8|d30,cmaes,2.0
+CEC 2017,cec2017|cec2017_f8|d30,de,6.0
+CEC 2017,cec2017|cec2017_f8|d30,eda,7.0
+CEC 2017,cec2017|cec2017_f8|d30,eo,14.0
+CEC 2017,cec2017|cec2017_f8|d30,es,5.0
+CEC 2017,cec2017|cec2017_f8|d30,ga,4.0
+CEC 2017,cec2017|cec2017_f8|d30,gwo,8.0
+CEC 2017,cec2017|cec2017_f8|d30,hho,17.0
+CEC 2017,cec2017|cec2017_f8|d30,ls,15.0
+CEC 2017,cec2017|cec2017_f8|d30,mpa,12.0
+CEC 2017,cec2017|cec2017_f8|d30,pso,11.0
+CEC 2017,cec2017|cec2017_f8|d30,rime,3.0
+CEC 2017,cec2017|cec2017_f8|d30,rs,16.0
+CEC 2017,cec2017|cec2017_f8|d30,sa,13.0
+CEC 2017,cec2017|cec2017_f8|d30,sma,18.0
+CEC 2017,cec2017|cec2017_f8|d30,ts,10.0
+CEC 2017,cec2017|cec2017_f8|d30,woa,9.0
+CEC 2017,cec2017|cec2017_f9|d10,aco,4.0
+CEC 2017,cec2017|cec2017_f9|d10,cmaes,7.0
+CEC 2017,cec2017|cec2017_f9|d10,de,1.0
+CEC 2017,cec2017|cec2017_f9|d10,eda,10.0
+CEC 2017,cec2017|cec2017_f9|d10,eo,17.0
+CEC 2017,cec2017|cec2017_f9|d10,es,14.0
+CEC 2017,cec2017|cec2017_f9|d10,ga,5.0
+CEC 2017,cec2017|cec2017_f9|d10,gwo,13.0
+CEC 2017,cec2017|cec2017_f9|d10,hho,18.0
+CEC 2017,cec2017|cec2017_f9|d10,ls,15.0
+CEC 2017,cec2017|cec2017_f9|d10,mpa,3.0
+CEC 2017,cec2017|cec2017_f9|d10,pso,2.0
+CEC 2017,cec2017|cec2017_f9|d10,rime,6.0
+CEC 2017,cec2017|cec2017_f9|d10,rs,12.0
+CEC 2017,cec2017|cec2017_f9|d10,sa,11.0
+CEC 2017,cec2017|cec2017_f9|d10,sma,16.0
+CEC 2017,cec2017|cec2017_f9|d10,ts,9.0
+CEC 2017,cec2017|cec2017_f9|d10,woa,8.0
+CEC 2017,cec2017|cec2017_f9|d30,aco,10.0
+CEC 2017,cec2017|cec2017_f9|d30,cmaes,8.0
+CEC 2017,cec2017|cec2017_f9|d30,de,1.0
+CEC 2017,cec2017|cec2017_f9|d30,eda,6.0
+CEC 2017,cec2017|cec2017_f9|d30,eo,17.0
+CEC 2017,cec2017|cec2017_f9|d30,es,4.0
+CEC 2017,cec2017|cec2017_f9|d30,ga,12.0
+CEC 2017,cec2017|cec2017_f9|d30,gwo,11.0
+CEC 2017,cec2017|cec2017_f9|d30,hho,18.0
+CEC 2017,cec2017|cec2017_f9|d30,ls,7.0
+CEC 2017,cec2017|cec2017_f9|d30,mpa,2.0
+CEC 2017,cec2017|cec2017_f9|d30,pso,5.0
+CEC 2017,cec2017|cec2017_f9|d30,rime,3.0
+CEC 2017,cec2017|cec2017_f9|d30,rs,15.0
+CEC 2017,cec2017|cec2017_f9|d30,sa,14.0
+CEC 2017,cec2017|cec2017_f9|d30,sma,16.0
+CEC 2017,cec2017|cec2017_f9|d30,ts,13.0
+CEC 2017,cec2017|cec2017_f9|d30,woa,9.0
+Core,classical|ackley|d10,aco,6.0
+Core,classical|ackley|d10,cmaes,7.0
+Core,classical|ackley|d10,de,3.5
+Core,classical|ackley|d10,eda,11.0
+Core,classical|ackley|d10,eo,13.0
+Core,classical|ackley|d10,es,5.0
+Core,classical|ackley|d10,ga,12.0
+Core,classical|ackley|d10,gwo,1.5
+Core,classical|ackley|d10,hho,16.0
+Core,classical|ackley|d10,ls,10.0
+Core,classical|ackley|d10,mpa,8.0
+Core,classical|ackley|d10,pso,3.5
+Core,classical|ackley|d10,rime,9.0
+Core,classical|ackley|d10,rs,17.0
+Core,classical|ackley|d10,sa,15.0
+Core,classical|ackley|d10,sma,18.0
+Core,classical|ackley|d10,ts,14.0
+Core,classical|ackley|d10,woa,1.5
+Core,classical|ackley|d30,aco,4.0
+Core,classical|ackley|d30,cmaes,5.0
+Core,classical|ackley|d30,de,7.0
+Core,classical|ackley|d30,eda,9.0
+Core,classical|ackley|d30,eo,11.0
+Core,classical|ackley|d30,es,3.0
+Core,classical|ackley|d30,ga,10.0
+Core,classical|ackley|d30,gwo,1.5
+Core,classical|ackley|d30,hho,15.0
+Core,classical|ackley|d30,ls,16.0
+Core,classical|ackley|d30,mpa,12.0
+Core,classical|ackley|d30,pso,8.0
+Core,classical|ackley|d30,rime,6.0
+Core,classical|ackley|d30,rs,17.0
+Core,classical|ackley|d30,sa,13.0
+Core,classical|ackley|d30,sma,18.0
+Core,classical|ackley|d30,ts,14.0
+Core,classical|ackley|d30,woa,1.5
+Core,classical|bent_cigar|d10,aco,4.0
+Core,classical|bent_cigar|d10,cmaes,5.0
+Core,classical|bent_cigar|d10,de,3.0
+Core,classical|bent_cigar|d10,eda,6.0
+Core,classical|bent_cigar|d10,eo,14.0
+Core,classical|bent_cigar|d10,es,10.0
+Core,classical|bent_cigar|d10,ga,13.0
+Core,classical|bent_cigar|d10,gwo,1.5
+Core,classical|bent_cigar|d10,hho,12.0
+Core,classical|bent_cigar|d10,ls,7.0
+Core,classical|bent_cigar|d10,mpa,11.0
+Core,classical|bent_cigar|d10,pso,9.0
+Core,classical|bent_cigar|d10,rime,8.0
+Core,classical|bent_cigar|d10,rs,17.0
+Core,classical|bent_cigar|d10,sa,16.0
+Core,classical|bent_cigar|d10,sma,18.0
+Core,classical|bent_cigar|d10,ts,15.0
+Core,classical|bent_cigar|d10,woa,1.5
+Core,classical|bent_cigar|d30,aco,3.0
+Core,classical|bent_cigar|d30,cmaes,4.0
+Core,classical|bent_cigar|d30,de,9.0
+Core,classical|bent_cigar|d30,eda,11.0
+Core,classical|bent_cigar|d30,eo,13.0
+Core,classical|bent_cigar|d30,es,6.0
+Core,classical|bent_cigar|d30,ga,12.0
+Core,classical|bent_cigar|d30,gwo,1.5
+Core,classical|bent_cigar|d30,hho,16.0
+Core,classical|bent_cigar|d30,ls,5.0
+Core,classical|bent_cigar|d30,mpa,8.0
+Core,classical|bent_cigar|d30,pso,7.0
+Core,classical|bent_cigar|d30,rime,10.0
+Core,classical|bent_cigar|d30,rs,17.0
+Core,classical|bent_cigar|d30,sa,14.0
+Core,classical|bent_cigar|d30,sma,18.0
+Core,classical|bent_cigar|d30,ts,15.0
+Core,classical|bent_cigar|d30,woa,1.5
+Core,classical|discus|d10,aco,5.0
+Core,classical|discus|d10,cmaes,6.0
+Core,classical|discus|d10,de,4.0
+Core,classical|discus|d10,eda,7.0
+Core,classical|discus|d10,eo,9.0
+Core,classical|discus|d10,es,15.0
+Core,classical|discus|d10,ga,8.0
+Core,classical|discus|d10,gwo,1.5
+Core,classical|discus|d10,hho,17.0
+Core,classical|discus|d10,ls,16.0
+Core,classical|discus|d10,mpa,10.0
+Core,classical|discus|d10,pso,3.0
+Core,classical|discus|d10,rime,11.0
+Core,classical|discus|d10,rs,14.0
+Core,classical|discus|d10,sa,12.0
+Core,classical|discus|d10,sma,18.0
+Core,classical|discus|d10,ts,13.0
+Core,classical|discus|d10,woa,1.5
+Core,classical|discus|d30,aco,3.0
+Core,classical|discus|d30,cmaes,4.0
+Core,classical|discus|d30,de,5.0
+Core,classical|discus|d30,eda,6.0
+Core,classical|discus|d30,eo,8.0
+Core,classical|discus|d30,es,16.0
+Core,classical|discus|d30,ga,7.0
+Core,classical|discus|d30,gwo,1.5
+Core,classical|discus|d30,hho,18.0
+Core,classical|discus|d30,ls,12.0
+Core,classical|discus|d30,mpa,11.0
+Core,classical|discus|d30,pso,9.0
+Core,classical|discus|d30,rime,10.0
+Core,classical|discus|d30,rs,13.0
+Core,classical|discus|d30,sa,15.0
+Core,classical|discus|d30,sma,17.0
+Core,classical|discus|d30,ts,14.0
+Core,classical|discus|d30,woa,1.5
+Core,classical|ellipsoid|d10,aco,4.0
+Core,classical|ellipsoid|d10,cmaes,5.0
+Core,classical|ellipsoid|d10,de,3.0
+Core,classical|ellipsoid|d10,eda,6.0
+Core,classical|ellipsoid|d10,eo,14.0
+Core,classical|ellipsoid|d10,es,12.0
+Core,classical|ellipsoid|d10,ga,10.0
+Core,classical|ellipsoid|d10,gwo,1.5
+Core,classical|ellipsoid|d10,hho,17.0
+Core,classical|ellipsoid|d10,ls,7.0
+Core,classical|ellipsoid|d10,mpa,11.0
+Core,classical|ellipsoid|d10,pso,8.0
+Core,classical|ellipsoid|d10,rime,9.0
+Core,classical|ellipsoid|d10,rs,16.0
+Core,classical|ellipsoid|d10,sa,15.0
+Core,classical|ellipsoid|d10,sma,18.0
+Core,classical|ellipsoid|d10,ts,13.0
+Core,classical|ellipsoid|d10,woa,1.5
+Core,classical|ellipsoid|d30,aco,3.0
+Core,classical|ellipsoid|d30,cmaes,4.0
+Core,classical|ellipsoid|d30,de,5.0
+Core,classical|ellipsoid|d30,eda,8.0
+Core,classical|ellipsoid|d30,eo,13.0
+Core,classical|ellipsoid|d30,es,9.0
+Core,classical|ellipsoid|d30,ga,10.0
+Core,classical|ellipsoid|d30,gwo,1.5
+Core,classical|ellipsoid|d30,hho,16.0
+Core,classical|ellipsoid|d30,ls,6.0
+Core,classical|ellipsoid|d30,mpa,11.0
+Core,classical|ellipsoid|d30,pso,12.0
+Core,classical|ellipsoid|d30,rime,7.0
+Core,classical|ellipsoid|d30,rs,17.0
+Core,classical|ellipsoid|d30,sa,15.0
+Core,classical|ellipsoid|d30,sma,18.0
+Core,classical|ellipsoid|d30,ts,14.0
+Core,classical|ellipsoid|d30,woa,1.5
+Core,classical|griewank|d10,aco,11.0
+Core,classical|griewank|d10,cmaes,3.0
+Core,classical|griewank|d10,de,5.0
+Core,classical|griewank|d10,eda,6.0
+Core,classical|griewank|d10,eo,14.0
+Core,classical|griewank|d10,es,4.0
+Core,classical|griewank|d10,ga,13.0
+Core,classical|griewank|d10,gwo,1.5
+Core,classical|griewank|d10,hho,12.0
+Core,classical|griewank|d10,ls,10.0
+Core,classical|griewank|d10,mpa,7.0
+Core,classical|griewank|d10,pso,8.0
+Core,classical|griewank|d10,rime,9.0
+Core,classical|griewank|d10,rs,17.0
+Core,classical|griewank|d10,sa,16.0
+Core,classical|griewank|d10,sma,18.0
+Core,classical|griewank|d10,ts,15.0
+Core,classical|griewank|d10,woa,1.5
+Core,classical|griewank|d30,aco,4.0
+Core,classical|griewank|d30,cmaes,3.0
+Core,classical|griewank|d30,de,8.0
+Core,classical|griewank|d30,eda,10.0
+Core,classical|griewank|d30,eo,12.0
+Core,classical|griewank|d30,es,5.0
+Core,classical|griewank|d30,ga,11.0
+Core,classical|griewank|d30,gwo,1.5
+Core,classical|griewank|d30,hho,16.0
+Core,classical|griewank|d30,ls,6.0
+Core,classical|griewank|d30,mpa,13.0
+Core,classical|griewank|d30,pso,7.0
+Core,classical|griewank|d30,rime,9.0
+Core,classical|griewank|d30,rs,17.0
+Core,classical|griewank|d30,sa,14.0
+Core,classical|griewank|d30,sma,18.0
+Core,classical|griewank|d30,ts,15.0
+Core,classical|griewank|d30,woa,1.5
+Core,classical|rastrigin|d10,aco,11.0
+Core,classical|rastrigin|d10,cmaes,5.0
+Core,classical|rastrigin|d10,de,4.0
+Core,classical|rastrigin|d10,eda,6.0
+Core,classical|rastrigin|d10,eo,13.0
+Core,classical|rastrigin|d10,es,8.0
+Core,classical|rastrigin|d10,ga,9.0
+Core,classical|rastrigin|d10,gwo,1.5
+Core,classical|rastrigin|d10,hho,17.0
+Core,classical|rastrigin|d10,ls,16.0
+Core,classical|rastrigin|d10,mpa,3.0
+Core,classical|rastrigin|d10,pso,7.0
+Core,classical|rastrigin|d10,rime,10.0
+Core,classical|rastrigin|d10,rs,15.0
+Core,classical|rastrigin|d10,sa,14.0
+Core,classical|rastrigin|d10,sma,18.0
+Core,classical|rastrigin|d10,ts,12.0
+Core,classical|rastrigin|d10,woa,1.5
+Core,classical|rastrigin|d30,aco,13.0
+Core,classical|rastrigin|d30,cmaes,4.0
+Core,classical|rastrigin|d30,de,3.0
+Core,classical|rastrigin|d30,eda,5.0
+Core,classical|rastrigin|d30,eo,11.0
+Core,classical|rastrigin|d30,es,6.0
+Core,classical|rastrigin|d30,ga,10.0
+Core,classical|rastrigin|d30,gwo,1.5
+Core,classical|rastrigin|d30,hho,18.0
+Core,classical|rastrigin|d30,ls,12.0
+Core,classical|rastrigin|d30,mpa,9.0
+Core,classical|rastrigin|d30,pso,8.0
+Core,classical|rastrigin|d30,rime,7.0
+Core,classical|rastrigin|d30,rs,17.0
+Core,classical|rastrigin|d30,sa,15.0
+Core,classical|rastrigin|d30,sma,16.0
+Core,classical|rastrigin|d30,ts,14.0
+Core,classical|rastrigin|d30,woa,1.5
+Core,classical|rosenbrock|d10,aco,4.0
+Core,classical|rosenbrock|d10,cmaes,1.0
+Core,classical|rosenbrock|d10,de,9.0
+Core,classical|rosenbrock|d10,eda,12.0
+Core,classical|rosenbrock|d10,eo,14.0
+Core,classical|rosenbrock|d10,es,7.0
+Core,classical|rosenbrock|d10,ga,11.0
+Core,classical|rosenbrock|d10,gwo,10.0
+Core,classical|rosenbrock|d10,hho,16.0
+Core,classical|rosenbrock|d10,ls,2.0
+Core,classical|rosenbrock|d10,mpa,5.0
+Core,classical|rosenbrock|d10,pso,3.0
+Core,classical|rosenbrock|d10,rime,6.0
+Core,classical|rosenbrock|d10,rs,17.0
+Core,classical|rosenbrock|d10,sa,15.0
+Core,classical|rosenbrock|d10,sma,18.0
+Core,classical|rosenbrock|d10,ts,13.0
+Core,classical|rosenbrock|d10,woa,8.0
+Core,classical|rosenbrock|d30,aco,3.0
+Core,classical|rosenbrock|d30,cmaes,1.0
+Core,classical|rosenbrock|d30,de,8.0
+Core,classical|rosenbrock|d30,eda,10.0
+Core,classical|rosenbrock|d30,eo,15.0
+Core,classical|rosenbrock|d30,es,7.0
+Core,classical|rosenbrock|d30,ga,9.0
+Core,classical|rosenbrock|d30,gwo,6.0
+Core,classical|rosenbrock|d30,hho,16.0
+Core,classical|rosenbrock|d30,ls,2.0
+Core,classical|rosenbrock|d30,mpa,12.0
+Core,classical|rosenbrock|d30,pso,11.0
+Core,classical|rosenbrock|d30,rime,4.0
+Core,classical|rosenbrock|d30,rs,17.0
+Core,classical|rosenbrock|d30,sa,14.0
+Core,classical|rosenbrock|d30,sma,18.0
+Core,classical|rosenbrock|d30,ts,13.0
+Core,classical|rosenbrock|d30,woa,5.0
+Core,classical|schwefel|d10,aco,13.0
+Core,classical|schwefel|d10,cmaes,2.0
+Core,classical|schwefel|d10,de,1.0
+Core,classical|schwefel|d10,eda,15.0
+Core,classical|schwefel|d10,eo,18.0
+Core,classical|schwefel|d10,es,4.0
+Core,classical|schwefel|d10,ga,6.0
+Core,classical|schwefel|d10,gwo,17.0
+Core,classical|schwefel|d10,hho,16.0
+Core,classical|schwefel|d10,ls,10.0
+Core,classical|schwefel|d10,mpa,7.0
+Core,classical|schwefel|d10,pso,5.0
+Core,classical|schwefel|d10,rime,3.0
+Core,classical|schwefel|d10,rs,11.0
+Core,classical|schwefel|d10,sa,12.0
+Core,classical|schwefel|d10,sma,14.0
+Core,classical|schwefel|d10,ts,9.0
+Core,classical|schwefel|d10,woa,8.0
+Core,classical|schwefel|d30,aco,13.0
+Core,classical|schwefel|d30,cmaes,1.0
+Core,classical|schwefel|d30,de,2.0
+Core,classical|schwefel|d30,eda,9.0
+Core,classical|schwefel|d30,eo,18.0
+Core,classical|schwefel|d30,es,4.0
+Core,classical|schwefel|d30,ga,8.0
+Core,classical|schwefel|d30,gwo,17.0
+Core,classical|schwefel|d30,hho,10.0
+Core,classical|schwefel|d30,ls,7.0
+Core,classical|schwefel|d30,mpa,6.0
+Core,classical|schwefel|d30,pso,5.0
+Core,classical|schwefel|d30,rime,3.0
+Core,classical|schwefel|d30,rs,15.0
+Core,classical|schwefel|d30,sa,14.0
+Core,classical|schwefel|d30,sma,16.0
+Core,classical|schwefel|d30,ts,12.0
+Core,classical|schwefel|d30,woa,11.0
+Core,classical|sphere|d10,aco,7.0
+Core,classical|sphere|d10,cmaes,9.0
+Core,classical|sphere|d10,de,4.0
+Core,classical|sphere|d10,eda,11.0
+Core,classical|sphere|d10,eo,14.0
+Core,classical|sphere|d10,es,6.0
+Core,classical|sphere|d10,ga,13.0
+Core,classical|sphere|d10,gwo,2.0
+Core,classical|sphere|d10,hho,12.0
+Core,classical|sphere|d10,ls,2.0
+Core,classical|sphere|d10,mpa,8.0
+Core,classical|sphere|d10,pso,5.0
+Core,classical|sphere|d10,rime,10.0
+Core,classical|sphere|d10,rs,17.0
+Core,classical|sphere|d10,sa,16.0
+Core,classical|sphere|d10,sma,18.0
+Core,classical|sphere|d10,ts,15.0
+Core,classical|sphere|d10,woa,2.0
+Core,classical|sphere|d30,aco,6.0
+Core,classical|sphere|d30,cmaes,7.0
+Core,classical|sphere|d30,de,9.0
+Core,classical|sphere|d30,eda,11.0
+Core,classical|sphere|d30,eo,13.0
+Core,classical|sphere|d30,es,5.0
+Core,classical|sphere|d30,ga,12.0
+Core,classical|sphere|d30,gwo,1.5
+Core,classical|sphere|d30,hho,16.0
+Core,classical|sphere|d30,ls,3.0
+Core,classical|sphere|d30,mpa,8.0
+Core,classical|sphere|d30,pso,4.0
+Core,classical|sphere|d30,rime,10.0
+Core,classical|sphere|d30,rs,17.0
+Core,classical|sphere|d30,sa,14.0
+Core,classical|sphere|d30,sma,18.0
+Core,classical|sphere|d30,ts,15.0
+Core,classical|sphere|d30,woa,1.5
+Core,engineering|pressure_vessel|d4,aco,2.0
+Core,engineering|pressure_vessel|d4,cmaes,3.0
+Core,engineering|pressure_vessel|d4,de,1.0
+Core,engineering|pressure_vessel|d4,eda,17.0
+Core,engineering|pressure_vessel|d4,eo,18.0
+Core,engineering|pressure_vessel|d4,es,4.0
+Core,engineering|pressure_vessel|d4,ga,11.0
+Core,engineering|pressure_vessel|d4,gwo,9.0
+Core,engineering|pressure_vessel|d4,hho,10.0
+Core,engineering|pressure_vessel|d4,ls,15.0
+Core,engineering|pressure_vessel|d4,mpa,5.0
+Core,engineering|pressure_vessel|d4,pso,6.0
+Core,engineering|pressure_vessel|d4,rime,7.0
+Core,engineering|pressure_vessel|d4,rs,13.0
+Core,engineering|pressure_vessel|d4,sa,14.0
+Core,engineering|pressure_vessel|d4,sma,16.0
+Core,engineering|pressure_vessel|d4,ts,12.0
+Core,engineering|pressure_vessel|d4,woa,8.0
+Core,engineering|tension_spring|d3,aco,3.0
+Core,engineering|tension_spring|d3,cmaes,2.0
+Core,engineering|tension_spring|d3,de,1.0
+Core,engineering|tension_spring|d3,eda,16.0
+Core,engineering|tension_spring|d3,eo,18.0
+Core,engineering|tension_spring|d3,es,9.0
+Core,engineering|tension_spring|d3,ga,13.0
+Core,engineering|tension_spring|d3,gwo,8.0
+Core,engineering|tension_spring|d3,hho,7.0
+Core,engineering|tension_spring|d3,ls,11.0
+Core,engineering|tension_spring|d3,mpa,5.0
+Core,engineering|tension_spring|d3,pso,4.0
+Core,engineering|tension_spring|d3,rime,10.0
+Core,engineering|tension_spring|d3,rs,15.0
+Core,engineering|tension_spring|d3,sa,14.0
+Core,engineering|tension_spring|d3,sma,17.0
+Core,engineering|tension_spring|d3,ts,12.0
+Core,engineering|tension_spring|d3,woa,6.0
+Core,engineering|three_bar_truss|d2,aco,3.0
+Core,engineering|three_bar_truss|d2,cmaes,2.0
+Core,engineering|three_bar_truss|d2,de,1.0
+Core,engineering|three_bar_truss|d2,eda,14.0
+Core,engineering|three_bar_truss|d2,eo,18.0
+Core,engineering|three_bar_truss|d2,es,5.0
+Core,engineering|three_bar_truss|d2,ga,10.0
+Core,engineering|three_bar_truss|d2,gwo,9.0
+Core,engineering|three_bar_truss|d2,hho,16.0
+Core,engineering|three_bar_truss|d2,ls,7.0
+Core,engineering|three_bar_truss|d2,mpa,11.0
+Core,engineering|three_bar_truss|d2,pso,4.0
+Core,engineering|three_bar_truss|d2,rime,8.0
+Core,engineering|three_bar_truss|d2,rs,15.0
+Core,engineering|three_bar_truss|d2,sa,13.0
+Core,engineering|three_bar_truss|d2,sma,17.0
+Core,engineering|three_bar_truss|d2,ts,12.0
+Core,engineering|three_bar_truss|d2,woa,6.0
+Core,transformed|rotated_ackley|d10,aco,5.0
+Core,transformed|rotated_ackley|d10,cmaes,6.0
+Core,transformed|rotated_ackley|d10,de,1.5
+Core,transformed|rotated_ackley|d10,eda,8.0
+Core,transformed|rotated_ackley|d10,eo,15.0
+Core,transformed|rotated_ackley|d10,es,4.0
+Core,transformed|rotated_ackley|d10,ga,10.0
+Core,transformed|rotated_ackley|d10,gwo,12.0
+Core,transformed|rotated_ackley|d10,hho,16.0
+Core,transformed|rotated_ackley|d10,ls,3.0
+Core,transformed|rotated_ackley|d10,mpa,9.0
+Core,transformed|rotated_ackley|d10,pso,1.5
+Core,transformed|rotated_ackley|d10,rime,7.0
+Core,transformed|rotated_ackley|d10,rs,17.0
+Core,transformed|rotated_ackley|d10,sa,14.0
+Core,transformed|rotated_ackley|d10,sma,18.0
+Core,transformed|rotated_ackley|d10,ts,13.0
+Core,transformed|rotated_ackley|d10,woa,11.0
+Core,transformed|rotated_ackley|d30,aco,2.0
+Core,transformed|rotated_ackley|d30,cmaes,3.0
+Core,transformed|rotated_ackley|d30,de,5.0
+Core,transformed|rotated_ackley|d30,eda,7.0
+Core,transformed|rotated_ackley|d30,eo,14.0
+Core,transformed|rotated_ackley|d30,es,1.0
+Core,transformed|rotated_ackley|d30,ga,6.0
+Core,transformed|rotated_ackley|d30,gwo,9.0
+Core,transformed|rotated_ackley|d30,hho,17.0
+Core,transformed|rotated_ackley|d30,ls,16.0
+Core,transformed|rotated_ackley|d30,mpa,12.0
+Core,transformed|rotated_ackley|d30,pso,8.0
+Core,transformed|rotated_ackley|d30,rime,4.0
+Core,transformed|rotated_ackley|d30,rs,15.0
+Core,transformed|rotated_ackley|d30,sa,11.0
+Core,transformed|rotated_ackley|d30,sma,18.0
+Core,transformed|rotated_ackley|d30,ts,13.0
+Core,transformed|rotated_ackley|d30,woa,10.0
+Core,transformed|rotated_rastrigin|d10,aco,10.0
+Core,transformed|rotated_rastrigin|d10,cmaes,1.0
+Core,transformed|rotated_rastrigin|d10,de,2.0
+Core,transformed|rotated_rastrigin|d10,eda,3.0
+Core,transformed|rotated_rastrigin|d10,eo,13.0
+Core,transformed|rotated_rastrigin|d10,es,4.0
+Core,transformed|rotated_rastrigin|d10,ga,8.0
+Core,transformed|rotated_rastrigin|d10,gwo,6.0
+Core,transformed|rotated_rastrigin|d10,hho,17.0
+Core,transformed|rotated_rastrigin|d10,ls,14.0
+Core,transformed|rotated_rastrigin|d10,mpa,11.0
+Core,transformed|rotated_rastrigin|d10,pso,9.0
+Core,transformed|rotated_rastrigin|d10,rime,7.0
+Core,transformed|rotated_rastrigin|d10,rs,16.0
+Core,transformed|rotated_rastrigin|d10,sa,15.0
+Core,transformed|rotated_rastrigin|d10,sma,18.0
+Core,transformed|rotated_rastrigin|d10,ts,12.0
+Core,transformed|rotated_rastrigin|d10,woa,5.0
+Core,transformed|rotated_rastrigin|d30,aco,12.0
+Core,transformed|rotated_rastrigin|d30,cmaes,1.0
+Core,transformed|rotated_rastrigin|d30,de,2.0
+Core,transformed|rotated_rastrigin|d30,eda,3.0
+Core,transformed|rotated_rastrigin|d30,eo,13.0
+Core,transformed|rotated_rastrigin|d30,es,4.0
+Core,transformed|rotated_rastrigin|d30,ga,9.0
+Core,transformed|rotated_rastrigin|d30,gwo,8.0
+Core,transformed|rotated_rastrigin|d30,hho,17.0
+Core,transformed|rotated_rastrigin|d30,ls,11.0
+Core,transformed|rotated_rastrigin|d30,mpa,10.0
+Core,transformed|rotated_rastrigin|d30,pso,6.0
+Core,transformed|rotated_rastrigin|d30,rime,5.0
+Core,transformed|rotated_rastrigin|d30,rs,16.0
+Core,transformed|rotated_rastrigin|d30,sa,15.0
+Core,transformed|rotated_rastrigin|d30,sma,18.0
+Core,transformed|rotated_rastrigin|d30,ts,14.0
+Core,transformed|rotated_rastrigin|d30,woa,7.0
+Core,transformed|shifted_rastrigin|d10,aco,11.0
+Core,transformed|shifted_rastrigin|d10,cmaes,3.0
+Core,transformed|shifted_rastrigin|d10,de,2.0
+Core,transformed|shifted_rastrigin|d10,eda,4.0
+Core,transformed|shifted_rastrigin|d10,eo,13.0
+Core,transformed|shifted_rastrigin|d10,es,5.0
+Core,transformed|shifted_rastrigin|d10,ga,10.0
+Core,transformed|shifted_rastrigin|d10,gwo,9.0
+Core,transformed|shifted_rastrigin|d10,hho,17.0
+Core,transformed|shifted_rastrigin|d10,ls,14.0
+Core,transformed|shifted_rastrigin|d10,mpa,1.0
+Core,transformed|shifted_rastrigin|d10,pso,6.0
+Core,transformed|shifted_rastrigin|d10,rime,8.0
+Core,transformed|shifted_rastrigin|d10,rs,16.0
+Core,transformed|shifted_rastrigin|d10,sa,15.0
+Core,transformed|shifted_rastrigin|d10,sma,18.0
+Core,transformed|shifted_rastrigin|d10,ts,12.0
+Core,transformed|shifted_rastrigin|d10,woa,7.0
+Core,transformed|shifted_rastrigin|d30,aco,12.0
+Core,transformed|shifted_rastrigin|d30,cmaes,2.0
+Core,transformed|shifted_rastrigin|d30,de,1.0
+Core,transformed|shifted_rastrigin|d30,eda,3.0
+Core,transformed|shifted_rastrigin|d30,eo,13.0
+Core,transformed|shifted_rastrigin|d30,es,4.0
+Core,transformed|shifted_rastrigin|d30,ga,10.0
+Core,transformed|shifted_rastrigin|d30,gwo,7.0
+Core,transformed|shifted_rastrigin|d30,hho,17.0
+Core,transformed|shifted_rastrigin|d30,ls,11.0
+Core,transformed|shifted_rastrigin|d30,mpa,8.0
+Core,transformed|shifted_rastrigin|d30,pso,6.0
+Core,transformed|shifted_rastrigin|d30,rime,5.0
+Core,transformed|shifted_rastrigin|d30,rs,16.0
+Core,transformed|shifted_rastrigin|d30,sa,15.0
+Core,transformed|shifted_rastrigin|d30,sma,18.0
+Core,transformed|shifted_rastrigin|d30,ts,14.0
+Core,transformed|shifted_rastrigin|d30,woa,9.0

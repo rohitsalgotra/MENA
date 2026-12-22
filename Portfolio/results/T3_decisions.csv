@@ -1,0 +1,449 @@
+mask,portfolio,size,tests,algorithm,T3,baseline,retained
+127,gwo+woa+hho+mpa+sma+eo+rime,7,20,eo,Inconclusive,Inconclusive,True
+127,gwo+woa+hho+mpa+sma+eo+rime,7,20,gwo,Partial,Partial,True
+127,gwo+woa+hho+mpa+sma+eo+rime,7,20,hho,Partial,Partial,True
+127,gwo+woa+hho+mpa+sma+eo+rime,7,20,mpa,Partial,Partial,True
+127,gwo+woa+hho+mpa+sma+eo+rime,7,20,rime,Supported,Supported,True
+127,gwo+woa+hho+mpa+sma+eo+rime,7,20,sma,Not supported,Not supported,True
+127,gwo+woa+hho+mpa+sma+eo+rime,7,20,woa,Partial,Partial,True
+126,woa+hho+mpa+sma+eo+rime,6,17,eo,Inconclusive,Inconclusive,True
+126,woa+hho+mpa+sma+eo+rime,6,17,hho,Partial,Partial,True
+126,woa+hho+mpa+sma+eo+rime,6,17,mpa,Partial,Partial,True
+126,woa+hho+mpa+sma+eo+rime,6,17,rime,Supported,Supported,True
+126,woa+hho+mpa+sma+eo+rime,6,17,sma,Not supported,Not supported,True
+126,woa+hho+mpa+sma+eo+rime,6,17,woa,Partial,Partial,True
+125,gwo+hho+mpa+sma+eo+rime,6,17,eo,Inconclusive,Inconclusive,True
+125,gwo+hho+mpa+sma+eo+rime,6,17,gwo,Partial,Partial,True
+125,gwo+hho+mpa+sma+eo+rime,6,17,hho,Partial,Partial,True
+125,gwo+hho+mpa+sma+eo+rime,6,17,mpa,Partial,Partial,True
+125,gwo+hho+mpa+sma+eo+rime,6,17,rime,Supported,Supported,True
+125,gwo+hho+mpa+sma+eo+rime,6,17,sma,Not supported,Not supported,True
+124,hho+mpa+sma+eo+rime,5,14,eo,Inconclusive,Inconclusive,True
+124,hho+mpa+sma+eo+rime,5,14,hho,Partial,Partial,True
+124,hho+mpa+sma+eo+rime,5,14,mpa,Partial,Partial,True
+124,hho+mpa+sma+eo+rime,5,14,rime,Supported,Supported,True
+124,hho+mpa+sma+eo+rime,5,14,sma,Not supported,Not supported,True
+123,gwo+woa+mpa+sma+eo+rime,6,17,eo,Inconclusive,Inconclusive,True
+123,gwo+woa+mpa+sma+eo+rime,6,17,gwo,Partial,Partial,True
+123,gwo+woa+mpa+sma+eo+rime,6,17,mpa,Partial,Partial,True
+123,gwo+woa+mpa+sma+eo+rime,6,17,rime,Supported,Supported,True
+123,gwo+woa+mpa+sma+eo+rime,6,17,sma,Not supported,Not supported,True
+123,gwo+woa+mpa+sma+eo+rime,6,17,woa,Partial,Partial,True
+122,woa+mpa+sma+eo+rime,5,14,eo,Inconclusive,Inconclusive,True
+122,woa+mpa+sma+eo+rime,5,14,mpa,Mixed,Partial,False
+122,woa+mpa+sma+eo+rime,5,14,rime,Supported,Supported,True
+122,woa+mpa+sma+eo+rime,5,14,sma,Not supported,Not supported,True
+122,woa+mpa+sma+eo+rime,5,14,woa,Partial,Partial,True
+121,gwo+mpa+sma+eo+rime,5,14,eo,Inconclusive,Inconclusive,True
+121,gwo+mpa+sma+eo+rime,5,14,gwo,Partial,Partial,True
+121,gwo+mpa+sma+eo+rime,5,14,mpa,Partial,Partial,True
+121,gwo+mpa+sma+eo+rime,5,14,rime,Supported,Supported,True
+121,gwo+mpa+sma+eo+rime,5,14,sma,Not supported,Not supported,True
+120,mpa+sma+eo+rime,4,11,eo,Inconclusive,Inconclusive,True
+120,mpa+sma+eo+rime,4,11,mpa,Mixed,Partial,False
+120,mpa+sma+eo+rime,4,11,rime,Supported,Supported,True
+120,mpa+sma+eo+rime,4,11,sma,Not supported,Not supported,True
+119,gwo+woa+hho+sma+eo+rime,6,18,eo,Inconclusive,Inconclusive,True
+119,gwo+woa+hho+sma+eo+rime,6,18,gwo,Partial,Partial,True
+119,gwo+woa+hho+sma+eo+rime,6,18,hho,Partial,Partial,True
+119,gwo+woa+hho+sma+eo+rime,6,18,rime,Supported,Supported,True
+119,gwo+woa+hho+sma+eo+rime,6,18,sma,Not supported,Not supported,True
+119,gwo+woa+hho+sma+eo+rime,6,18,woa,Partial,Partial,True
+118,woa+hho+sma+eo+rime,5,15,eo,Inconclusive,Inconclusive,True
+118,woa+hho+sma+eo+rime,5,15,hho,Partial,Partial,True
+118,woa+hho+sma+eo+rime,5,15,rime,Supported,Supported,True
+118,woa+hho+sma+eo+rime,5,15,sma,Not supported,Not supported,True
+118,woa+hho+sma+eo+rime,5,15,woa,Partial,Partial,True
+117,gwo+hho+sma+eo+rime,5,15,eo,Inconclusive,Inconclusive,True
+117,gwo+hho+sma+eo+rime,5,15,gwo,Partial,Partial,True
+117,gwo+hho+sma+eo+rime,5,15,hho,Partial,Partial,True
+117,gwo+hho+sma+eo+rime,5,15,rime,Supported,Supported,True
+117,gwo+hho+sma+eo+rime,5,15,sma,Not supported,Not supported,True
+116,hho+sma+eo+rime,4,12,eo,Inconclusive,Inconclusive,True
+116,hho+sma+eo+rime,4,12,hho,Partial,Partial,True
+116,hho+sma+eo+rime,4,12,rime,Supported,Supported,True
+116,hho+sma+eo+rime,4,12,sma,Not supported,Not supported,True
+115,gwo+woa+sma+eo+rime,5,15,eo,Inconclusive,Inconclusive,True
+115,gwo+woa+sma+eo+rime,5,15,gwo,Partial,Partial,True
+115,gwo+woa+sma+eo+rime,5,15,rime,Supported,Supported,True
+115,gwo+woa+sma+eo+rime,5,15,sma,Not supported,Not supported,True
+115,gwo+woa+sma+eo+rime,5,15,woa,Partial,Partial,True
+114,woa+sma+eo+rime,4,12,eo,Inconclusive,Inconclusive,True
+114,woa+sma+eo+rime,4,12,rime,Supported,Supported,True
+114,woa+sma+eo+rime,4,12,sma,Not supported,Not supported,True
+114,woa+sma+eo+rime,4,12,woa,Partial,Partial,True
+113,gwo+sma+eo+rime,4,12,eo,Inconclusive,Inconclusive,True
+113,gwo+sma+eo+rime,4,12,gwo,Partial,Partial,True
+113,gwo+sma+eo+rime,4,12,rime,Supported,Supported,True
+113,gwo+sma+eo+rime,4,12,sma,Not supported,Not supported,True
+112,sma+eo+rime,3,9,eo,Inconclusive,Inconclusive,True
+112,sma+eo+rime,3,9,rime,Supported,Supported,True
+112,sma+eo+rime,3,9,sma,Not supported,Not supported,True
+111,gwo+woa+hho+mpa+eo+rime,6,17,eo,Inconclusive,Inconclusive,True
+111,gwo+woa+hho+mpa+eo+rime,6,17,gwo,Partial,Partial,True
+111,gwo+woa+hho+mpa+eo+rime,6,17,hho,Partial,Partial,True
+111,gwo+woa+hho+mpa+eo+rime,6,17,mpa,Partial,Partial,True
+111,gwo+woa+hho+mpa+eo+rime,6,17,rime,Supported,Supported,True
+111,gwo+woa+hho+mpa+eo+rime,6,17,woa,Partial,Partial,True
+110,woa+hho+mpa+eo+rime,5,14,eo,Inconclusive,Inconclusive,True
+110,woa+hho+mpa+eo+rime,5,14,hho,Partial,Partial,True
+110,woa+hho+mpa+eo+rime,5,14,mpa,Partial,Partial,True
+110,woa+hho+mpa+eo+rime,5,14,rime,Supported,Supported,True
+110,woa+hho+mpa+eo+rime,5,14,woa,Partial,Partial,True
+109,gwo+hho+mpa+eo+rime,5,14,eo,Inconclusive,Inconclusive,True
+109,gwo+hho+mpa+eo+rime,5,14,gwo,Partial,Partial,True
+109,gwo+hho+mpa+eo+rime,5,14,hho,Partial,Partial,True
+109,gwo+hho+mpa+eo+rime,5,14,mpa,Partial,Partial,True
+109,gwo+hho+mpa+eo+rime,5,14,rime,Supported,Supported,True
+108,hho+mpa+eo+rime,4,11,eo,Inconclusive,Inconclusive,True
+108,hho+mpa+eo+rime,4,11,hho,Partial,Partial,True
+108,hho+mpa+eo+rime,4,11,mpa,Partial,Partial,True
+108,hho+mpa+eo+rime,4,11,rime,Supported,Supported,True
+107,gwo+woa+mpa+eo+rime,5,14,eo,Inconclusive,Inconclusive,True
+107,gwo+woa+mpa+eo+rime,5,14,gwo,Partial,Partial,True
+107,gwo+woa+mpa+eo+rime,5,14,mpa,Partial,Partial,True
+107,gwo+woa+mpa+eo+rime,5,14,rime,Supported,Supported,True
+107,gwo+woa+mpa+eo+rime,5,14,woa,Partial,Partial,True
+106,woa+mpa+eo+rime,4,11,eo,Inconclusive,Inconclusive,True
+106,woa+mpa+eo+rime,4,11,mpa,Mixed,Partial,False
+106,woa+mpa+eo+rime,4,11,rime,Supported,Supported,True
+106,woa+mpa+eo+rime,4,11,woa,Partial,Partial,True
+105,gwo+mpa+eo+rime,4,11,eo,Inconclusive,Inconclusive,True
+105,gwo+mpa+eo+rime,4,11,gwo,Partial,Partial,True
+105,gwo+mpa+eo+rime,4,11,mpa,Partial,Partial,True
+105,gwo+mpa+eo+rime,4,11,rime,Supported,Supported,True
+104,mpa+eo+rime,3,8,eo,Inconclusive,Inconclusive,True
+104,mpa+eo+rime,3,8,mpa,Mixed,Partial,False
+104,mpa+eo+rime,3,8,rime,Supported,Supported,True
+103,gwo+woa+hho+eo+rime,5,15,eo,Inconclusive,Inconclusive,True
+103,gwo+woa+hho+eo+rime,5,15,gwo,Partial,Partial,True
+103,gwo+woa+hho+eo+rime,5,15,hho,Partial,Partial,True
+103,gwo+woa+hho+eo+rime,5,15,rime,Supported,Supported,True
+103,gwo+woa+hho+eo+rime,5,15,woa,Partial,Partial,True
+102,woa+hho+eo+rime,4,12,eo,Inconclusive,Inconclusive,True
+102,woa+hho+eo+rime,4,12,hho,Partial,Partial,True
+102,woa+hho+eo+rime,4,12,rime,Supported,Supported,True
+102,woa+hho+eo+rime,4,12,woa,Partial,Partial,True
+101,gwo+hho+eo+rime,4,12,eo,Inconclusive,Inconclusive,True
+101,gwo+hho+eo+rime,4,12,gwo,Partial,Partial,True
+101,gwo+hho+eo+rime,4,12,hho,Partial,Partial,True
+101,gwo+hho+eo+rime,4,12,rime,Supported,Supported,True
+100,hho+eo+rime,3,9,eo,Inconclusive,Inconclusive,True
+100,hho+eo+rime,3,9,hho,Partial,Partial,True
+100,hho+eo+rime,3,9,rime,Supported,Supported,True
+99,gwo+woa+eo+rime,4,12,eo,Inconclusive,Inconclusive,True
+99,gwo+woa+eo+rime,4,12,gwo,Partial,Partial,True
+99,gwo+woa+eo+rime,4,12,rime,Supported,Supported,True
+99,gwo+woa+eo+rime,4,12,woa,Partial,Partial,True
+98,woa+eo+rime,3,9,eo,Inconclusive,Inconclusive,True
+98,woa+eo+rime,3,9,rime,Supported,Supported,True
+98,woa+eo+rime,3,9,woa,Partial,Partial,True
+97,gwo+eo+rime,3,9,eo,Inconclusive,Inconclusive,True
+97,gwo+eo+rime,3,9,gwo,Partial,Partial,True
+97,gwo+eo+rime,3,9,rime,Supported,Supported,True
+96,eo+rime,2,6,eo,Inconclusive,Inconclusive,True
+96,eo+rime,2,6,rime,Supported,Supported,True
+95,gwo+woa+hho+mpa+sma+rime,6,17,gwo,Partial,Partial,True
+95,gwo+woa+hho+mpa+sma+rime,6,17,hho,Partial,Partial,True
+95,gwo+woa+hho+mpa+sma+rime,6,17,mpa,Partial,Partial,True
+95,gwo+woa+hho+mpa+sma+rime,6,17,rime,Supported,Supported,True
+95,gwo+woa+hho+mpa+sma+rime,6,17,sma,Not supported,Not supported,True
+95,gwo+woa+hho+mpa+sma+rime,6,17,woa,Partial,Partial,True
+94,woa+hho+mpa+sma+rime,5,14,hho,Partial,Partial,True
+94,woa+hho+mpa+sma+rime,5,14,mpa,Mixed,Partial,False
+94,woa+hho+mpa+sma+rime,5,14,rime,Supported,Supported,True
+94,woa+hho+mpa+sma+rime,5,14,sma,Not supported,Not supported,True
+94,woa+hho+mpa+sma+rime,5,14,woa,Partial,Partial,True
+93,gwo+hho+mpa+sma+rime,5,14,gwo,Partial,Partial,True
+93,gwo+hho+mpa+sma+rime,5,14,hho,Partial,Partial,True
+93,gwo+hho+mpa+sma+rime,5,14,mpa,Partial,Partial,True
+93,gwo+hho+mpa+sma+rime,5,14,rime,Supported,Supported,True
+93,gwo+hho+mpa+sma+rime,5,14,sma,Not supported,Not supported,True
+92,hho+mpa+sma+rime,4,11,hho,Partial,Partial,True
+92,hho+mpa+sma+rime,4,11,mpa,Mixed,Partial,False
+92,hho+mpa+sma+rime,4,11,rime,Supported,Supported,True
+92,hho+mpa+sma+rime,4,11,sma,Not supported,Not supported,True
+91,gwo+woa+mpa+sma+rime,5,14,gwo,Partial,Partial,True
+91,gwo+woa+mpa+sma+rime,5,14,mpa,Mixed,Partial,False
+91,gwo+woa+mpa+sma+rime,5,14,rime,Supported,Supported,True
+91,gwo+woa+mpa+sma+rime,5,14,sma,Not supported,Not supported,True
+91,gwo+woa+mpa+sma+rime,5,14,woa,Partial,Partial,True
+90,woa+mpa+sma+rime,4,11,mpa,Mixed,Partial,False
+90,woa+mpa+sma+rime,4,11,rime,Supported,Supported,True
+90,woa+mpa+sma+rime,4,11,sma,Not supported,Not supported,True
+90,woa+mpa+sma+rime,4,11,woa,Partial,Partial,True
+89,gwo+mpa+sma+rime,4,11,gwo,Partial,Partial,True
+89,gwo+mpa+sma+rime,4,11,mpa,Mixed,Partial,False
+89,gwo+mpa+sma+rime,4,11,rime,Supported,Supported,True
+89,gwo+mpa+sma+rime,4,11,sma,Not supported,Not supported,True
+88,mpa+sma+rime,3,8,mpa,Mixed,Partial,False
+88,mpa+sma+rime,3,8,rime,Supported,Supported,True
+88,mpa+sma+rime,3,8,sma,Not supported,Not supported,True
+87,gwo+woa+hho+sma+rime,5,15,gwo,Partial,Partial,True
+87,gwo+woa+hho+sma+rime,5,15,hho,Partial,Partial,True
+87,gwo+woa+hho+sma+rime,5,15,rime,Supported,Supported,True
+87,gwo+woa+hho+sma+rime,5,15,sma,Not supported,Not supported,True
+87,gwo+woa+hho+sma+rime,5,15,woa,Partial,Partial,True
+86,woa+hho+sma+rime,4,12,hho,Partial,Partial,True
+86,woa+hho+sma+rime,4,12,rime,Supported,Supported,True
+86,woa+hho+sma+rime,4,12,sma,Not supported,Not supported,True
+86,woa+hho+sma+rime,4,12,woa,Partial,Partial,True
+85,gwo+hho+sma+rime,4,12,gwo,Partial,Partial,True
+85,gwo+hho+sma+rime,4,12,hho,Partial,Partial,True
+85,gwo+hho+sma+rime,4,12,rime,Supported,Supported,True
+85,gwo+hho+sma+rime,4,12,sma,Not supported,Not supported,True
+84,hho+sma+rime,3,9,hho,Partial,Partial,True
+84,hho+sma+rime,3,9,rime,Supported,Supported,True
+84,hho+sma+rime,3,9,sma,Not supported,Not supported,True
+83,gwo+woa+sma+rime,4,12,gwo,Partial,Partial,True
+83,gwo+woa+sma+rime,4,12,rime,Supported,Supported,True
+83,gwo+woa+sma+rime,4,12,sma,Not supported,Not supported,True
+83,gwo+woa+sma+rime,4,12,woa,Partial,Partial,True
+82,woa+sma+rime,3,9,rime,Supported,Supported,True
+82,woa+sma+rime,3,9,sma,Not supported,Not supported,True
+82,woa+sma+rime,3,9,woa,Partial,Partial,True
+81,gwo+sma+rime,3,9,gwo,Partial,Partial,True
+81,gwo+sma+rime,3,9,rime,Supported,Supported,True
+81,gwo+sma+rime,3,9,sma,Not supported,Not supported,True
+80,sma+rime,2,6,rime,Supported,Supported,True
+80,sma+rime,2,6,sma,Not supported,Not supported,True
+79,gwo+woa+hho+mpa+rime,5,14,gwo,Partial,Partial,True
+79,gwo+woa+hho+mpa+rime,5,14,hho,Partial,Partial,True
+79,gwo+woa+hho+mpa+rime,5,14,mpa,Partial,Partial,True
+79,gwo+woa+hho+mpa+rime,5,14,rime,Supported,Supported,True
+79,gwo+woa+hho+mpa+rime,5,14,woa,Partial,Partial,True
+78,woa+hho+mpa+rime,4,11,hho,Partial,Partial,True
+78,woa+hho+mpa+rime,4,11,mpa,Mixed,Partial,False
+78,woa+hho+mpa+rime,4,11,rime,Supported,Supported,True
+78,woa+hho+mpa+rime,4,11,woa,Partial,Partial,True
+77,gwo+hho+mpa+rime,4,11,gwo,Partial,Partial,True
+77,gwo+hho+mpa+rime,4,11,hho,Partial,Partial,True
+77,gwo+hho+mpa+rime,4,11,mpa,Partial,Partial,True
+77,gwo+hho+mpa+rime,4,11,rime,Supported,Supported,True
+76,hho+mpa+rime,3,8,hho,Partial,Partial,True
+76,hho+mpa+rime,3,8,mpa,Mixed,Partial,False
+76,hho+mpa+rime,3,8,rime,Supported,Supported,True
+75,gwo+woa+mpa+rime,4,11,gwo,Partial,Partial,True
+75,gwo+woa+mpa+rime,4,11,mpa,Mixed,Partial,False
+75,gwo+woa+mpa+rime,4,11,rime,Supported,Supported,True
+75,gwo+woa+mpa+rime,4,11,woa,Partial,Partial,True
+74,woa+mpa+rime,3,8,mpa,Mixed,Partial,False
+74,woa+mpa+rime,3,8,rime,Supported,Supported,True
+74,woa+mpa+rime,3,8,woa,Partial,Partial,True
+73,gwo+mpa+rime,3,8,gwo,Partial,Partial,True
+73,gwo+mpa+rime,3,8,mpa,Mixed,Partial,False
+73,gwo+mpa+rime,3,8,rime,Supported,Supported,True
+72,mpa+rime,2,5,mpa,Mixed,Partial,False
+72,mpa+rime,2,5,rime,Supported,Supported,True
+71,gwo+woa+hho+rime,4,12,gwo,Partial,Partial,True
+71,gwo+woa+hho+rime,4,12,hho,Partial,Partial,True
+71,gwo+woa+hho+rime,4,12,rime,Supported,Supported,True
+71,gwo+woa+hho+rime,4,12,woa,Partial,Partial,True
+70,woa+hho+rime,3,9,hho,Partial,Partial,True
+70,woa+hho+rime,3,9,rime,Supported,Supported,True
+70,woa+hho+rime,3,9,woa,Partial,Partial,True
+69,gwo+hho+rime,3,9,gwo,Partial,Partial,True
+69,gwo+hho+rime,3,9,hho,Partial,Partial,True
+69,gwo+hho+rime,3,9,rime,Supported,Supported,True
+68,hho+rime,2,6,hho,Partial,Partial,True
+68,hho+rime,2,6,rime,Supported,Supported,True
+67,gwo+woa+rime,3,9,gwo,Partial,Partial,True
+67,gwo+woa+rime,3,9,rime,Supported,Supported,True
+67,gwo+woa+rime,3,9,woa,Partial,Partial,True
+66,woa+rime,2,6,rime,Supported,Supported,True
+66,woa+rime,2,6,woa,Partial,Partial,True
+65,gwo+rime,2,6,gwo,Partial,Partial,True
+65,gwo+rime,2,6,rime,Supported,Supported,True
+64,rime,1,3,rime,Supported,Supported,True
+63,gwo+woa+hho+mpa+sma+eo,6,17,eo,Inconclusive,Inconclusive,True
+63,gwo+woa+hho+mpa+sma+eo,6,17,gwo,Partial,Partial,True
+63,gwo+woa+hho+mpa+sma+eo,6,17,hho,Partial,Partial,True
+63,gwo+woa+hho+mpa+sma+eo,6,17,mpa,Partial,Partial,True
+63,gwo+woa+hho+mpa+sma+eo,6,17,sma,Not supported,Not supported,True
+63,gwo+woa+hho+mpa+sma+eo,6,17,woa,Partial,Partial,True
+62,woa+hho+mpa+sma+eo,5,14,eo,Inconclusive,Inconclusive,True
+62,woa+hho+mpa+sma+eo,5,14,hho,Partial,Partial,True
+62,woa+hho+mpa+sma+eo,5,14,mpa,Partial,Partial,True
+62,woa+hho+mpa+sma+eo,5,14,sma,Not supported,Not supported,True
+62,woa+hho+mpa+sma+eo,5,14,woa,Partial,Partial,True
+61,gwo+hho+mpa+sma+eo,5,14,eo,Inconclusive,Inconclusive,True
+61,gwo+hho+mpa+sma+eo,5,14,gwo,Partial,Partial,True
+61,gwo+hho+mpa+sma+eo,5,14,hho,Partial,Partial,True
+61,gwo+hho+mpa+sma+eo,5,14,mpa,Partial,Partial,True
+61,gwo+hho+mpa+sma+eo,5,14,sma,Not supported,Not supported,True
+60,hho+mpa+sma+eo,4,11,eo,Inconclusive,Inconclusive,True
+60,hho+mpa+sma+eo,4,11,hho,Partial,Partial,True
+60,hho+mpa+sma+eo,4,11,mpa,Partial,Partial,True
+60,hho+mpa+sma+eo,4,11,sma,Not supported,Not supported,True
+59,gwo+woa+mpa+sma+eo,5,14,eo,Inconclusive,Inconclusive,True
+59,gwo+woa+mpa+sma+eo,5,14,gwo,Partial,Partial,True
+59,gwo+woa+mpa+sma+eo,5,14,mpa,Partial,Partial,True
+59,gwo+woa+mpa+sma+eo,5,14,sma,Not supported,Not supported,True
+59,gwo+woa+mpa+sma+eo,5,14,woa,Partial,Partial,True
+58,woa+mpa+sma+eo,4,11,eo,Inconclusive,Inconclusive,True
+58,woa+mpa+sma+eo,4,11,mpa,Mixed,Partial,False
+58,woa+mpa+sma+eo,4,11,sma,Not supported,Not supported,True
+58,woa+mpa+sma+eo,4,11,woa,Partial,Partial,True
+57,gwo+mpa+sma+eo,4,11,eo,Inconclusive,Inconclusive,True
+57,gwo+mpa+sma+eo,4,11,gwo,Partial,Partial,True
+57,gwo+mpa+sma+eo,4,11,mpa,Partial,Partial,True
+57,gwo+mpa+sma+eo,4,11,sma,Not supported,Not supported,True
+56,mpa+sma+eo,3,8,eo,Inconclusive,Inconclusive,True
+56,mpa+sma+eo,3,8,mpa,Mixed,Partial,False
+56,mpa+sma+eo,3,8,sma,Not supported,Not supported,True
+55,gwo+woa+hho+sma+eo,5,15,eo,Inconclusive,Inconclusive,True
+55,gwo+woa+hho+sma+eo,5,15,gwo,Partial,Partial,True
+55,gwo+woa+hho+sma+eo,5,15,hho,Partial,Partial,True
+55,gwo+woa+hho+sma+eo,5,15,sma,Not supported,Not supported,True
+55,gwo+woa+hho+sma+eo,5,15,woa,Partial,Partial,True
+54,woa+hho+sma+eo,4,12,eo,Inconclusive,Inconclusive,True
+54,woa+hho+sma+eo,4,12,hho,Partial,Partial,True
+54,woa+hho+sma+eo,4,12,sma,Not supported,Not supported,True
+54,woa+hho+sma+eo,4,12,woa,Partial,Partial,True
+53,gwo+hho+sma+eo,4,12,eo,Inconclusive,Inconclusive,True
+53,gwo+hho+sma+eo,4,12,gwo,Partial,Partial,True
+53,gwo+hho+sma+eo,4,12,hho,Partial,Partial,True
+53,gwo+hho+sma+eo,4,12,sma,Not supported,Not supported,True
+52,hho+sma+eo,3,9,eo,Inconclusive,Inconclusive,True
+52,hho+sma+eo,3,9,hho,Partial,Partial,True
+52,hho+sma+eo,3,9,sma,Not supported,Not supported,True
+51,gwo+woa+sma+eo,4,12,eo,Inconclusive,Inconclusive,True
+51,gwo+woa+sma+eo,4,12,gwo,Partial,Partial,True
+51,gwo+woa+sma+eo,4,12,sma,Not supported,Not supported,True
+51,gwo+woa+sma+eo,4,12,woa,Partial,Partial,True
+50,woa+sma+eo,3,9,eo,Inconclusive,Inconclusive,True
+50,woa+sma+eo,3,9,sma,Not supported,Not supported,True
+50,woa+sma+eo,3,9,woa,Partial,Partial,True
+49,gwo+sma+eo,3,9,eo,Inconclusive,Inconclusive,True
+49,gwo+sma+eo,3,9,gwo,Partial,Partial,True
+49,gwo+sma+eo,3,9,sma,Not supported,Not supported,True
+48,sma+eo,2,6,eo,Inconclusive,Inconclusive,True
+48,sma+eo,2,6,sma,Not supported,Not supported,True
+47,gwo+woa+hho+mpa+eo,5,14,eo,Inconclusive,Inconclusive,True
+47,gwo+woa+hho+mpa+eo,5,14,gwo,Partial,Partial,True
+47,gwo+woa+hho+mpa+eo,5,14,hho,Partial,Partial,True
+47,gwo+woa+hho+mpa+eo,5,14,mpa,Partial,Partial,True
+47,gwo+woa+hho+mpa+eo,5,14,woa,Partial,Partial,True
+46,woa+hho+mpa+eo,4,11,eo,Inconclusive,Inconclusive,True
+46,woa+hho+mpa+eo,4,11,hho,Partial,Partial,True
+46,woa+hho+mpa+eo,4,11,mpa,Partial,Partial,True
+46,woa+hho+mpa+eo,4,11,woa,Partial,Partial,True
+45,gwo+hho+mpa+eo,4,11,eo,Inconclusive,Inconclusive,True
+45,gwo+hho+mpa+eo,4,11,gwo,Partial,Partial,True
+45,gwo+hho+mpa+eo,4,11,hho,Partial,Partial,True
+45,gwo+hho+mpa+eo,4,11,mpa,Partial,Partial,True
+44,hho+mpa+eo,3,8,eo,Inconclusive,Inconclusive,True
+44,hho+mpa+eo,3,8,hho,Partial,Partial,True
+44,hho+mpa+eo,3,8,mpa,Partial,Partial,True
+43,gwo+woa+mpa+eo,4,11,eo,Inconclusive,Inconclusive,True
+43,gwo+woa+mpa+eo,4,11,gwo,Partial,Partial,True
+43,gwo+woa+mpa+eo,4,11,mpa,Partial,Partial,True
+43,gwo+woa+mpa+eo,4,11,woa,Partial,Partial,True
+42,woa+mpa+eo,3,8,eo,Inconclusive,Inconclusive,True
+42,woa+mpa+eo,3,8,mpa,Mixed,Partial,False
+42,woa+mpa+eo,3,8,woa,Partial,Partial,True
+41,gwo+mpa+eo,3,8,eo,Inconclusive,Inconclusive,True
+41,gwo+mpa+eo,3,8,gwo,Partial,Partial,True
+41,gwo+mpa+eo,3,8,mpa,Partial,Partial,True
+40,mpa+eo,2,5,eo,Inconclusive,Inconclusive,True
+40,mpa+eo,2,5,mpa,Mixed,Partial,False
+39,gwo+woa+hho+eo,4,12,eo,Inconclusive,Inconclusive,True
+39,gwo+woa+hho+eo,4,12,gwo,Partial,Partial,True
+39,gwo+woa+hho+eo,4,12,hho,Partial,Partial,True
+39,gwo+woa+hho+eo,4,12,woa,Partial,Partial,True
+38,woa+hho+eo,3,9,eo,Inconclusive,Inconclusive,True
+38,woa+hho+eo,3,9,hho,Partial,Partial,True
+38,woa+hho+eo,3,9,woa,Partial,Partial,True
+37,gwo+hho+eo,3,9,eo,Inconclusive,Inconclusive,True
+37,gwo+hho+eo,3,9,gwo,Partial,Partial,True
+37,gwo+hho+eo,3,9,hho,Partial,Partial,True
+36,hho+eo,2,6,eo,Inconclusive,Inconclusive,True
+36,hho+eo,2,6,hho,Partial,Partial,True
+35,gwo+woa+eo,3,9,eo,Inconclusive,Inconclusive,True
+35,gwo+woa+eo,3,9,gwo,Partial,Partial,True
+35,gwo+woa+eo,3,9,woa,Partial,Partial,True
+34,woa+eo,2,6,eo,Inconclusive,Inconclusive,True
+34,woa+eo,2,6,woa,Partial,Partial,True
+33,gwo+eo,2,6,eo,Inconclusive,Inconclusive,True
+33,gwo+eo,2,6,gwo,Partial,Partial,True
+32,eo,1,3,eo,Inconclusive,Inconclusive,True
+31,gwo+woa+hho+mpa+sma,5,14,gwo,Partial,Partial,True
+31,gwo+woa+hho+mpa+sma,5,14,hho,Partial,Partial,True
+31,gwo+woa+hho+mpa+sma,5,14,mpa,Partial,Partial,True
+31,gwo+woa+hho+mpa+sma,5,14,sma,Not supported,Not supported,True
+31,gwo+woa+hho+mpa+sma,5,14,woa,Partial,Partial,True
+30,woa+hho+mpa+sma,4,11,hho,Partial,Partial,True
+30,woa+hho+mpa+sma,4,11,mpa,Mixed,Partial,False
+30,woa+hho+mpa+sma,4,11,sma,Not supported,Not supported,True
+30,woa+hho+mpa+sma,4,11,woa,Partial,Partial,True
+29,gwo+hho+mpa+sma,4,11,gwo,Partial,Partial,True
+29,gwo+hho+mpa+sma,4,11,hho,Partial,Partial,True
+29,gwo+hho+mpa+sma,4,11,mpa,Partial,Partial,True
+29,gwo+hho+mpa+sma,4,11,sma,Not supported,Not supported,True
+28,hho+mpa+sma,3,8,hho,Partial,Partial,True
+28,hho+mpa+sma,3,8,mpa,Mixed,Partial,False
+28,hho+mpa+sma,3,8,sma,Not supported,Not supported,True
+27,gwo+woa+mpa+sma,4,11,gwo,Partial,Partial,True
+27,gwo+woa+mpa+sma,4,11,mpa,Mixed,Partial,False
+27,gwo+woa+mpa+sma,4,11,sma,Not supported,Not supported,True
+27,gwo+woa+mpa+sma,4,11,woa,Partial,Partial,True
+26,woa+mpa+sma,3,8,mpa,Mixed,Partial,False
+26,woa+mpa+sma,3,8,sma,Not supported,Not supported,True
+26,woa+mpa+sma,3,8,woa,Partial,Partial,True
+25,gwo+mpa+sma,3,8,gwo,Partial,Partial,True
+25,gwo+mpa+sma,3,8,mpa,Mixed,Partial,False
+25,gwo+mpa+sma,3,8,sma,Not supported,Not supported,True
+24,mpa+sma,2,5,mpa,Mixed,Partial,False
+24,mpa+sma,2,5,sma,Not supported,Not supported,True
+23,gwo+woa+hho+sma,4,12,gwo,Partial,Partial,True
+23,gwo+woa+hho+sma,4,12,hho,Partial,Partial,True
+23,gwo+woa+hho+sma,4,12,sma,Not supported,Not supported,True
+23,gwo+woa+hho+sma,4,12,woa,Partial,Partial,True
+22,woa+hho+sma,3,9,hho,Partial,Partial,True
+22,woa+hho+sma,3,9,sma,Not supported,Not supported,True
+22,woa+hho+sma,3,9,woa,Partial,Partial,True
+21,gwo+hho+sma,3,9,gwo,Partial,Partial,True
+21,gwo+hho+sma,3,9,hho,Partial,Partial,True
+21,gwo+hho+sma,3,9,sma,Not supported,Not supported,True
+20,hho+sma,2,6,hho,Partial,Partial,True
+20,hho+sma,2,6,sma,Not supported,Not supported,True
+19,gwo+woa+sma,3,9,gwo,Partial,Partial,True
+19,gwo+woa+sma,3,9,sma,Not supported,Not supported,True
+19,gwo+woa+sma,3,9,woa,Partial,Partial,True
+18,woa+sma,2,6,sma,Not supported,Not supported,True
+18,woa+sma,2,6,woa,Partial,Partial,True
+17,gwo+sma,2,6,gwo,Partial,Partial,True
+17,gwo+sma,2,6,sma,Not supported,Not supported,True
+16,sma,1,3,sma,Not supported,Not supported,True
+15,gwo+woa+hho+mpa,4,11,gwo,Partial,Partial,True
+15,gwo+woa+hho+mpa,4,11,hho,Partial,Partial,True
+15,gwo+woa+hho+mpa,4,11,mpa,Partial,Partial,True
+15,gwo+woa+hho+mpa,4,11,woa,Partial,Partial,True
+14,woa+hho+mpa,3,8,hho,Partial,Partial,True
+14,woa+hho+mpa,3,8,mpa,Mixed,Partial,False
+14,woa+hho+mpa,3,8,woa,Partial,Partial,True
+13,gwo+hho+mpa,3,8,gwo,Partial,Partial,True
+13,gwo+hho+mpa,3,8,hho,Partial,Partial,True
+13,gwo+hho+mpa,3,8,mpa,Partial,Partial,True
+12,hho+mpa,2,5,hho,Partial,Partial,True
+12,hho+mpa,2,5,mpa,Mixed,Partial,False
+11,gwo+woa+mpa,3,8,gwo,Partial,Partial,True
+11,gwo+woa+mpa,3,8,mpa,Mixed,Partial,False
+11,gwo+woa+mpa,3,8,woa,Partial,Partial,True
+10,woa+mpa,2,5,mpa,Mixed,Partial,False
+10,woa+mpa,2,5,woa,Partial,Partial,True
+9,gwo+mpa,2,5,gwo,Partial,Partial,True
+9,gwo+mpa,2,5,mpa,Mixed,Partial,False
+8,mpa,1,2,mpa,Mixed,Partial,False
+7,gwo+woa+hho,3,9,gwo,Partial,Partial,True
+7,gwo+woa+hho,3,9,hho,Partial,Partial,True
+7,gwo+woa+hho,3,9,woa,Partial,Partial,True
+6,woa+hho,2,6,hho,Partial,Partial,True
+6,woa+hho,2,6,woa,Partial,Partial,True
+5,gwo+hho,2,6,gwo,Partial,Partial,True
+5,gwo+hho,2,6,hho,Partial,Partial,True
+4,hho,1,3,hho,Partial,Partial,True
+3,gwo+woa,2,6,gwo,Partial,Partial,True
+3,gwo+woa,2,6,woa,Partial,Partial,True
+2,woa,1,3,woa,Partial,Partial,True
+1,gwo,1,3,gwo,Partial,Partial,True

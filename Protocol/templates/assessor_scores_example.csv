@@ -1,0 +1,13 @@
+case_id,rater_id,T1,T2,T2_relation,T3,T4,T5,T6,T7,N3_gate
+FAKE-NEG,FAKE-R1,Complete,Resolved,equivalent_proved,Supported,Descriptive,Moderate,Partial,Documented,no
+FAKE-NEG,FAKE-R2,Complete,Resolved,equivalent_proved,Supported,Descriptive,Moderate,Partial,Documented,no
+FAKE-NEG,FAKE-R3,Complete,Resolved,equivalent_proved,Supported,Descriptive,Moderate,Partial,Documented,no
+FAKE-NEG,FAKE-R4,Complete,Resolved,equivalent_proved,Supported,Descriptive,Moderate,Partial,Documented,no
+FAKE-POS,FAKE-R1,Complete,Resolved,distinct_proved_within_C,Supported,Descriptive,Moderate,Partial,Documented,yes
+FAKE-POS,FAKE-R2,Complete,Resolved,distinct_proved_within_C,Supported,Descriptive,Moderate,Partial,Documented,yes
+FAKE-POS,FAKE-R3,Complete,Resolved,distinct_proved_within_C,Supported,Descriptive,Moderate,Partial,Documented,yes
+FAKE-POS,FAKE-R4,Complete,Resolved,distinct_proved_within_C,Supported,Descriptive,Moderate,Partial,Documented,yes
+FAKE-MISS,FAKE-R1,Complete,Unresolved,unknown,Supported,Descriptive,Moderate,Partial,Documented,no
+FAKE-MISS,FAKE-R2,Complete,Unresolved,unknown,Supported,Descriptive,Moderate,Partial,Documented,no
+FAKE-MISS,FAKE-R3,Complete,Unresolved,unknown,Supported,Descriptive,Moderate,Partial,Documented,no
+FAKE-MISS,FAKE-R4,Complete,Unresolved,unknown,Supported,Descriptive,Moderate,Partial,Documented,no

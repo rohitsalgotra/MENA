@@ -1,0 +1,53 @@
+{
+  "algorithm": null,
+  "claim": null,
+  "scope": null,
+  "excluded": [],
+  "practical_and_reversal": {
+    "no_novel_operator": [
+      null,
+      null
+    ],
+    "generic_phase": [
+      null,
+      null
+    ],
+    "root_mapped": [
+      null,
+      null
+    ]
+  },
+  "robustness": {
+    "contradicted": null,
+    "material_reversal": null,
+    "consistent_terminal": null,
+    "families_functions_instances_dimensions": null,
+    "multiple_budgets_or_targets": null
+  },
+  "cost": {
+    "runtime": null,
+    "evaluations": null,
+    "memory": null,
+    "tuning": null,
+    "parameters": null,
+    "implementation": null,
+    "comparison": null
+  },
+  "tests": {
+    "T1": null,
+    "T2": null,
+    "T4": null,
+    "T7": null
+  },
+  "relation": null,
+  "checks": {
+    "naming_only": null,
+    "tuned_parent": null,
+    "sensitivity": null,
+    "constituents_and_alternatives": null,
+    "behavioral_utility": null,
+    "class_evidence": null,
+    "verified_N3_contradiction": null
+  },
+  "evidence": null
+}
