@@ -1,0 +1,3669 @@
+layer,cluster,algorithm,variant,cluster_mean_variant_rank
+BBOB-10D,bbob|f10|d10,eo,full,3.2
+BBOB-10D,bbob|f10|d10,eo,generic_phase,3.6
+BBOB-10D,bbob|f10|d10,eo,no_novel_operator,2.0
+BBOB-10D,bbob|f10|d10,eo,root_mapped,1.2
+BBOB-10D,bbob|f10|d10,gwo,full,2.6
+BBOB-10D,bbob|f10|d10,gwo,generic_phase,1.6
+BBOB-10D,bbob|f10|d10,gwo,no_novel_operator,1.8
+BBOB-10D,bbob|f10|d10,gwo,root_mapped,4.0
+BBOB-10D,bbob|f10|d10,hho,full,1.2
+BBOB-10D,bbob|f10|d10,hho,generic_phase,3.4
+BBOB-10D,bbob|f10|d10,hho,no_novel_operator,3.6
+BBOB-10D,bbob|f10|d10,hho,root_mapped,1.8
+BBOB-10D,bbob|f10|d10,mpa,full,1.6
+BBOB-10D,bbob|f10|d10,mpa,generic_phase,1.6
+BBOB-10D,bbob|f10|d10,mpa,no_novel_operator,2.8
+BBOB-10D,bbob|f10|d10,mpa,root_mapped,4.0
+BBOB-10D,bbob|f10|d10,rime,full,1.6
+BBOB-10D,bbob|f10|d10,rime,generic_phase,3.0
+BBOB-10D,bbob|f10|d10,rime,no_novel_operator,1.4
+BBOB-10D,bbob|f10|d10,rime,root_mapped,4.0
+BBOB-10D,bbob|f10|d10,sma,full,3.8
+BBOB-10D,bbob|f10|d10,sma,generic_phase,1.2
+BBOB-10D,bbob|f10|d10,sma,no_novel_operator,2.8
+BBOB-10D,bbob|f10|d10,sma,root_mapped,2.2
+BBOB-10D,bbob|f10|d10,woa,full,2.0
+BBOB-10D,bbob|f10|d10,woa,generic_phase,1.0
+BBOB-10D,bbob|f10|d10,woa,no_novel_operator,3.0
+BBOB-10D,bbob|f10|d10,woa,root_mapped,4.0
+BBOB-10D,bbob|f11|d10,eo,full,1.6
+BBOB-10D,bbob|f11|d10,eo,generic_phase,1.4
+BBOB-10D,bbob|f11|d10,eo,no_novel_operator,3.0
+BBOB-10D,bbob|f11|d10,eo,root_mapped,4.0
+BBOB-10D,bbob|f11|d10,gwo,full,2.2
+BBOB-10D,bbob|f11|d10,gwo,generic_phase,2.8
+BBOB-10D,bbob|f11|d10,gwo,no_novel_operator,1.0
+BBOB-10D,bbob|f11|d10,gwo,root_mapped,4.0
+BBOB-10D,bbob|f11|d10,hho,full,3.8
+BBOB-10D,bbob|f11|d10,hho,generic_phase,2.4
+BBOB-10D,bbob|f11|d10,hho,no_novel_operator,2.8
+BBOB-10D,bbob|f11|d10,hho,root_mapped,1.0
+BBOB-10D,bbob|f11|d10,mpa,full,2.4
+BBOB-10D,bbob|f11|d10,mpa,generic_phase,2.6
+BBOB-10D,bbob|f11|d10,mpa,no_novel_operator,1.0
+BBOB-10D,bbob|f11|d10,mpa,root_mapped,4.0
+BBOB-10D,bbob|f11|d10,rime,full,2.0
+BBOB-10D,bbob|f11|d10,rime,generic_phase,1.2
+BBOB-10D,bbob|f11|d10,rime,no_novel_operator,2.8
+BBOB-10D,bbob|f11|d10,rime,root_mapped,4.0
+BBOB-10D,bbob|f11|d10,sma,full,3.4
+BBOB-10D,bbob|f11|d10,sma,generic_phase,2.0
+BBOB-10D,bbob|f11|d10,sma,no_novel_operator,3.6
+BBOB-10D,bbob|f11|d10,sma,root_mapped,1.0
+BBOB-10D,bbob|f11|d10,woa,full,2.2
+BBOB-10D,bbob|f11|d10,woa,generic_phase,1.2
+BBOB-10D,bbob|f11|d10,woa,no_novel_operator,2.6
+BBOB-10D,bbob|f11|d10,woa,root_mapped,4.0
+BBOB-10D,bbob|f12|d10,eo,full,3.0
+BBOB-10D,bbob|f12|d10,eo,generic_phase,4.0
+BBOB-10D,bbob|f12|d10,eo,no_novel_operator,1.2
+BBOB-10D,bbob|f12|d10,eo,root_mapped,1.8
+BBOB-10D,bbob|f12|d10,gwo,full,1.6
+BBOB-10D,bbob|f12|d10,gwo,generic_phase,2.0
+BBOB-10D,bbob|f12|d10,gwo,no_novel_operator,2.4
+BBOB-10D,bbob|f12|d10,gwo,root_mapped,4.0
+BBOB-10D,bbob|f12|d10,hho,full,1.4
+BBOB-10D,bbob|f12|d10,hho,generic_phase,3.0
+BBOB-10D,bbob|f12|d10,hho,no_novel_operator,4.0
+BBOB-10D,bbob|f12|d10,hho,root_mapped,1.6
+BBOB-10D,bbob|f12|d10,mpa,full,1.2
+BBOB-10D,bbob|f12|d10,mpa,generic_phase,1.8
+BBOB-10D,bbob|f12|d10,mpa,no_novel_operator,3.0
+BBOB-10D,bbob|f12|d10,mpa,root_mapped,4.0
+BBOB-10D,bbob|f12|d10,rime,full,1.0
+BBOB-10D,bbob|f12|d10,rime,generic_phase,3.0
+BBOB-10D,bbob|f12|d10,rime,no_novel_operator,2.0
+BBOB-10D,bbob|f12|d10,rime,root_mapped,4.0
+BBOB-10D,bbob|f12|d10,sma,full,3.4
+BBOB-10D,bbob|f12|d10,sma,generic_phase,1.6
+BBOB-10D,bbob|f12|d10,sma,no_novel_operator,3.6
+BBOB-10D,bbob|f12|d10,sma,root_mapped,1.4
+BBOB-10D,bbob|f12|d10,woa,full,1.4
+BBOB-10D,bbob|f12|d10,woa,generic_phase,1.6
+BBOB-10D,bbob|f12|d10,woa,no_novel_operator,3.0
+BBOB-10D,bbob|f12|d10,woa,root_mapped,4.0
+BBOB-10D,bbob|f13|d10,eo,full,3.0
+BBOB-10D,bbob|f13|d10,eo,generic_phase,3.2
+BBOB-10D,bbob|f13|d10,eo,no_novel_operator,2.0
+BBOB-10D,bbob|f13|d10,eo,root_mapped,1.8
+BBOB-10D,bbob|f13|d10,gwo,full,2.4
+BBOB-10D,bbob|f13|d10,gwo,generic_phase,1.2
+BBOB-10D,bbob|f13|d10,gwo,no_novel_operator,2.4
+BBOB-10D,bbob|f13|d10,gwo,root_mapped,4.0
+BBOB-10D,bbob|f13|d10,hho,full,1.6
+BBOB-10D,bbob|f13|d10,hho,generic_phase,3.0
+BBOB-10D,bbob|f13|d10,hho,no_novel_operator,4.0
+BBOB-10D,bbob|f13|d10,hho,root_mapped,1.4
+BBOB-10D,bbob|f13|d10,mpa,full,1.2
+BBOB-10D,bbob|f13|d10,mpa,generic_phase,1.8
+BBOB-10D,bbob|f13|d10,mpa,no_novel_operator,3.0
+BBOB-10D,bbob|f13|d10,mpa,root_mapped,4.0
+BBOB-10D,bbob|f13|d10,rime,full,1.2
+BBOB-10D,bbob|f13|d10,rime,generic_phase,3.0
+BBOB-10D,bbob|f13|d10,rime,no_novel_operator,1.8
+BBOB-10D,bbob|f13|d10,rime,root_mapped,4.0
+BBOB-10D,bbob|f13|d10,sma,full,3.6
+BBOB-10D,bbob|f13|d10,sma,generic_phase,1.4
+BBOB-10D,bbob|f13|d10,sma,no_novel_operator,3.4
+BBOB-10D,bbob|f13|d10,sma,root_mapped,1.6
+BBOB-10D,bbob|f13|d10,woa,full,1.0
+BBOB-10D,bbob|f13|d10,woa,generic_phase,2.0
+BBOB-10D,bbob|f13|d10,woa,no_novel_operator,3.0
+BBOB-10D,bbob|f13|d10,woa,root_mapped,4.0
+BBOB-10D,bbob|f14|d10,eo,full,2.8
+BBOB-10D,bbob|f14|d10,eo,generic_phase,3.4
+BBOB-10D,bbob|f14|d10,eo,no_novel_operator,2.0
+BBOB-10D,bbob|f14|d10,eo,root_mapped,1.8
+BBOB-10D,bbob|f14|d10,gwo,full,1.4
+BBOB-10D,bbob|f14|d10,gwo,generic_phase,2.6
+BBOB-10D,bbob|f14|d10,gwo,no_novel_operator,2.0
+BBOB-10D,bbob|f14|d10,gwo,root_mapped,4.0
+BBOB-10D,bbob|f14|d10,hho,full,1.6
+BBOB-10D,bbob|f14|d10,hho,generic_phase,3.2
+BBOB-10D,bbob|f14|d10,hho,no_novel_operator,3.8
+BBOB-10D,bbob|f14|d10,hho,root_mapped,1.4
+BBOB-10D,bbob|f14|d10,mpa,full,1.4
+BBOB-10D,bbob|f14|d10,mpa,generic_phase,1.6
+BBOB-10D,bbob|f14|d10,mpa,no_novel_operator,3.0
+BBOB-10D,bbob|f14|d10,mpa,root_mapped,4.0
+BBOB-10D,bbob|f14|d10,rime,full,1.0
+BBOB-10D,bbob|f14|d10,rime,generic_phase,3.0
+BBOB-10D,bbob|f14|d10,rime,no_novel_operator,2.0
+BBOB-10D,bbob|f14|d10,rime,root_mapped,4.0
+BBOB-10D,bbob|f14|d10,sma,full,3.6
+BBOB-10D,bbob|f14|d10,sma,generic_phase,1.6
+BBOB-10D,bbob|f14|d10,sma,no_novel_operator,3.4
+BBOB-10D,bbob|f14|d10,sma,root_mapped,1.4
+BBOB-10D,bbob|f14|d10,woa,full,1.4
+BBOB-10D,bbob|f14|d10,woa,generic_phase,1.6
+BBOB-10D,bbob|f14|d10,woa,no_novel_operator,3.0
+BBOB-10D,bbob|f14|d10,woa,root_mapped,4.0
+BBOB-10D,bbob|f15|d10,eo,full,2.8
+BBOB-10D,bbob|f15|d10,eo,generic_phase,3.8
+BBOB-10D,bbob|f15|d10,eo,no_novel_operator,1.4
+BBOB-10D,bbob|f15|d10,eo,root_mapped,2.0
+BBOB-10D,bbob|f15|d10,gwo,full,1.4
+BBOB-10D,bbob|f15|d10,gwo,generic_phase,1.8
+BBOB-10D,bbob|f15|d10,gwo,no_novel_operator,2.8
+BBOB-10D,bbob|f15|d10,gwo,root_mapped,4.0
+BBOB-10D,bbob|f15|d10,hho,full,2.0
+BBOB-10D,bbob|f15|d10,hho,generic_phase,3.2
+BBOB-10D,bbob|f15|d10,hho,no_novel_operator,3.8
+BBOB-10D,bbob|f15|d10,hho,root_mapped,1.0
+BBOB-10D,bbob|f15|d10,mpa,full,2.6
+BBOB-10D,bbob|f15|d10,mpa,generic_phase,2.4
+BBOB-10D,bbob|f15|d10,mpa,no_novel_operator,1.0
+BBOB-10D,bbob|f15|d10,mpa,root_mapped,4.0
+BBOB-10D,bbob|f15|d10,rime,full,1.0
+BBOB-10D,bbob|f15|d10,rime,generic_phase,3.0
+BBOB-10D,bbob|f15|d10,rime,no_novel_operator,2.0
+BBOB-10D,bbob|f15|d10,rime,root_mapped,4.0
+BBOB-10D,bbob|f15|d10,sma,full,2.8
+BBOB-10D,bbob|f15|d10,sma,generic_phase,2.4
+BBOB-10D,bbob|f15|d10,sma,no_novel_operator,3.8
+BBOB-10D,bbob|f15|d10,sma,root_mapped,1.0
+BBOB-10D,bbob|f15|d10,woa,full,1.8
+BBOB-10D,bbob|f15|d10,woa,generic_phase,1.2
+BBOB-10D,bbob|f15|d10,woa,no_novel_operator,3.0
+BBOB-10D,bbob|f15|d10,woa,root_mapped,4.0
+BBOB-10D,bbob|f16|d10,eo,full,3.4
+BBOB-10D,bbob|f16|d10,eo,generic_phase,3.6
+BBOB-10D,bbob|f16|d10,eo,no_novel_operator,2.0
+BBOB-10D,bbob|f16|d10,eo,root_mapped,1.0
+BBOB-10D,bbob|f16|d10,gwo,full,2.4
+BBOB-10D,bbob|f16|d10,gwo,generic_phase,1.2
+BBOB-10D,bbob|f16|d10,gwo,no_novel_operator,2.4
+BBOB-10D,bbob|f16|d10,gwo,root_mapped,4.0
+BBOB-10D,bbob|f16|d10,hho,full,2.2
+BBOB-10D,bbob|f16|d10,hho,generic_phase,3.8
+BBOB-10D,bbob|f16|d10,hho,no_novel_operator,3.0
+BBOB-10D,bbob|f16|d10,hho,root_mapped,1.0
+BBOB-10D,bbob|f16|d10,mpa,full,2.4
+BBOB-10D,bbob|f16|d10,mpa,generic_phase,2.6
+BBOB-10D,bbob|f16|d10,mpa,no_novel_operator,1.0
+BBOB-10D,bbob|f16|d10,mpa,root_mapped,4.0
+BBOB-10D,bbob|f16|d10,rime,full,1.0
+BBOB-10D,bbob|f16|d10,rime,generic_phase,3.0
+BBOB-10D,bbob|f16|d10,rime,no_novel_operator,2.0
+BBOB-10D,bbob|f16|d10,rime,root_mapped,4.0
+BBOB-10D,bbob|f16|d10,sma,full,4.0
+BBOB-10D,bbob|f16|d10,sma,generic_phase,2.2
+BBOB-10D,bbob|f16|d10,sma,no_novel_operator,2.8
+BBOB-10D,bbob|f16|d10,sma,root_mapped,1.0
+BBOB-10D,bbob|f16|d10,woa,full,1.6
+BBOB-10D,bbob|f16|d10,woa,generic_phase,1.4
+BBOB-10D,bbob|f16|d10,woa,no_novel_operator,3.0
+BBOB-10D,bbob|f16|d10,woa,root_mapped,4.0
+BBOB-10D,bbob|f17|d10,eo,full,3.0
+BBOB-10D,bbob|f17|d10,eo,generic_phase,3.0
+BBOB-10D,bbob|f17|d10,eo,no_novel_operator,1.8
+BBOB-10D,bbob|f17|d10,eo,root_mapped,2.2
+BBOB-10D,bbob|f17|d10,gwo,full,1.0
+BBOB-10D,bbob|f17|d10,gwo,generic_phase,2.6
+BBOB-10D,bbob|f17|d10,gwo,no_novel_operator,2.4
+BBOB-10D,bbob|f17|d10,gwo,root_mapped,4.0
+BBOB-10D,bbob|f17|d10,hho,full,2.0
+BBOB-10D,bbob|f17|d10,hho,generic_phase,3.4
+BBOB-10D,bbob|f17|d10,hho,no_novel_operator,3.6
+BBOB-10D,bbob|f17|d10,hho,root_mapped,1.0
+BBOB-10D,bbob|f17|d10,mpa,full,3.0
+BBOB-10D,bbob|f17|d10,mpa,generic_phase,2.0
+BBOB-10D,bbob|f17|d10,mpa,no_novel_operator,1.0
+BBOB-10D,bbob|f17|d10,mpa,root_mapped,4.0
+BBOB-10D,bbob|f17|d10,rime,full,1.0
+BBOB-10D,bbob|f17|d10,rime,generic_phase,3.0
+BBOB-10D,bbob|f17|d10,rime,no_novel_operator,2.0
+BBOB-10D,bbob|f17|d10,rime,root_mapped,4.0
+BBOB-10D,bbob|f17|d10,sma,full,3.2
+BBOB-10D,bbob|f17|d10,sma,generic_phase,1.8
+BBOB-10D,bbob|f17|d10,sma,no_novel_operator,3.8
+BBOB-10D,bbob|f17|d10,sma,root_mapped,1.2
+BBOB-10D,bbob|f17|d10,woa,full,1.2
+BBOB-10D,bbob|f17|d10,woa,generic_phase,1.8
+BBOB-10D,bbob|f17|d10,woa,no_novel_operator,3.0
+BBOB-10D,bbob|f17|d10,woa,root_mapped,4.0
+BBOB-10D,bbob|f18|d10,eo,full,2.8
+BBOB-10D,bbob|f18|d10,eo,generic_phase,3.4
+BBOB-10D,bbob|f18|d10,eo,no_novel_operator,1.4
+BBOB-10D,bbob|f18|d10,eo,root_mapped,2.4
+BBOB-10D,bbob|f18|d10,gwo,full,1.0
+BBOB-10D,bbob|f18|d10,gwo,generic_phase,2.4
+BBOB-10D,bbob|f18|d10,gwo,no_novel_operator,2.6
+BBOB-10D,bbob|f18|d10,gwo,root_mapped,4.0
+BBOB-10D,bbob|f18|d10,hho,full,1.8
+BBOB-10D,bbob|f18|d10,hho,generic_phase,3.2
+BBOB-10D,bbob|f18|d10,hho,no_novel_operator,3.8
+BBOB-10D,bbob|f18|d10,hho,root_mapped,1.2
+BBOB-10D,bbob|f18|d10,mpa,full,2.4
+BBOB-10D,bbob|f18|d10,mpa,generic_phase,2.6
+BBOB-10D,bbob|f18|d10,mpa,no_novel_operator,1.0
+BBOB-10D,bbob|f18|d10,mpa,root_mapped,4.0
+BBOB-10D,bbob|f18|d10,rime,full,1.0
+BBOB-10D,bbob|f18|d10,rime,generic_phase,3.0
+BBOB-10D,bbob|f18|d10,rime,no_novel_operator,2.0
+BBOB-10D,bbob|f18|d10,rime,root_mapped,4.0
+BBOB-10D,bbob|f18|d10,sma,full,3.2
+BBOB-10D,bbob|f18|d10,sma,generic_phase,2.2
+BBOB-10D,bbob|f18|d10,sma,no_novel_operator,3.6
+BBOB-10D,bbob|f18|d10,sma,root_mapped,1.0
+BBOB-10D,bbob|f18|d10,woa,full,1.2
+BBOB-10D,bbob|f18|d10,woa,generic_phase,1.8
+BBOB-10D,bbob|f18|d10,woa,no_novel_operator,3.0
+BBOB-10D,bbob|f18|d10,woa,root_mapped,4.0
+BBOB-10D,bbob|f19|d10,eo,full,3.0
+BBOB-10D,bbob|f19|d10,eo,generic_phase,1.4
+BBOB-10D,bbob|f19|d10,eo,no_novel_operator,2.0
+BBOB-10D,bbob|f19|d10,eo,root_mapped,3.6
+BBOB-10D,bbob|f19|d10,gwo,full,1.6
+BBOB-10D,bbob|f19|d10,gwo,generic_phase,3.0
+BBOB-10D,bbob|f19|d10,gwo,no_novel_operator,1.4
+BBOB-10D,bbob|f19|d10,gwo,root_mapped,4.0
+BBOB-10D,bbob|f19|d10,hho,full,2.4
+BBOB-10D,bbob|f19|d10,hho,generic_phase,2.6
+BBOB-10D,bbob|f19|d10,hho,no_novel_operator,4.0
+BBOB-10D,bbob|f19|d10,hho,root_mapped,1.0
+BBOB-10D,bbob|f19|d10,mpa,full,2.4
+BBOB-10D,bbob|f19|d10,mpa,generic_phase,2.6
+BBOB-10D,bbob|f19|d10,mpa,no_novel_operator,1.0
+BBOB-10D,bbob|f19|d10,mpa,root_mapped,4.0
+BBOB-10D,bbob|f19|d10,rime,full,1.0
+BBOB-10D,bbob|f19|d10,rime,generic_phase,2.4
+BBOB-10D,bbob|f19|d10,rime,no_novel_operator,2.6
+BBOB-10D,bbob|f19|d10,rime,root_mapped,4.0
+BBOB-10D,bbob|f19|d10,sma,full,3.2
+BBOB-10D,bbob|f19|d10,sma,generic_phase,2.0
+BBOB-10D,bbob|f19|d10,sma,no_novel_operator,3.8
+BBOB-10D,bbob|f19|d10,sma,root_mapped,1.0
+BBOB-10D,bbob|f19|d10,woa,full,2.6
+BBOB-10D,bbob|f19|d10,woa,generic_phase,1.0
+BBOB-10D,bbob|f19|d10,woa,no_novel_operator,2.4
+BBOB-10D,bbob|f19|d10,woa,root_mapped,4.0
+BBOB-10D,bbob|f1|d10,eo,full,2.6
+BBOB-10D,bbob|f1|d10,eo,generic_phase,4.0
+BBOB-10D,bbob|f1|d10,eo,no_novel_operator,1.8
+BBOB-10D,bbob|f1|d10,eo,root_mapped,1.6
+BBOB-10D,bbob|f1|d10,gwo,full,1.8
+BBOB-10D,bbob|f1|d10,gwo,generic_phase,1.6
+BBOB-10D,bbob|f1|d10,gwo,no_novel_operator,2.6
+BBOB-10D,bbob|f1|d10,gwo,root_mapped,4.0
+BBOB-10D,bbob|f1|d10,hho,full,1.4
+BBOB-10D,bbob|f1|d10,hho,generic_phase,3.2
+BBOB-10D,bbob|f1|d10,hho,no_novel_operator,3.8
+BBOB-10D,bbob|f1|d10,hho,root_mapped,1.6
+BBOB-10D,bbob|f1|d10,mpa,full,1.5
+BBOB-10D,bbob|f1|d10,mpa,generic_phase,1.5
+BBOB-10D,bbob|f1|d10,mpa,no_novel_operator,3.0
+BBOB-10D,bbob|f1|d10,mpa,root_mapped,4.0
+BBOB-10D,bbob|f1|d10,rime,full,1.0
+BBOB-10D,bbob|f1|d10,rime,generic_phase,3.0
+BBOB-10D,bbob|f1|d10,rime,no_novel_operator,2.0
+BBOB-10D,bbob|f1|d10,rime,root_mapped,4.0
+BBOB-10D,bbob|f1|d10,sma,full,3.2
+BBOB-10D,bbob|f1|d10,sma,generic_phase,2.0
+BBOB-10D,bbob|f1|d10,sma,no_novel_operator,3.0
+BBOB-10D,bbob|f1|d10,sma,root_mapped,1.8
+BBOB-10D,bbob|f1|d10,woa,full,1.6
+BBOB-10D,bbob|f1|d10,woa,generic_phase,1.4
+BBOB-10D,bbob|f1|d10,woa,no_novel_operator,3.0
+BBOB-10D,bbob|f1|d10,woa,root_mapped,4.0
+BBOB-10D,bbob|f20|d10,eo,full,3.0
+BBOB-10D,bbob|f20|d10,eo,generic_phase,3.6
+BBOB-10D,bbob|f20|d10,eo,no_novel_operator,1.2
+BBOB-10D,bbob|f20|d10,eo,root_mapped,2.2
+BBOB-10D,bbob|f20|d10,gwo,full,2.2
+BBOB-10D,bbob|f20|d10,gwo,generic_phase,1.0
+BBOB-10D,bbob|f20|d10,gwo,no_novel_operator,2.8
+BBOB-10D,bbob|f20|d10,gwo,root_mapped,4.0
+BBOB-10D,bbob|f20|d10,hho,full,2.0
+BBOB-10D,bbob|f20|d10,hho,generic_phase,3.2
+BBOB-10D,bbob|f20|d10,hho,no_novel_operator,3.8
+BBOB-10D,bbob|f20|d10,hho,root_mapped,1.0
+BBOB-10D,bbob|f20|d10,mpa,full,1.4
+BBOB-10D,bbob|f20|d10,mpa,generic_phase,1.6
+BBOB-10D,bbob|f20|d10,mpa,no_novel_operator,3.0
+BBOB-10D,bbob|f20|d10,mpa,root_mapped,4.0
+BBOB-10D,bbob|f20|d10,rime,full,1.0
+BBOB-10D,bbob|f20|d10,rime,generic_phase,3.0
+BBOB-10D,bbob|f20|d10,rime,no_novel_operator,2.0
+BBOB-10D,bbob|f20|d10,rime,root_mapped,4.0
+BBOB-10D,bbob|f20|d10,sma,full,3.0
+BBOB-10D,bbob|f20|d10,sma,generic_phase,2.0
+BBOB-10D,bbob|f20|d10,sma,no_novel_operator,4.0
+BBOB-10D,bbob|f20|d10,sma,root_mapped,1.0
+BBOB-10D,bbob|f20|d10,woa,full,1.2
+BBOB-10D,bbob|f20|d10,woa,generic_phase,1.8
+BBOB-10D,bbob|f20|d10,woa,no_novel_operator,3.0
+BBOB-10D,bbob|f20|d10,woa,root_mapped,4.0
+BBOB-10D,bbob|f21|d10,eo,full,2.8
+BBOB-10D,bbob|f21|d10,eo,generic_phase,4.0
+BBOB-10D,bbob|f21|d10,eo,no_novel_operator,1.4
+BBOB-10D,bbob|f21|d10,eo,root_mapped,1.8
+BBOB-10D,bbob|f21|d10,gwo,full,1.6
+BBOB-10D,bbob|f21|d10,gwo,generic_phase,3.0
+BBOB-10D,bbob|f21|d10,gwo,no_novel_operator,1.4
+BBOB-10D,bbob|f21|d10,gwo,root_mapped,4.0
+BBOB-10D,bbob|f21|d10,hho,full,1.2
+BBOB-10D,bbob|f21|d10,hho,generic_phase,3.0
+BBOB-10D,bbob|f21|d10,hho,no_novel_operator,4.0
+BBOB-10D,bbob|f21|d10,hho,root_mapped,1.8
+BBOB-10D,bbob|f21|d10,mpa,full,1.8
+BBOB-10D,bbob|f21|d10,mpa,generic_phase,1.8
+BBOB-10D,bbob|f21|d10,mpa,no_novel_operator,2.4
+BBOB-10D,bbob|f21|d10,mpa,root_mapped,4.0
+BBOB-10D,bbob|f21|d10,rime,full,1.8
+BBOB-10D,bbob|f21|d10,rime,generic_phase,3.0
+BBOB-10D,bbob|f21|d10,rime,no_novel_operator,1.2
+BBOB-10D,bbob|f21|d10,rime,root_mapped,4.0
+BBOB-10D,bbob|f21|d10,sma,full,3.6
+BBOB-10D,bbob|f21|d10,sma,generic_phase,2.0
+BBOB-10D,bbob|f21|d10,sma,no_novel_operator,3.4
+BBOB-10D,bbob|f21|d10,sma,root_mapped,1.0
+BBOB-10D,bbob|f21|d10,woa,full,1.0
+BBOB-10D,bbob|f21|d10,woa,generic_phase,2.6
+BBOB-10D,bbob|f21|d10,woa,no_novel_operator,2.4
+BBOB-10D,bbob|f21|d10,woa,root_mapped,4.0
+BBOB-10D,bbob|f22|d10,eo,full,2.6
+BBOB-10D,bbob|f22|d10,eo,generic_phase,3.6
+BBOB-10D,bbob|f22|d10,eo,no_novel_operator,2.0
+BBOB-10D,bbob|f22|d10,eo,root_mapped,1.8
+BBOB-10D,bbob|f22|d10,gwo,full,2.0
+BBOB-10D,bbob|f22|d10,gwo,generic_phase,3.0
+BBOB-10D,bbob|f22|d10,gwo,no_novel_operator,1.0
+BBOB-10D,bbob|f22|d10,gwo,root_mapped,4.0
+BBOB-10D,bbob|f22|d10,hho,full,1.6
+BBOB-10D,bbob|f22|d10,hho,generic_phase,3.2
+BBOB-10D,bbob|f22|d10,hho,no_novel_operator,3.8
+BBOB-10D,bbob|f22|d10,hho,root_mapped,1.4
+BBOB-10D,bbob|f22|d10,mpa,full,2.0
+BBOB-10D,bbob|f22|d10,mpa,generic_phase,1.8
+BBOB-10D,bbob|f22|d10,mpa,no_novel_operator,2.2
+BBOB-10D,bbob|f22|d10,mpa,root_mapped,4.0
+BBOB-10D,bbob|f22|d10,rime,full,1.8
+BBOB-10D,bbob|f22|d10,rime,generic_phase,2.6
+BBOB-10D,bbob|f22|d10,rime,no_novel_operator,1.6
+BBOB-10D,bbob|f22|d10,rime,root_mapped,4.0
+BBOB-10D,bbob|f22|d10,sma,full,3.6
+BBOB-10D,bbob|f22|d10,sma,generic_phase,1.8
+BBOB-10D,bbob|f22|d10,sma,no_novel_operator,3.4
+BBOB-10D,bbob|f22|d10,sma,root_mapped,1.2
+BBOB-10D,bbob|f22|d10,woa,full,1.2
+BBOB-10D,bbob|f22|d10,woa,generic_phase,2.4
+BBOB-10D,bbob|f22|d10,woa,no_novel_operator,2.4
+BBOB-10D,bbob|f22|d10,woa,root_mapped,4.0
+BBOB-10D,bbob|f23|d10,eo,full,3.8
+BBOB-10D,bbob|f23|d10,eo,generic_phase,3.2
+BBOB-10D,bbob|f23|d10,eo,no_novel_operator,1.4
+BBOB-10D,bbob|f23|d10,eo,root_mapped,1.6
+BBOB-10D,bbob|f23|d10,gwo,full,2.4
+BBOB-10D,bbob|f23|d10,gwo,generic_phase,2.0
+BBOB-10D,bbob|f23|d10,gwo,no_novel_operator,1.6
+BBOB-10D,bbob|f23|d10,gwo,root_mapped,4.0
+BBOB-10D,bbob|f23|d10,hho,full,3.6
+BBOB-10D,bbob|f23|d10,hho,generic_phase,3.4
+BBOB-10D,bbob|f23|d10,hho,no_novel_operator,2.0
+BBOB-10D,bbob|f23|d10,hho,root_mapped,1.0
+BBOB-10D,bbob|f23|d10,mpa,full,2.0
+BBOB-10D,bbob|f23|d10,mpa,generic_phase,2.8
+BBOB-10D,bbob|f23|d10,mpa,no_novel_operator,1.2
+BBOB-10D,bbob|f23|d10,mpa,root_mapped,4.0
+BBOB-10D,bbob|f23|d10,rime,full,1.0
+BBOB-10D,bbob|f23|d10,rime,generic_phase,3.0
+BBOB-10D,bbob|f23|d10,rime,no_novel_operator,2.0
+BBOB-10D,bbob|f23|d10,rime,root_mapped,4.0
+BBOB-10D,bbob|f23|d10,sma,full,3.0
+BBOB-10D,bbob|f23|d10,sma,generic_phase,3.8
+BBOB-10D,bbob|f23|d10,sma,no_novel_operator,2.2
+BBOB-10D,bbob|f23|d10,sma,root_mapped,1.0
+BBOB-10D,bbob|f23|d10,woa,full,2.0
+BBOB-10D,bbob|f23|d10,woa,generic_phase,1.0
+BBOB-10D,bbob|f23|d10,woa,no_novel_operator,3.0
+BBOB-10D,bbob|f23|d10,woa,root_mapped,4.0
+BBOB-10D,bbob|f24|d10,eo,full,2.2
+BBOB-10D,bbob|f24|d10,eo,generic_phase,3.0
+BBOB-10D,bbob|f24|d10,eo,no_novel_operator,1.6
+BBOB-10D,bbob|f24|d10,eo,root_mapped,3.2
+BBOB-10D,bbob|f24|d10,gwo,full,1.2
+BBOB-10D,bbob|f24|d10,gwo,generic_phase,1.8
+BBOB-10D,bbob|f24|d10,gwo,no_novel_operator,3.0
+BBOB-10D,bbob|f24|d10,gwo,root_mapped,4.0
+BBOB-10D,bbob|f24|d10,hho,full,2.2
+BBOB-10D,bbob|f24|d10,hho,generic_phase,2.8
+BBOB-10D,bbob|f24|d10,hho,no_novel_operator,4.0
+BBOB-10D,bbob|f24|d10,hho,root_mapped,1.0
+BBOB-10D,bbob|f24|d10,mpa,full,2.6
+BBOB-10D,bbob|f24|d10,mpa,generic_phase,2.4
+BBOB-10D,bbob|f24|d10,mpa,no_novel_operator,1.0
+BBOB-10D,bbob|f24|d10,mpa,root_mapped,4.0
+BBOB-10D,bbob|f24|d10,rime,full,1.0
+BBOB-10D,bbob|f24|d10,rime,generic_phase,3.0
+BBOB-10D,bbob|f24|d10,rime,no_novel_operator,2.0
+BBOB-10D,bbob|f24|d10,rime,root_mapped,4.0
+BBOB-10D,bbob|f24|d10,sma,full,3.0
+BBOB-10D,bbob|f24|d10,sma,generic_phase,2.0
+BBOB-10D,bbob|f24|d10,sma,no_novel_operator,4.0
+BBOB-10D,bbob|f24|d10,sma,root_mapped,1.0
+BBOB-10D,bbob|f24|d10,woa,full,1.0
+BBOB-10D,bbob|f24|d10,woa,generic_phase,2.2
+BBOB-10D,bbob|f24|d10,woa,no_novel_operator,3.0
+BBOB-10D,bbob|f24|d10,woa,root_mapped,3.8
+BBOB-10D,bbob|f2|d10,eo,full,2.8
+BBOB-10D,bbob|f2|d10,eo,generic_phase,2.8
+BBOB-10D,bbob|f2|d10,eo,no_novel_operator,2.0
+BBOB-10D,bbob|f2|d10,eo,root_mapped,2.4
+BBOB-10D,bbob|f2|d10,gwo,full,2.0
+BBOB-10D,bbob|f2|d10,gwo,generic_phase,2.8
+BBOB-10D,bbob|f2|d10,gwo,no_novel_operator,1.2
+BBOB-10D,bbob|f2|d10,gwo,root_mapped,4.0
+BBOB-10D,bbob|f2|d10,hho,full,1.6
+BBOB-10D,bbob|f2|d10,hho,generic_phase,3.0
+BBOB-10D,bbob|f2|d10,hho,no_novel_operator,4.0
+BBOB-10D,bbob|f2|d10,hho,root_mapped,1.4
+BBOB-10D,bbob|f2|d10,mpa,full,1.4
+BBOB-10D,bbob|f2|d10,mpa,generic_phase,1.8
+BBOB-10D,bbob|f2|d10,mpa,no_novel_operator,2.8
+BBOB-10D,bbob|f2|d10,mpa,root_mapped,4.0
+BBOB-10D,bbob|f2|d10,rime,full,1.0
+BBOB-10D,bbob|f2|d10,rime,generic_phase,3.0
+BBOB-10D,bbob|f2|d10,rime,no_novel_operator,2.0
+BBOB-10D,bbob|f2|d10,rime,root_mapped,4.0
+BBOB-10D,bbob|f2|d10,sma,full,3.4
+BBOB-10D,bbob|f2|d10,sma,generic_phase,1.6
+BBOB-10D,bbob|f2|d10,sma,no_novel_operator,3.6
+BBOB-10D,bbob|f2|d10,sma,root_mapped,1.4
+BBOB-10D,bbob|f2|d10,woa,full,1.8
+BBOB-10D,bbob|f2|d10,woa,generic_phase,1.2
+BBOB-10D,bbob|f2|d10,woa,no_novel_operator,3.0
+BBOB-10D,bbob|f2|d10,woa,root_mapped,4.0
+BBOB-10D,bbob|f3|d10,eo,full,2.8
+BBOB-10D,bbob|f3|d10,eo,generic_phase,3.8
+BBOB-10D,bbob|f3|d10,eo,no_novel_operator,2.2
+BBOB-10D,bbob|f3|d10,eo,root_mapped,1.2
+BBOB-10D,bbob|f3|d10,gwo,full,1.4
+BBOB-10D,bbob|f3|d10,gwo,generic_phase,1.6
+BBOB-10D,bbob|f3|d10,gwo,no_novel_operator,3.0
+BBOB-10D,bbob|f3|d10,gwo,root_mapped,4.0
+BBOB-10D,bbob|f3|d10,hho,full,2.0
+BBOB-10D,bbob|f3|d10,hho,generic_phase,3.2
+BBOB-10D,bbob|f3|d10,hho,no_novel_operator,3.8
+BBOB-10D,bbob|f3|d10,hho,root_mapped,1.0
+BBOB-10D,bbob|f3|d10,mpa,full,2.4
+BBOB-10D,bbob|f3|d10,mpa,generic_phase,2.2
+BBOB-10D,bbob|f3|d10,mpa,no_novel_operator,1.4
+BBOB-10D,bbob|f3|d10,mpa,root_mapped,4.0
+BBOB-10D,bbob|f3|d10,rime,full,1.0
+BBOB-10D,bbob|f3|d10,rime,generic_phase,3.0
+BBOB-10D,bbob|f3|d10,rime,no_novel_operator,2.0
+BBOB-10D,bbob|f3|d10,rime,root_mapped,4.0
+BBOB-10D,bbob|f3|d10,sma,full,3.2
+BBOB-10D,bbob|f3|d10,sma,generic_phase,2.0
+BBOB-10D,bbob|f3|d10,sma,no_novel_operator,3.8
+BBOB-10D,bbob|f3|d10,sma,root_mapped,1.0
+BBOB-10D,bbob|f3|d10,woa,full,1.6
+BBOB-10D,bbob|f3|d10,woa,generic_phase,1.4
+BBOB-10D,bbob|f3|d10,woa,no_novel_operator,3.0
+BBOB-10D,bbob|f3|d10,woa,root_mapped,4.0
+BBOB-10D,bbob|f4|d10,eo,full,2.8
+BBOB-10D,bbob|f4|d10,eo,generic_phase,3.2
+BBOB-10D,bbob|f4|d10,eo,no_novel_operator,2.6
+BBOB-10D,bbob|f4|d10,eo,root_mapped,1.4
+BBOB-10D,bbob|f4|d10,gwo,full,1.2
+BBOB-10D,bbob|f4|d10,gwo,generic_phase,2.4
+BBOB-10D,bbob|f4|d10,gwo,no_novel_operator,2.4
+BBOB-10D,bbob|f4|d10,gwo,root_mapped,4.0
+BBOB-10D,bbob|f4|d10,hho,full,2.0
+BBOB-10D,bbob|f4|d10,hho,generic_phase,3.0
+BBOB-10D,bbob|f4|d10,hho,no_novel_operator,4.0
+BBOB-10D,bbob|f4|d10,hho,root_mapped,1.0
+BBOB-10D,bbob|f4|d10,mpa,full,1.4
+BBOB-10D,bbob|f4|d10,mpa,generic_phase,1.6
+BBOB-10D,bbob|f4|d10,mpa,no_novel_operator,3.0
+BBOB-10D,bbob|f4|d10,mpa,root_mapped,4.0
+BBOB-10D,bbob|f4|d10,rime,full,1.0
+BBOB-10D,bbob|f4|d10,rime,generic_phase,3.0
+BBOB-10D,bbob|f4|d10,rime,no_novel_operator,2.0
+BBOB-10D,bbob|f4|d10,rime,root_mapped,4.0
+BBOB-10D,bbob|f4|d10,sma,full,3.0
+BBOB-10D,bbob|f4|d10,sma,generic_phase,2.0
+BBOB-10D,bbob|f4|d10,sma,no_novel_operator,4.0
+BBOB-10D,bbob|f4|d10,sma,root_mapped,1.0
+BBOB-10D,bbob|f4|d10,woa,full,1.4
+BBOB-10D,bbob|f4|d10,woa,generic_phase,1.6
+BBOB-10D,bbob|f4|d10,woa,no_novel_operator,3.0
+BBOB-10D,bbob|f4|d10,woa,root_mapped,4.0
+BBOB-10D,bbob|f5|d10,eo,full,3.2
+BBOB-10D,bbob|f5|d10,eo,generic_phase,3.6
+BBOB-10D,bbob|f5|d10,eo,no_novel_operator,2.2
+BBOB-10D,bbob|f5|d10,eo,root_mapped,1.0
+BBOB-10D,bbob|f5|d10,gwo,full,2.0
+BBOB-10D,bbob|f5|d10,gwo,generic_phase,3.0
+BBOB-10D,bbob|f5|d10,gwo,no_novel_operator,1.0
+BBOB-10D,bbob|f5|d10,gwo,root_mapped,4.0
+BBOB-10D,bbob|f5|d10,hho,full,1.1
+BBOB-10D,bbob|f5|d10,hho,generic_phase,1.9
+BBOB-10D,bbob|f5|d10,hho,no_novel_operator,3.2
+BBOB-10D,bbob|f5|d10,hho,root_mapped,3.8
+BBOB-10D,bbob|f5|d10,mpa,full,1.5
+BBOB-10D,bbob|f5|d10,mpa,generic_phase,1.5
+BBOB-10D,bbob|f5|d10,mpa,no_novel_operator,3.0
+BBOB-10D,bbob|f5|d10,mpa,root_mapped,4.0
+BBOB-10D,bbob|f5|d10,rime,full,2.0
+BBOB-10D,bbob|f5|d10,rime,generic_phase,2.0
+BBOB-10D,bbob|f5|d10,rime,no_novel_operator,2.0
+BBOB-10D,bbob|f5|d10,rime,root_mapped,4.0
+BBOB-10D,bbob|f5|d10,sma,full,2.1
+BBOB-10D,bbob|f5|d10,sma,generic_phase,2.3
+BBOB-10D,bbob|f5|d10,sma,no_novel_operator,1.6
+BBOB-10D,bbob|f5|d10,sma,root_mapped,4.0
+BBOB-10D,bbob|f5|d10,woa,full,2.0
+BBOB-10D,bbob|f5|d10,woa,generic_phase,2.0
+BBOB-10D,bbob|f5|d10,woa,no_novel_operator,2.0
+BBOB-10D,bbob|f5|d10,woa,root_mapped,4.0
+BBOB-10D,bbob|f6|d10,eo,full,3.2
+BBOB-10D,bbob|f6|d10,eo,generic_phase,3.4
+BBOB-10D,bbob|f6|d10,eo,no_novel_operator,1.6
+BBOB-10D,bbob|f6|d10,eo,root_mapped,1.8
+BBOB-10D,bbob|f6|d10,gwo,full,2.0
+BBOB-10D,bbob|f6|d10,gwo,generic_phase,3.0
+BBOB-10D,bbob|f6|d10,gwo,no_novel_operator,1.0
+BBOB-10D,bbob|f6|d10,gwo,root_mapped,4.0
+BBOB-10D,bbob|f6|d10,hho,full,1.2
+BBOB-10D,bbob|f6|d10,hho,generic_phase,3.2
+BBOB-10D,bbob|f6|d10,hho,no_novel_operator,3.6
+BBOB-10D,bbob|f6|d10,hho,root_mapped,2.0
+BBOB-10D,bbob|f6|d10,mpa,full,1.4
+BBOB-10D,bbob|f6|d10,mpa,generic_phase,2.0
+BBOB-10D,bbob|f6|d10,mpa,no_novel_operator,2.6
+BBOB-10D,bbob|f6|d10,mpa,root_mapped,4.0
+BBOB-10D,bbob|f6|d10,rime,full,1.0
+BBOB-10D,bbob|f6|d10,rime,generic_phase,3.0
+BBOB-10D,bbob|f6|d10,rime,no_novel_operator,2.0
+BBOB-10D,bbob|f6|d10,rime,root_mapped,4.0
+BBOB-10D,bbob|f6|d10,sma,full,2.4
+BBOB-10D,bbob|f6|d10,sma,generic_phase,2.0
+BBOB-10D,bbob|f6|d10,sma,no_novel_operator,2.2
+BBOB-10D,bbob|f6|d10,sma,root_mapped,3.4
+BBOB-10D,bbob|f6|d10,woa,full,1.8
+BBOB-10D,bbob|f6|d10,woa,generic_phase,1.2
+BBOB-10D,bbob|f6|d10,woa,no_novel_operator,3.0
+BBOB-10D,bbob|f6|d10,woa,root_mapped,4.0
+BBOB-10D,bbob|f7|d10,eo,full,3.0
+BBOB-10D,bbob|f7|d10,eo,generic_phase,3.6
+BBOB-10D,bbob|f7|d10,eo,no_novel_operator,1.8
+BBOB-10D,bbob|f7|d10,eo,root_mapped,1.6
+BBOB-10D,bbob|f7|d10,gwo,full,2.0
+BBOB-10D,bbob|f7|d10,gwo,generic_phase,2.2
+BBOB-10D,bbob|f7|d10,gwo,no_novel_operator,1.8
+BBOB-10D,bbob|f7|d10,gwo,root_mapped,4.0
+BBOB-10D,bbob|f7|d10,hho,full,1.6
+BBOB-10D,bbob|f7|d10,hho,generic_phase,3.4
+BBOB-10D,bbob|f7|d10,hho,no_novel_operator,3.6
+BBOB-10D,bbob|f7|d10,hho,root_mapped,1.4
+BBOB-10D,bbob|f7|d10,mpa,full,2.2
+BBOB-10D,bbob|f7|d10,mpa,generic_phase,2.4
+BBOB-10D,bbob|f7|d10,mpa,no_novel_operator,1.4
+BBOB-10D,bbob|f7|d10,mpa,root_mapped,4.0
+BBOB-10D,bbob|f7|d10,rime,full,1.2
+BBOB-10D,bbob|f7|d10,rime,generic_phase,3.0
+BBOB-10D,bbob|f7|d10,rime,no_novel_operator,1.8
+BBOB-10D,bbob|f7|d10,rime,root_mapped,4.0
+BBOB-10D,bbob|f7|d10,sma,full,3.2
+BBOB-10D,bbob|f7|d10,sma,generic_phase,2.0
+BBOB-10D,bbob|f7|d10,sma,no_novel_operator,3.8
+BBOB-10D,bbob|f7|d10,sma,root_mapped,1.0
+BBOB-10D,bbob|f7|d10,woa,full,1.4
+BBOB-10D,bbob|f7|d10,woa,generic_phase,1.6
+BBOB-10D,bbob|f7|d10,woa,no_novel_operator,3.0
+BBOB-10D,bbob|f7|d10,woa,root_mapped,4.0
+BBOB-10D,bbob|f8|d10,eo,full,2.4
+BBOB-10D,bbob|f8|d10,eo,generic_phase,3.0
+BBOB-10D,bbob|f8|d10,eo,no_novel_operator,2.0
+BBOB-10D,bbob|f8|d10,eo,root_mapped,2.6
+BBOB-10D,bbob|f8|d10,gwo,full,2.2
+BBOB-10D,bbob|f8|d10,gwo,generic_phase,1.0
+BBOB-10D,bbob|f8|d10,gwo,no_novel_operator,2.8
+BBOB-10D,bbob|f8|d10,gwo,root_mapped,4.0
+BBOB-10D,bbob|f8|d10,hho,full,1.8
+BBOB-10D,bbob|f8|d10,hho,generic_phase,3.0
+BBOB-10D,bbob|f8|d10,hho,no_novel_operator,4.0
+BBOB-10D,bbob|f8|d10,hho,root_mapped,1.2
+BBOB-10D,bbob|f8|d10,mpa,full,1.6
+BBOB-10D,bbob|f8|d10,mpa,generic_phase,1.6
+BBOB-10D,bbob|f8|d10,mpa,no_novel_operator,2.8
+BBOB-10D,bbob|f8|d10,mpa,root_mapped,4.0
+BBOB-10D,bbob|f8|d10,rime,full,1.0
+BBOB-10D,bbob|f8|d10,rime,generic_phase,3.0
+BBOB-10D,bbob|f8|d10,rime,no_novel_operator,2.0
+BBOB-10D,bbob|f8|d10,rime,root_mapped,4.0
+BBOB-10D,bbob|f8|d10,sma,full,3.2
+BBOB-10D,bbob|f8|d10,sma,generic_phase,2.0
+BBOB-10D,bbob|f8|d10,sma,no_novel_operator,3.8
+BBOB-10D,bbob|f8|d10,sma,root_mapped,1.0
+BBOB-10D,bbob|f8|d10,woa,full,1.8
+BBOB-10D,bbob|f8|d10,woa,generic_phase,1.2
+BBOB-10D,bbob|f8|d10,woa,no_novel_operator,3.0
+BBOB-10D,bbob|f8|d10,woa,root_mapped,4.0
+BBOB-10D,bbob|f9|d10,eo,full,1.6
+BBOB-10D,bbob|f9|d10,eo,generic_phase,1.4
+BBOB-10D,bbob|f9|d10,eo,no_novel_operator,3.0
+BBOB-10D,bbob|f9|d10,eo,root_mapped,4.0
+BBOB-10D,bbob|f9|d10,gwo,full,1.6
+BBOB-10D,bbob|f9|d10,gwo,generic_phase,3.0
+BBOB-10D,bbob|f9|d10,gwo,no_novel_operator,1.4
+BBOB-10D,bbob|f9|d10,gwo,root_mapped,4.0
+BBOB-10D,bbob|f9|d10,hho,full,1.2
+BBOB-10D,bbob|f9|d10,hho,generic_phase,3.0
+BBOB-10D,bbob|f9|d10,hho,no_novel_operator,4.0
+BBOB-10D,bbob|f9|d10,hho,root_mapped,1.8
+BBOB-10D,bbob|f9|d10,mpa,full,1.4
+BBOB-10D,bbob|f9|d10,mpa,generic_phase,1.6
+BBOB-10D,bbob|f9|d10,mpa,no_novel_operator,3.0
+BBOB-10D,bbob|f9|d10,mpa,root_mapped,4.0
+BBOB-10D,bbob|f9|d10,rime,full,1.2
+BBOB-10D,bbob|f9|d10,rime,generic_phase,3.0
+BBOB-10D,bbob|f9|d10,rime,no_novel_operator,1.8
+BBOB-10D,bbob|f9|d10,rime,root_mapped,4.0
+BBOB-10D,bbob|f9|d10,sma,full,3.0
+BBOB-10D,bbob|f9|d10,sma,generic_phase,2.0
+BBOB-10D,bbob|f9|d10,sma,no_novel_operator,4.0
+BBOB-10D,bbob|f9|d10,sma,root_mapped,1.0
+BBOB-10D,bbob|f9|d10,woa,full,1.8
+BBOB-10D,bbob|f9|d10,woa,generic_phase,1.2
+BBOB-10D,bbob|f9|d10,woa,no_novel_operator,3.0
+BBOB-10D,bbob|f9|d10,woa,root_mapped,4.0
+BBOB-20D,bbob|f10|d20,eo,full,2.4
+BBOB-20D,bbob|f10|d20,eo,generic_phase,3.4
+BBOB-20D,bbob|f10|d20,eo,no_novel_operator,2.4
+BBOB-20D,bbob|f10|d20,eo,root_mapped,1.8
+BBOB-20D,bbob|f10|d20,gwo,full,3.0
+BBOB-20D,bbob|f10|d20,gwo,generic_phase,1.0
+BBOB-20D,bbob|f10|d20,gwo,no_novel_operator,2.0
+BBOB-20D,bbob|f10|d20,gwo,root_mapped,4.0
+BBOB-20D,bbob|f10|d20,hho,full,1.4
+BBOB-20D,bbob|f10|d20,hho,generic_phase,3.6
+BBOB-20D,bbob|f10|d20,hho,no_novel_operator,3.4
+BBOB-20D,bbob|f10|d20,hho,root_mapped,1.6
+BBOB-20D,bbob|f10|d20,mpa,full,1.8
+BBOB-20D,bbob|f10|d20,mpa,generic_phase,1.2
+BBOB-20D,bbob|f10|d20,mpa,no_novel_operator,3.0
+BBOB-20D,bbob|f10|d20,mpa,root_mapped,4.0
+BBOB-20D,bbob|f10|d20,rime,full,1.2
+BBOB-20D,bbob|f10|d20,rime,generic_phase,3.0
+BBOB-20D,bbob|f10|d20,rime,no_novel_operator,1.8
+BBOB-20D,bbob|f10|d20,rime,root_mapped,4.0
+BBOB-20D,bbob|f10|d20,sma,full,3.8
+BBOB-20D,bbob|f10|d20,sma,generic_phase,1.4
+BBOB-20D,bbob|f10|d20,sma,no_novel_operator,3.2
+BBOB-20D,bbob|f10|d20,sma,root_mapped,1.6
+BBOB-20D,bbob|f10|d20,woa,full,1.8
+BBOB-20D,bbob|f10|d20,woa,generic_phase,1.2
+BBOB-20D,bbob|f10|d20,woa,no_novel_operator,3.0
+BBOB-20D,bbob|f10|d20,woa,root_mapped,4.0
+BBOB-20D,bbob|f11|d20,eo,full,1.6
+BBOB-20D,bbob|f11|d20,eo,generic_phase,1.4
+BBOB-20D,bbob|f11|d20,eo,no_novel_operator,3.0
+BBOB-20D,bbob|f11|d20,eo,root_mapped,4.0
+BBOB-20D,bbob|f11|d20,gwo,full,1.6
+BBOB-20D,bbob|f11|d20,gwo,generic_phase,3.0
+BBOB-20D,bbob|f11|d20,gwo,no_novel_operator,1.4
+BBOB-20D,bbob|f11|d20,gwo,root_mapped,4.0
+BBOB-20D,bbob|f11|d20,hho,full,3.2
+BBOB-20D,bbob|f11|d20,hho,generic_phase,2.4
+BBOB-20D,bbob|f11|d20,hho,no_novel_operator,3.4
+BBOB-20D,bbob|f11|d20,hho,root_mapped,1.0
+BBOB-20D,bbob|f11|d20,mpa,full,2.4
+BBOB-20D,bbob|f11|d20,mpa,generic_phase,2.6
+BBOB-20D,bbob|f11|d20,mpa,no_novel_operator,1.0
+BBOB-20D,bbob|f11|d20,mpa,root_mapped,4.0
+BBOB-20D,bbob|f11|d20,rime,full,1.4
+BBOB-20D,bbob|f11|d20,rime,generic_phase,3.0
+BBOB-20D,bbob|f11|d20,rime,no_novel_operator,1.6
+BBOB-20D,bbob|f11|d20,rime,root_mapped,4.0
+BBOB-20D,bbob|f11|d20,sma,full,2.8
+BBOB-20D,bbob|f11|d20,sma,generic_phase,2.2
+BBOB-20D,bbob|f11|d20,sma,no_novel_operator,4.0
+BBOB-20D,bbob|f11|d20,sma,root_mapped,1.0
+BBOB-20D,bbob|f11|d20,woa,full,2.0
+BBOB-20D,bbob|f11|d20,woa,generic_phase,1.0
+BBOB-20D,bbob|f11|d20,woa,no_novel_operator,3.0
+BBOB-20D,bbob|f11|d20,woa,root_mapped,4.0
+BBOB-20D,bbob|f12|d20,eo,full,2.2
+BBOB-20D,bbob|f12|d20,eo,generic_phase,2.4
+BBOB-20D,bbob|f12|d20,eo,no_novel_operator,2.0
+BBOB-20D,bbob|f12|d20,eo,root_mapped,3.4
+BBOB-20D,bbob|f12|d20,gwo,full,1.0
+BBOB-20D,bbob|f12|d20,gwo,generic_phase,3.0
+BBOB-20D,bbob|f12|d20,gwo,no_novel_operator,2.0
+BBOB-20D,bbob|f12|d20,gwo,root_mapped,4.0
+BBOB-20D,bbob|f12|d20,hho,full,2.0
+BBOB-20D,bbob|f12|d20,hho,generic_phase,3.0
+BBOB-20D,bbob|f12|d20,hho,no_novel_operator,4.0
+BBOB-20D,bbob|f12|d20,hho,root_mapped,1.0
+BBOB-20D,bbob|f12|d20,mpa,full,2.6
+BBOB-20D,bbob|f12|d20,mpa,generic_phase,2.4
+BBOB-20D,bbob|f12|d20,mpa,no_novel_operator,1.0
+BBOB-20D,bbob|f12|d20,mpa,root_mapped,4.0
+BBOB-20D,bbob|f12|d20,rime,full,1.0
+BBOB-20D,bbob|f12|d20,rime,generic_phase,3.0
+BBOB-20D,bbob|f12|d20,rime,no_novel_operator,2.0
+BBOB-20D,bbob|f12|d20,rime,root_mapped,4.0
+BBOB-20D,bbob|f12|d20,sma,full,3.4
+BBOB-20D,bbob|f12|d20,sma,generic_phase,1.8
+BBOB-20D,bbob|f12|d20,sma,no_novel_operator,3.6
+BBOB-20D,bbob|f12|d20,sma,root_mapped,1.2
+BBOB-20D,bbob|f12|d20,woa,full,1.6
+BBOB-20D,bbob|f12|d20,woa,generic_phase,1.4
+BBOB-20D,bbob|f12|d20,woa,no_novel_operator,3.0
+BBOB-20D,bbob|f12|d20,woa,root_mapped,4.0
+BBOB-20D,bbob|f13|d20,eo,full,2.6
+BBOB-20D,bbob|f13|d20,eo,generic_phase,3.4
+BBOB-20D,bbob|f13|d20,eo,no_novel_operator,2.0
+BBOB-20D,bbob|f13|d20,eo,root_mapped,2.0
+BBOB-20D,bbob|f13|d20,gwo,full,1.0
+BBOB-20D,bbob|f13|d20,gwo,generic_phase,2.8
+BBOB-20D,bbob|f13|d20,gwo,no_novel_operator,2.2
+BBOB-20D,bbob|f13|d20,gwo,root_mapped,4.0
+BBOB-20D,bbob|f13|d20,hho,full,1.6
+BBOB-20D,bbob|f13|d20,hho,generic_phase,3.0
+BBOB-20D,bbob|f13|d20,hho,no_novel_operator,4.0
+BBOB-20D,bbob|f13|d20,hho,root_mapped,1.4
+BBOB-20D,bbob|f13|d20,mpa,full,2.6
+BBOB-20D,bbob|f13|d20,mpa,generic_phase,2.4
+BBOB-20D,bbob|f13|d20,mpa,no_novel_operator,1.0
+BBOB-20D,bbob|f13|d20,mpa,root_mapped,4.0
+BBOB-20D,bbob|f13|d20,rime,full,1.2
+BBOB-20D,bbob|f13|d20,rime,generic_phase,3.0
+BBOB-20D,bbob|f13|d20,rime,no_novel_operator,1.8
+BBOB-20D,bbob|f13|d20,rime,root_mapped,4.0
+BBOB-20D,bbob|f13|d20,sma,full,3.0
+BBOB-20D,bbob|f13|d20,sma,generic_phase,2.0
+BBOB-20D,bbob|f13|d20,sma,no_novel_operator,4.0
+BBOB-20D,bbob|f13|d20,sma,root_mapped,1.0
+BBOB-20D,bbob|f13|d20,woa,full,1.8
+BBOB-20D,bbob|f13|d20,woa,generic_phase,1.2
+BBOB-20D,bbob|f13|d20,woa,no_novel_operator,3.0
+BBOB-20D,bbob|f13|d20,woa,root_mapped,4.0
+BBOB-20D,bbob|f14|d20,eo,full,2.2
+BBOB-20D,bbob|f14|d20,eo,generic_phase,2.4
+BBOB-20D,bbob|f14|d20,eo,no_novel_operator,2.4
+BBOB-20D,bbob|f14|d20,eo,root_mapped,3.0
+BBOB-20D,bbob|f14|d20,gwo,full,1.0
+BBOB-20D,bbob|f14|d20,gwo,generic_phase,3.0
+BBOB-20D,bbob|f14|d20,gwo,no_novel_operator,2.0
+BBOB-20D,bbob|f14|d20,gwo,root_mapped,4.0
+BBOB-20D,bbob|f14|d20,hho,full,2.0
+BBOB-20D,bbob|f14|d20,hho,generic_phase,3.0
+BBOB-20D,bbob|f14|d20,hho,no_novel_operator,4.0
+BBOB-20D,bbob|f14|d20,hho,root_mapped,1.0
+BBOB-20D,bbob|f14|d20,mpa,full,2.4
+BBOB-20D,bbob|f14|d20,mpa,generic_phase,2.6
+BBOB-20D,bbob|f14|d20,mpa,no_novel_operator,1.0
+BBOB-20D,bbob|f14|d20,mpa,root_mapped,4.0
+BBOB-20D,bbob|f14|d20,rime,full,1.0
+BBOB-20D,bbob|f14|d20,rime,generic_phase,3.0
+BBOB-20D,bbob|f14|d20,rime,no_novel_operator,2.0
+BBOB-20D,bbob|f14|d20,rime,root_mapped,4.0
+BBOB-20D,bbob|f14|d20,sma,full,3.4
+BBOB-20D,bbob|f14|d20,sma,generic_phase,2.0
+BBOB-20D,bbob|f14|d20,sma,no_novel_operator,3.6
+BBOB-20D,bbob|f14|d20,sma,root_mapped,1.0
+BBOB-20D,bbob|f14|d20,woa,full,2.0
+BBOB-20D,bbob|f14|d20,woa,generic_phase,1.0
+BBOB-20D,bbob|f14|d20,woa,no_novel_operator,3.0
+BBOB-20D,bbob|f14|d20,woa,root_mapped,4.0
+BBOB-20D,bbob|f15|d20,eo,full,2.4
+BBOB-20D,bbob|f15|d20,eo,generic_phase,3.2
+BBOB-20D,bbob|f15|d20,eo,no_novel_operator,2.0
+BBOB-20D,bbob|f15|d20,eo,root_mapped,2.4
+BBOB-20D,bbob|f15|d20,gwo,full,1.2
+BBOB-20D,bbob|f15|d20,gwo,generic_phase,1.8
+BBOB-20D,bbob|f15|d20,gwo,no_novel_operator,3.0
+BBOB-20D,bbob|f15|d20,gwo,root_mapped,4.0
+BBOB-20D,bbob|f15|d20,hho,full,2.0
+BBOB-20D,bbob|f15|d20,hho,generic_phase,3.2
+BBOB-20D,bbob|f15|d20,hho,no_novel_operator,3.8
+BBOB-20D,bbob|f15|d20,hho,root_mapped,1.0
+BBOB-20D,bbob|f15|d20,mpa,full,2.8
+BBOB-20D,bbob|f15|d20,mpa,generic_phase,2.2
+BBOB-20D,bbob|f15|d20,mpa,no_novel_operator,1.0
+BBOB-20D,bbob|f15|d20,mpa,root_mapped,4.0
+BBOB-20D,bbob|f15|d20,rime,full,1.0
+BBOB-20D,bbob|f15|d20,rime,generic_phase,3.0
+BBOB-20D,bbob|f15|d20,rime,no_novel_operator,2.0
+BBOB-20D,bbob|f15|d20,rime,root_mapped,4.0
+BBOB-20D,bbob|f15|d20,sma,full,3.0
+BBOB-20D,bbob|f15|d20,sma,generic_phase,2.0
+BBOB-20D,bbob|f15|d20,sma,no_novel_operator,4.0
+BBOB-20D,bbob|f15|d20,sma,root_mapped,1.0
+BBOB-20D,bbob|f15|d20,woa,full,1.4
+BBOB-20D,bbob|f15|d20,woa,generic_phase,1.6
+BBOB-20D,bbob|f15|d20,woa,no_novel_operator,3.0
+BBOB-20D,bbob|f15|d20,woa,root_mapped,4.0
+BBOB-20D,bbob|f16|d20,eo,full,3.4
+BBOB-20D,bbob|f16|d20,eo,generic_phase,3.6
+BBOB-20D,bbob|f16|d20,eo,no_novel_operator,1.6
+BBOB-20D,bbob|f16|d20,eo,root_mapped,1.4
+BBOB-20D,bbob|f16|d20,gwo,full,2.2
+BBOB-20D,bbob|f16|d20,gwo,generic_phase,1.0
+BBOB-20D,bbob|f16|d20,gwo,no_novel_operator,2.8
+BBOB-20D,bbob|f16|d20,gwo,root_mapped,4.0
+BBOB-20D,bbob|f16|d20,hho,full,2.0
+BBOB-20D,bbob|f16|d20,hho,generic_phase,4.0
+BBOB-20D,bbob|f16|d20,hho,no_novel_operator,2.8
+BBOB-20D,bbob|f16|d20,hho,root_mapped,1.2
+BBOB-20D,bbob|f16|d20,mpa,full,2.2
+BBOB-20D,bbob|f16|d20,mpa,generic_phase,2.4
+BBOB-20D,bbob|f16|d20,mpa,no_novel_operator,1.4
+BBOB-20D,bbob|f16|d20,mpa,root_mapped,4.0
+BBOB-20D,bbob|f16|d20,rime,full,1.0
+BBOB-20D,bbob|f16|d20,rime,generic_phase,3.0
+BBOB-20D,bbob|f16|d20,rime,no_novel_operator,2.0
+BBOB-20D,bbob|f16|d20,rime,root_mapped,4.0
+BBOB-20D,bbob|f16|d20,sma,full,4.0
+BBOB-20D,bbob|f16|d20,sma,generic_phase,2.2
+BBOB-20D,bbob|f16|d20,sma,no_novel_operator,2.8
+BBOB-20D,bbob|f16|d20,sma,root_mapped,1.0
+BBOB-20D,bbob|f16|d20,woa,full,2.0
+BBOB-20D,bbob|f16|d20,woa,generic_phase,1.0
+BBOB-20D,bbob|f16|d20,woa,no_novel_operator,3.0
+BBOB-20D,bbob|f16|d20,woa,root_mapped,4.0
+BBOB-20D,bbob|f17|d20,eo,full,3.0
+BBOB-20D,bbob|f17|d20,eo,generic_phase,2.8
+BBOB-20D,bbob|f17|d20,eo,no_novel_operator,1.8
+BBOB-20D,bbob|f17|d20,eo,root_mapped,2.4
+BBOB-20D,bbob|f17|d20,gwo,full,1.0
+BBOB-20D,bbob|f17|d20,gwo,generic_phase,2.8
+BBOB-20D,bbob|f17|d20,gwo,no_novel_operator,2.2
+BBOB-20D,bbob|f17|d20,gwo,root_mapped,4.0
+BBOB-20D,bbob|f17|d20,hho,full,2.2
+BBOB-20D,bbob|f17|d20,hho,generic_phase,3.4
+BBOB-20D,bbob|f17|d20,hho,no_novel_operator,3.4
+BBOB-20D,bbob|f17|d20,hho,root_mapped,1.0
+BBOB-20D,bbob|f17|d20,mpa,full,2.4
+BBOB-20D,bbob|f17|d20,mpa,generic_phase,2.6
+BBOB-20D,bbob|f17|d20,mpa,no_novel_operator,1.0
+BBOB-20D,bbob|f17|d20,mpa,root_mapped,4.0
+BBOB-20D,bbob|f17|d20,rime,full,1.0
+BBOB-20D,bbob|f17|d20,rime,generic_phase,3.0
+BBOB-20D,bbob|f17|d20,rime,no_novel_operator,2.0
+BBOB-20D,bbob|f17|d20,rime,root_mapped,4.0
+BBOB-20D,bbob|f17|d20,sma,full,3.0
+BBOB-20D,bbob|f17|d20,sma,generic_phase,2.4
+BBOB-20D,bbob|f17|d20,sma,no_novel_operator,3.6
+BBOB-20D,bbob|f17|d20,sma,root_mapped,1.0
+BBOB-20D,bbob|f17|d20,woa,full,1.0
+BBOB-20D,bbob|f17|d20,woa,generic_phase,2.0
+BBOB-20D,bbob|f17|d20,woa,no_novel_operator,3.0
+BBOB-20D,bbob|f17|d20,woa,root_mapped,4.0
+BBOB-20D,bbob|f18|d20,eo,full,2.0
+BBOB-20D,bbob|f18|d20,eo,generic_phase,3.6
+BBOB-20D,bbob|f18|d20,eo,no_novel_operator,1.8
+BBOB-20D,bbob|f18|d20,eo,root_mapped,2.6
+BBOB-20D,bbob|f18|d20,gwo,full,1.0
+BBOB-20D,bbob|f18|d20,gwo,generic_phase,2.2
+BBOB-20D,bbob|f18|d20,gwo,no_novel_operator,2.8
+BBOB-20D,bbob|f18|d20,gwo,root_mapped,4.0
+BBOB-20D,bbob|f18|d20,hho,full,2.0
+BBOB-20D,bbob|f18|d20,hho,generic_phase,3.6
+BBOB-20D,bbob|f18|d20,hho,no_novel_operator,3.4
+BBOB-20D,bbob|f18|d20,hho,root_mapped,1.0
+BBOB-20D,bbob|f18|d20,mpa,full,2.4
+BBOB-20D,bbob|f18|d20,mpa,generic_phase,2.6
+BBOB-20D,bbob|f18|d20,mpa,no_novel_operator,1.0
+BBOB-20D,bbob|f18|d20,mpa,root_mapped,4.0
+BBOB-20D,bbob|f18|d20,rime,full,1.0
+BBOB-20D,bbob|f18|d20,rime,generic_phase,3.0
+BBOB-20D,bbob|f18|d20,rime,no_novel_operator,2.0
+BBOB-20D,bbob|f18|d20,rime,root_mapped,4.0
+BBOB-20D,bbob|f18|d20,sma,full,3.2
+BBOB-20D,bbob|f18|d20,sma,generic_phase,2.0
+BBOB-20D,bbob|f18|d20,sma,no_novel_operator,3.8
+BBOB-20D,bbob|f18|d20,sma,root_mapped,1.0
+BBOB-20D,bbob|f18|d20,woa,full,1.4
+BBOB-20D,bbob|f18|d20,woa,generic_phase,1.6
+BBOB-20D,bbob|f18|d20,woa,no_novel_operator,3.0
+BBOB-20D,bbob|f18|d20,woa,root_mapped,4.0
+BBOB-20D,bbob|f19|d20,eo,full,1.8
+BBOB-20D,bbob|f19|d20,eo,generic_phase,2.2
+BBOB-20D,bbob|f19|d20,eo,no_novel_operator,2.0
+BBOB-20D,bbob|f19|d20,eo,root_mapped,4.0
+BBOB-20D,bbob|f19|d20,gwo,full,2.0
+BBOB-20D,bbob|f19|d20,gwo,generic_phase,3.0
+BBOB-20D,bbob|f19|d20,gwo,no_novel_operator,1.0
+BBOB-20D,bbob|f19|d20,gwo,root_mapped,4.0
+BBOB-20D,bbob|f19|d20,hho,full,2.0
+BBOB-20D,bbob|f19|d20,hho,generic_phase,3.0
+BBOB-20D,bbob|f19|d20,hho,no_novel_operator,4.0
+BBOB-20D,bbob|f19|d20,hho,root_mapped,1.0
+BBOB-20D,bbob|f19|d20,mpa,full,2.4
+BBOB-20D,bbob|f19|d20,mpa,generic_phase,2.6
+BBOB-20D,bbob|f19|d20,mpa,no_novel_operator,1.0
+BBOB-20D,bbob|f19|d20,mpa,root_mapped,4.0
+BBOB-20D,bbob|f19|d20,rime,full,1.0
+BBOB-20D,bbob|f19|d20,rime,generic_phase,2.6
+BBOB-20D,bbob|f19|d20,rime,no_novel_operator,2.4
+BBOB-20D,bbob|f19|d20,rime,root_mapped,4.0
+BBOB-20D,bbob|f19|d20,sma,full,3.0
+BBOB-20D,bbob|f19|d20,sma,generic_phase,2.0
+BBOB-20D,bbob|f19|d20,sma,no_novel_operator,4.0
+BBOB-20D,bbob|f19|d20,sma,root_mapped,1.0
+BBOB-20D,bbob|f19|d20,woa,full,2.0
+BBOB-20D,bbob|f19|d20,woa,generic_phase,1.0
+BBOB-20D,bbob|f19|d20,woa,no_novel_operator,3.0
+BBOB-20D,bbob|f19|d20,woa,root_mapped,4.0
+BBOB-20D,bbob|f1|d20,eo,full,3.2
+BBOB-20D,bbob|f1|d20,eo,generic_phase,3.2
+BBOB-20D,bbob|f1|d20,eo,no_novel_operator,1.4
+BBOB-20D,bbob|f1|d20,eo,root_mapped,2.2
+BBOB-20D,bbob|f1|d20,gwo,full,1.4
+BBOB-20D,bbob|f1|d20,gwo,generic_phase,2.0
+BBOB-20D,bbob|f1|d20,gwo,no_novel_operator,2.6
+BBOB-20D,bbob|f1|d20,gwo,root_mapped,4.0
+BBOB-20D,bbob|f1|d20,hho,full,1.2
+BBOB-20D,bbob|f1|d20,hho,generic_phase,3.0
+BBOB-20D,bbob|f1|d20,hho,no_novel_operator,4.0
+BBOB-20D,bbob|f1|d20,hho,root_mapped,1.8
+BBOB-20D,bbob|f1|d20,mpa,full,2.4
+BBOB-20D,bbob|f1|d20,mpa,generic_phase,2.6
+BBOB-20D,bbob|f1|d20,mpa,no_novel_operator,1.0
+BBOB-20D,bbob|f1|d20,mpa,root_mapped,4.0
+BBOB-20D,bbob|f1|d20,rime,full,1.0
+BBOB-20D,bbob|f1|d20,rime,generic_phase,3.0
+BBOB-20D,bbob|f1|d20,rime,no_novel_operator,2.0
+BBOB-20D,bbob|f1|d20,rime,root_mapped,4.0
+BBOB-20D,bbob|f1|d20,sma,full,3.0
+BBOB-20D,bbob|f1|d20,sma,generic_phase,2.0
+BBOB-20D,bbob|f1|d20,sma,no_novel_operator,4.0
+BBOB-20D,bbob|f1|d20,sma,root_mapped,1.0
+BBOB-20D,bbob|f1|d20,woa,full,1.6
+BBOB-20D,bbob|f1|d20,woa,generic_phase,1.4
+BBOB-20D,bbob|f1|d20,woa,no_novel_operator,3.0
+BBOB-20D,bbob|f1|d20,woa,root_mapped,4.0
+BBOB-20D,bbob|f20|d20,eo,full,1.4
+BBOB-20D,bbob|f20|d20,eo,generic_phase,2.2
+BBOB-20D,bbob|f20|d20,eo,no_novel_operator,2.4
+BBOB-20D,bbob|f20|d20,eo,root_mapped,4.0
+BBOB-20D,bbob|f20|d20,gwo,full,2.0
+BBOB-20D,bbob|f20|d20,gwo,generic_phase,1.0
+BBOB-20D,bbob|f20|d20,gwo,no_novel_operator,3.0
+BBOB-20D,bbob|f20|d20,gwo,root_mapped,4.0
+BBOB-20D,bbob|f20|d20,hho,full,2.2
+BBOB-20D,bbob|f20|d20,hho,generic_phase,2.8
+BBOB-20D,bbob|f20|d20,hho,no_novel_operator,4.0
+BBOB-20D,bbob|f20|d20,hho,root_mapped,1.0
+BBOB-20D,bbob|f20|d20,mpa,full,2.4
+BBOB-20D,bbob|f20|d20,mpa,generic_phase,2.6
+BBOB-20D,bbob|f20|d20,mpa,no_novel_operator,1.0
+BBOB-20D,bbob|f20|d20,mpa,root_mapped,4.0
+BBOB-20D,bbob|f20|d20,rime,full,1.2
+BBOB-20D,bbob|f20|d20,rime,generic_phase,3.0
+BBOB-20D,bbob|f20|d20,rime,no_novel_operator,1.8
+BBOB-20D,bbob|f20|d20,rime,root_mapped,4.0
+BBOB-20D,bbob|f20|d20,sma,full,3.0
+BBOB-20D,bbob|f20|d20,sma,generic_phase,2.0
+BBOB-20D,bbob|f20|d20,sma,no_novel_operator,4.0
+BBOB-20D,bbob|f20|d20,sma,root_mapped,1.0
+BBOB-20D,bbob|f20|d20,woa,full,2.0
+BBOB-20D,bbob|f20|d20,woa,generic_phase,1.0
+BBOB-20D,bbob|f20|d20,woa,no_novel_operator,3.0
+BBOB-20D,bbob|f20|d20,woa,root_mapped,4.0
+BBOB-20D,bbob|f21|d20,eo,full,2.8
+BBOB-20D,bbob|f21|d20,eo,generic_phase,4.0
+BBOB-20D,bbob|f21|d20,eo,no_novel_operator,1.6
+BBOB-20D,bbob|f21|d20,eo,root_mapped,1.6
+BBOB-20D,bbob|f21|d20,gwo,full,1.2
+BBOB-20D,bbob|f21|d20,gwo,generic_phase,3.0
+BBOB-20D,bbob|f21|d20,gwo,no_novel_operator,1.8
+BBOB-20D,bbob|f21|d20,gwo,root_mapped,4.0
+BBOB-20D,bbob|f21|d20,hho,full,1.4
+BBOB-20D,bbob|f21|d20,hho,generic_phase,3.4
+BBOB-20D,bbob|f21|d20,hho,no_novel_operator,3.6
+BBOB-20D,bbob|f21|d20,hho,root_mapped,1.6
+BBOB-20D,bbob|f21|d20,mpa,full,2.6
+BBOB-20D,bbob|f21|d20,mpa,generic_phase,2.2
+BBOB-20D,bbob|f21|d20,mpa,no_novel_operator,1.2
+BBOB-20D,bbob|f21|d20,mpa,root_mapped,4.0
+BBOB-20D,bbob|f21|d20,rime,full,1.8
+BBOB-20D,bbob|f21|d20,rime,generic_phase,2.8
+BBOB-20D,bbob|f21|d20,rime,no_novel_operator,1.4
+BBOB-20D,bbob|f21|d20,rime,root_mapped,4.0
+BBOB-20D,bbob|f21|d20,sma,full,3.0
+BBOB-20D,bbob|f21|d20,sma,generic_phase,2.0
+BBOB-20D,bbob|f21|d20,sma,no_novel_operator,4.0
+BBOB-20D,bbob|f21|d20,sma,root_mapped,1.0
+BBOB-20D,bbob|f21|d20,woa,full,1.0
+BBOB-20D,bbob|f21|d20,woa,generic_phase,2.0
+BBOB-20D,bbob|f21|d20,woa,no_novel_operator,3.0
+BBOB-20D,bbob|f21|d20,woa,root_mapped,4.0
+BBOB-20D,bbob|f22|d20,eo,full,3.0
+BBOB-20D,bbob|f22|d20,eo,generic_phase,4.0
+BBOB-20D,bbob|f22|d20,eo,no_novel_operator,1.2
+BBOB-20D,bbob|f22|d20,eo,root_mapped,1.8
+BBOB-20D,bbob|f22|d20,gwo,full,1.2
+BBOB-20D,bbob|f22|d20,gwo,generic_phase,3.0
+BBOB-20D,bbob|f22|d20,gwo,no_novel_operator,1.8
+BBOB-20D,bbob|f22|d20,gwo,root_mapped,4.0
+BBOB-20D,bbob|f22|d20,hho,full,1.6
+BBOB-20D,bbob|f22|d20,hho,generic_phase,3.2
+BBOB-20D,bbob|f22|d20,hho,no_novel_operator,3.8
+BBOB-20D,bbob|f22|d20,hho,root_mapped,1.4
+BBOB-20D,bbob|f22|d20,mpa,full,2.2
+BBOB-20D,bbob|f22|d20,mpa,generic_phase,2.4
+BBOB-20D,bbob|f22|d20,mpa,no_novel_operator,1.4
+BBOB-20D,bbob|f22|d20,mpa,root_mapped,4.0
+BBOB-20D,bbob|f22|d20,rime,full,1.2
+BBOB-20D,bbob|f22|d20,rime,generic_phase,3.0
+BBOB-20D,bbob|f22|d20,rime,no_novel_operator,1.8
+BBOB-20D,bbob|f22|d20,rime,root_mapped,4.0
+BBOB-20D,bbob|f22|d20,sma,full,3.4
+BBOB-20D,bbob|f22|d20,sma,generic_phase,2.0
+BBOB-20D,bbob|f22|d20,sma,no_novel_operator,3.6
+BBOB-20D,bbob|f22|d20,sma,root_mapped,1.0
+BBOB-20D,bbob|f22|d20,woa,full,1.2
+BBOB-20D,bbob|f22|d20,woa,generic_phase,1.8
+BBOB-20D,bbob|f22|d20,woa,no_novel_operator,3.0
+BBOB-20D,bbob|f22|d20,woa,root_mapped,4.0
+BBOB-20D,bbob|f23|d20,eo,full,3.4
+BBOB-20D,bbob|f23|d20,eo,generic_phase,3.6
+BBOB-20D,bbob|f23|d20,eo,no_novel_operator,1.4
+BBOB-20D,bbob|f23|d20,eo,root_mapped,1.6
+BBOB-20D,bbob|f23|d20,gwo,full,2.8
+BBOB-20D,bbob|f23|d20,gwo,generic_phase,1.0
+BBOB-20D,bbob|f23|d20,gwo,no_novel_operator,2.2
+BBOB-20D,bbob|f23|d20,gwo,root_mapped,4.0
+BBOB-20D,bbob|f23|d20,hho,full,3.2
+BBOB-20D,bbob|f23|d20,hho,generic_phase,3.8
+BBOB-20D,bbob|f23|d20,hho,no_novel_operator,2.0
+BBOB-20D,bbob|f23|d20,hho,root_mapped,1.0
+BBOB-20D,bbob|f23|d20,mpa,full,3.0
+BBOB-20D,bbob|f23|d20,mpa,generic_phase,1.8
+BBOB-20D,bbob|f23|d20,mpa,no_novel_operator,1.2
+BBOB-20D,bbob|f23|d20,mpa,root_mapped,4.0
+BBOB-20D,bbob|f23|d20,rime,full,1.0
+BBOB-20D,bbob|f23|d20,rime,generic_phase,3.0
+BBOB-20D,bbob|f23|d20,rime,no_novel_operator,2.0
+BBOB-20D,bbob|f23|d20,rime,root_mapped,4.0
+BBOB-20D,bbob|f23|d20,sma,full,3.4
+BBOB-20D,bbob|f23|d20,sma,generic_phase,3.2
+BBOB-20D,bbob|f23|d20,sma,no_novel_operator,2.4
+BBOB-20D,bbob|f23|d20,sma,root_mapped,1.0
+BBOB-20D,bbob|f23|d20,woa,full,2.0
+BBOB-20D,bbob|f23|d20,woa,generic_phase,1.0
+BBOB-20D,bbob|f23|d20,woa,no_novel_operator,3.0
+BBOB-20D,bbob|f23|d20,woa,root_mapped,4.0
+BBOB-20D,bbob|f24|d20,eo,full,1.4
+BBOB-20D,bbob|f24|d20,eo,generic_phase,2.0
+BBOB-20D,bbob|f24|d20,eo,no_novel_operator,2.6
+BBOB-20D,bbob|f24|d20,eo,root_mapped,4.0
+BBOB-20D,bbob|f24|d20,gwo,full,2.4
+BBOB-20D,bbob|f24|d20,gwo,generic_phase,1.0
+BBOB-20D,bbob|f24|d20,gwo,no_novel_operator,2.6
+BBOB-20D,bbob|f24|d20,gwo,root_mapped,4.0
+BBOB-20D,bbob|f24|d20,hho,full,2.0
+BBOB-20D,bbob|f24|d20,hho,generic_phase,3.0
+BBOB-20D,bbob|f24|d20,hho,no_novel_operator,4.0
+BBOB-20D,bbob|f24|d20,hho,root_mapped,1.0
+BBOB-20D,bbob|f24|d20,mpa,full,2.8
+BBOB-20D,bbob|f24|d20,mpa,generic_phase,2.2
+BBOB-20D,bbob|f24|d20,mpa,no_novel_operator,1.0
+BBOB-20D,bbob|f24|d20,mpa,root_mapped,4.0
+BBOB-20D,bbob|f24|d20,rime,full,1.0
+BBOB-20D,bbob|f24|d20,rime,generic_phase,3.0
+BBOB-20D,bbob|f24|d20,rime,no_novel_operator,2.0
+BBOB-20D,bbob|f24|d20,rime,root_mapped,4.0
+BBOB-20D,bbob|f24|d20,sma,full,3.0
+BBOB-20D,bbob|f24|d20,sma,generic_phase,2.0
+BBOB-20D,bbob|f24|d20,sma,no_novel_operator,4.0
+BBOB-20D,bbob|f24|d20,sma,root_mapped,1.0
+BBOB-20D,bbob|f24|d20,woa,full,2.0
+BBOB-20D,bbob|f24|d20,woa,generic_phase,1.0
+BBOB-20D,bbob|f24|d20,woa,no_novel_operator,3.0
+BBOB-20D,bbob|f24|d20,woa,root_mapped,4.0
+BBOB-20D,bbob|f2|d20,eo,full,3.4
+BBOB-20D,bbob|f2|d20,eo,generic_phase,3.6
+BBOB-20D,bbob|f2|d20,eo,no_novel_operator,1.8
+BBOB-20D,bbob|f2|d20,eo,root_mapped,1.2
+BBOB-20D,bbob|f2|d20,gwo,full,3.0
+BBOB-20D,bbob|f2|d20,gwo,generic_phase,1.6
+BBOB-20D,bbob|f2|d20,gwo,no_novel_operator,1.4
+BBOB-20D,bbob|f2|d20,gwo,root_mapped,4.0
+BBOB-20D,bbob|f2|d20,hho,full,1.2
+BBOB-20D,bbob|f2|d20,hho,generic_phase,3.0
+BBOB-20D,bbob|f2|d20,hho,no_novel_operator,4.0
+BBOB-20D,bbob|f2|d20,hho,root_mapped,1.8
+BBOB-20D,bbob|f2|d20,mpa,full,2.4
+BBOB-20D,bbob|f2|d20,mpa,generic_phase,2.0
+BBOB-20D,bbob|f2|d20,mpa,no_novel_operator,1.6
+BBOB-20D,bbob|f2|d20,mpa,root_mapped,4.0
+BBOB-20D,bbob|f2|d20,rime,full,1.0
+BBOB-20D,bbob|f2|d20,rime,generic_phase,3.0
+BBOB-20D,bbob|f2|d20,rime,no_novel_operator,2.0
+BBOB-20D,bbob|f2|d20,rime,root_mapped,4.0
+BBOB-20D,bbob|f2|d20,sma,full,3.6
+BBOB-20D,bbob|f2|d20,sma,generic_phase,1.4
+BBOB-20D,bbob|f2|d20,sma,no_novel_operator,3.4
+BBOB-20D,bbob|f2|d20,sma,root_mapped,1.6
+BBOB-20D,bbob|f2|d20,woa,full,1.8
+BBOB-20D,bbob|f2|d20,woa,generic_phase,1.2
+BBOB-20D,bbob|f2|d20,woa,no_novel_operator,3.0
+BBOB-20D,bbob|f2|d20,woa,root_mapped,4.0
+BBOB-20D,bbob|f3|d20,eo,full,3.4
+BBOB-20D,bbob|f3|d20,eo,generic_phase,3.6
+BBOB-20D,bbob|f3|d20,eo,no_novel_operator,1.4
+BBOB-20D,bbob|f3|d20,eo,root_mapped,1.6
+BBOB-20D,bbob|f3|d20,gwo,full,1.6
+BBOB-20D,bbob|f3|d20,gwo,generic_phase,1.6
+BBOB-20D,bbob|f3|d20,gwo,no_novel_operator,2.8
+BBOB-20D,bbob|f3|d20,gwo,root_mapped,4.0
+BBOB-20D,bbob|f3|d20,hho,full,2.0
+BBOB-20D,bbob|f3|d20,hho,generic_phase,3.2
+BBOB-20D,bbob|f3|d20,hho,no_novel_operator,3.8
+BBOB-20D,bbob|f3|d20,hho,root_mapped,1.0
+BBOB-20D,bbob|f3|d20,mpa,full,2.4
+BBOB-20D,bbob|f3|d20,mpa,generic_phase,2.6
+BBOB-20D,bbob|f3|d20,mpa,no_novel_operator,1.0
+BBOB-20D,bbob|f3|d20,mpa,root_mapped,4.0
+BBOB-20D,bbob|f3|d20,rime,full,1.0
+BBOB-20D,bbob|f3|d20,rime,generic_phase,3.0
+BBOB-20D,bbob|f3|d20,rime,no_novel_operator,2.0
+BBOB-20D,bbob|f3|d20,rime,root_mapped,4.0
+BBOB-20D,bbob|f3|d20,sma,full,3.2
+BBOB-20D,bbob|f3|d20,sma,generic_phase,2.0
+BBOB-20D,bbob|f3|d20,sma,no_novel_operator,3.8
+BBOB-20D,bbob|f3|d20,sma,root_mapped,1.0
+BBOB-20D,bbob|f3|d20,woa,full,1.4
+BBOB-20D,bbob|f3|d20,woa,generic_phase,1.6
+BBOB-20D,bbob|f3|d20,woa,no_novel_operator,3.0
+BBOB-20D,bbob|f3|d20,woa,root_mapped,4.0
+BBOB-20D,bbob|f4|d20,eo,full,3.4
+BBOB-20D,bbob|f4|d20,eo,generic_phase,2.8
+BBOB-20D,bbob|f4|d20,eo,no_novel_operator,2.0
+BBOB-20D,bbob|f4|d20,eo,root_mapped,1.8
+BBOB-20D,bbob|f4|d20,gwo,full,1.0
+BBOB-20D,bbob|f4|d20,gwo,generic_phase,2.8
+BBOB-20D,bbob|f4|d20,gwo,no_novel_operator,2.2
+BBOB-20D,bbob|f4|d20,gwo,root_mapped,4.0
+BBOB-20D,bbob|f4|d20,hho,full,2.0
+BBOB-20D,bbob|f4|d20,hho,generic_phase,3.0
+BBOB-20D,bbob|f4|d20,hho,no_novel_operator,4.0
+BBOB-20D,bbob|f4|d20,hho,root_mapped,1.0
+BBOB-20D,bbob|f4|d20,mpa,full,2.6
+BBOB-20D,bbob|f4|d20,mpa,generic_phase,2.4
+BBOB-20D,bbob|f4|d20,mpa,no_novel_operator,1.0
+BBOB-20D,bbob|f4|d20,mpa,root_mapped,4.0
+BBOB-20D,bbob|f4|d20,rime,full,1.0
+BBOB-20D,bbob|f4|d20,rime,generic_phase,3.0
+BBOB-20D,bbob|f4|d20,rime,no_novel_operator,2.0
+BBOB-20D,bbob|f4|d20,rime,root_mapped,4.0
+BBOB-20D,bbob|f4|d20,sma,full,3.0
+BBOB-20D,bbob|f4|d20,sma,generic_phase,2.0
+BBOB-20D,bbob|f4|d20,sma,no_novel_operator,4.0
+BBOB-20D,bbob|f4|d20,sma,root_mapped,1.0
+BBOB-20D,bbob|f4|d20,woa,full,1.2
+BBOB-20D,bbob|f4|d20,woa,generic_phase,1.8
+BBOB-20D,bbob|f4|d20,woa,no_novel_operator,3.0
+BBOB-20D,bbob|f4|d20,woa,root_mapped,4.0
+BBOB-20D,bbob|f5|d20,eo,full,3.4
+BBOB-20D,bbob|f5|d20,eo,generic_phase,3.6
+BBOB-20D,bbob|f5|d20,eo,no_novel_operator,2.0
+BBOB-20D,bbob|f5|d20,eo,root_mapped,1.0
+BBOB-20D,bbob|f5|d20,gwo,full,2.0
+BBOB-20D,bbob|f5|d20,gwo,generic_phase,3.0
+BBOB-20D,bbob|f5|d20,gwo,no_novel_operator,1.0
+BBOB-20D,bbob|f5|d20,gwo,root_mapped,4.0
+BBOB-20D,bbob|f5|d20,hho,full,1.0
+BBOB-20D,bbob|f5|d20,hho,generic_phase,2.0
+BBOB-20D,bbob|f5|d20,hho,no_novel_operator,3.2
+BBOB-20D,bbob|f5|d20,hho,root_mapped,3.8
+BBOB-20D,bbob|f5|d20,mpa,full,1.5
+BBOB-20D,bbob|f5|d20,mpa,generic_phase,1.5
+BBOB-20D,bbob|f5|d20,mpa,no_novel_operator,3.0
+BBOB-20D,bbob|f5|d20,mpa,root_mapped,4.0
+BBOB-20D,bbob|f5|d20,rime,full,1.0
+BBOB-20D,bbob|f5|d20,rime,generic_phase,3.0
+BBOB-20D,bbob|f5|d20,rime,no_novel_operator,2.0
+BBOB-20D,bbob|f5|d20,rime,root_mapped,4.0
+BBOB-20D,bbob|f5|d20,sma,full,2.6
+BBOB-20D,bbob|f5|d20,sma,generic_phase,2.2
+BBOB-20D,bbob|f5|d20,sma,no_novel_operator,1.2
+BBOB-20D,bbob|f5|d20,sma,root_mapped,4.0
+BBOB-20D,bbob|f5|d20,woa,full,1.5
+BBOB-20D,bbob|f5|d20,woa,generic_phase,1.5
+BBOB-20D,bbob|f5|d20,woa,no_novel_operator,3.0
+BBOB-20D,bbob|f5|d20,woa,root_mapped,4.0
+BBOB-20D,bbob|f6|d20,eo,full,2.2
+BBOB-20D,bbob|f6|d20,eo,generic_phase,4.0
+BBOB-20D,bbob|f6|d20,eo,no_novel_operator,2.4
+BBOB-20D,bbob|f6|d20,eo,root_mapped,1.4
+BBOB-20D,bbob|f6|d20,gwo,full,1.0
+BBOB-20D,bbob|f6|d20,gwo,generic_phase,2.6
+BBOB-20D,bbob|f6|d20,gwo,no_novel_operator,2.4
+BBOB-20D,bbob|f6|d20,gwo,root_mapped,4.0
+BBOB-20D,bbob|f6|d20,hho,full,1.2
+BBOB-20D,bbob|f6|d20,hho,generic_phase,3.6
+BBOB-20D,bbob|f6|d20,hho,no_novel_operator,3.4
+BBOB-20D,bbob|f6|d20,hho,root_mapped,1.8
+BBOB-20D,bbob|f6|d20,mpa,full,2.2
+BBOB-20D,bbob|f6|d20,mpa,generic_phase,2.4
+BBOB-20D,bbob|f6|d20,mpa,no_novel_operator,1.4
+BBOB-20D,bbob|f6|d20,mpa,root_mapped,4.0
+BBOB-20D,bbob|f6|d20,rime,full,1.0
+BBOB-20D,bbob|f6|d20,rime,generic_phase,3.0
+BBOB-20D,bbob|f6|d20,rime,no_novel_operator,2.0
+BBOB-20D,bbob|f6|d20,rime,root_mapped,4.0
+BBOB-20D,bbob|f6|d20,sma,full,2.6
+BBOB-20D,bbob|f6|d20,sma,generic_phase,3.4
+BBOB-20D,bbob|f6|d20,sma,no_novel_operator,1.0
+BBOB-20D,bbob|f6|d20,sma,root_mapped,3.0
+BBOB-20D,bbob|f6|d20,woa,full,2.0
+BBOB-20D,bbob|f6|d20,woa,generic_phase,1.0
+BBOB-20D,bbob|f6|d20,woa,no_novel_operator,3.0
+BBOB-20D,bbob|f6|d20,woa,root_mapped,4.0
+BBOB-20D,bbob|f7|d20,eo,full,2.6
+BBOB-20D,bbob|f7|d20,eo,generic_phase,3.6
+BBOB-20D,bbob|f7|d20,eo,no_novel_operator,2.0
+BBOB-20D,bbob|f7|d20,eo,root_mapped,1.8
+BBOB-20D,bbob|f7|d20,gwo,full,1.6
+BBOB-20D,bbob|f7|d20,gwo,generic_phase,1.6
+BBOB-20D,bbob|f7|d20,gwo,no_novel_operator,2.8
+BBOB-20D,bbob|f7|d20,gwo,root_mapped,4.0
+BBOB-20D,bbob|f7|d20,hho,full,1.6
+BBOB-20D,bbob|f7|d20,hho,generic_phase,3.2
+BBOB-20D,bbob|f7|d20,hho,no_novel_operator,3.8
+BBOB-20D,bbob|f7|d20,hho,root_mapped,1.4
+BBOB-20D,bbob|f7|d20,mpa,full,2.6
+BBOB-20D,bbob|f7|d20,mpa,generic_phase,2.4
+BBOB-20D,bbob|f7|d20,mpa,no_novel_operator,1.0
+BBOB-20D,bbob|f7|d20,mpa,root_mapped,4.0
+BBOB-20D,bbob|f7|d20,rime,full,1.0
+BBOB-20D,bbob|f7|d20,rime,generic_phase,3.0
+BBOB-20D,bbob|f7|d20,rime,no_novel_operator,2.0
+BBOB-20D,bbob|f7|d20,rime,root_mapped,4.0
+BBOB-20D,bbob|f7|d20,sma,full,3.2
+BBOB-20D,bbob|f7|d20,sma,generic_phase,2.0
+BBOB-20D,bbob|f7|d20,sma,no_novel_operator,3.8
+BBOB-20D,bbob|f7|d20,sma,root_mapped,1.0
+BBOB-20D,bbob|f7|d20,woa,full,2.0
+BBOB-20D,bbob|f7|d20,woa,generic_phase,1.0
+BBOB-20D,bbob|f7|d20,woa,no_novel_operator,3.0
+BBOB-20D,bbob|f7|d20,woa,root_mapped,4.0
+BBOB-20D,bbob|f8|d20,eo,full,1.4
+BBOB-20D,bbob|f8|d20,eo,generic_phase,2.4
+BBOB-20D,bbob|f8|d20,eo,no_novel_operator,2.2
+BBOB-20D,bbob|f8|d20,eo,root_mapped,4.0
+BBOB-20D,bbob|f8|d20,gwo,full,1.2
+BBOB-20D,bbob|f8|d20,gwo,generic_phase,2.2
+BBOB-20D,bbob|f8|d20,gwo,no_novel_operator,2.6
+BBOB-20D,bbob|f8|d20,gwo,root_mapped,4.0
+BBOB-20D,bbob|f8|d20,hho,full,2.2
+BBOB-20D,bbob|f8|d20,hho,generic_phase,2.8
+BBOB-20D,bbob|f8|d20,hho,no_novel_operator,4.0
+BBOB-20D,bbob|f8|d20,hho,root_mapped,1.0
+BBOB-20D,bbob|f8|d20,mpa,full,2.4
+BBOB-20D,bbob|f8|d20,mpa,generic_phase,2.6
+BBOB-20D,bbob|f8|d20,mpa,no_novel_operator,1.0
+BBOB-20D,bbob|f8|d20,mpa,root_mapped,4.0
+BBOB-20D,bbob|f8|d20,rime,full,1.6
+BBOB-20D,bbob|f8|d20,rime,generic_phase,3.0
+BBOB-20D,bbob|f8|d20,rime,no_novel_operator,1.4
+BBOB-20D,bbob|f8|d20,rime,root_mapped,4.0
+BBOB-20D,bbob|f8|d20,sma,full,3.0
+BBOB-20D,bbob|f8|d20,sma,generic_phase,2.0
+BBOB-20D,bbob|f8|d20,sma,no_novel_operator,4.0
+BBOB-20D,bbob|f8|d20,sma,root_mapped,1.0
+BBOB-20D,bbob|f8|d20,woa,full,1.8
+BBOB-20D,bbob|f8|d20,woa,generic_phase,1.2
+BBOB-20D,bbob|f8|d20,woa,no_novel_operator,3.0
+BBOB-20D,bbob|f8|d20,woa,root_mapped,4.0
+BBOB-20D,bbob|f9|d20,eo,full,2.0
+BBOB-20D,bbob|f9|d20,eo,generic_phase,1.0
+BBOB-20D,bbob|f9|d20,eo,no_novel_operator,3.0
+BBOB-20D,bbob|f9|d20,eo,root_mapped,4.0
+BBOB-20D,bbob|f9|d20,gwo,full,1.0
+BBOB-20D,bbob|f9|d20,gwo,generic_phase,3.0
+BBOB-20D,bbob|f9|d20,gwo,no_novel_operator,2.0
+BBOB-20D,bbob|f9|d20,gwo,root_mapped,4.0
+BBOB-20D,bbob|f9|d20,hho,full,2.0
+BBOB-20D,bbob|f9|d20,hho,generic_phase,3.0
+BBOB-20D,bbob|f9|d20,hho,no_novel_operator,4.0
+BBOB-20D,bbob|f9|d20,hho,root_mapped,1.0
+BBOB-20D,bbob|f9|d20,mpa,full,2.4
+BBOB-20D,bbob|f9|d20,mpa,generic_phase,2.2
+BBOB-20D,bbob|f9|d20,mpa,no_novel_operator,1.4
+BBOB-20D,bbob|f9|d20,mpa,root_mapped,4.0
+BBOB-20D,bbob|f9|d20,rime,full,1.4
+BBOB-20D,bbob|f9|d20,rime,generic_phase,3.0
+BBOB-20D,bbob|f9|d20,rime,no_novel_operator,1.6
+BBOB-20D,bbob|f9|d20,rime,root_mapped,4.0
+BBOB-20D,bbob|f9|d20,sma,full,3.0
+BBOB-20D,bbob|f9|d20,sma,generic_phase,1.0
+BBOB-20D,bbob|f9|d20,sma,no_novel_operator,4.0
+BBOB-20D,bbob|f9|d20,sma,root_mapped,2.0
+BBOB-20D,bbob|f9|d20,woa,full,2.0
+BBOB-20D,bbob|f9|d20,woa,generic_phase,1.0
+BBOB-20D,bbob|f9|d20,woa,no_novel_operator,3.0
+BBOB-20D,bbob|f9|d20,woa,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f10|d10,eo,full,2.0
+CEC 2017,cec2017|cec2017_f10|d10,eo,generic_phase,3.0
+CEC 2017,cec2017|cec2017_f10|d10,eo,no_novel_operator,1.0
+CEC 2017,cec2017|cec2017_f10|d10,eo,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f10|d10,gwo,full,2.0
+CEC 2017,cec2017|cec2017_f10|d10,gwo,generic_phase,3.0
+CEC 2017,cec2017|cec2017_f10|d10,gwo,no_novel_operator,1.0
+CEC 2017,cec2017|cec2017_f10|d10,gwo,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f10|d10,hho,full,2.0
+CEC 2017,cec2017|cec2017_f10|d10,hho,generic_phase,3.0
+CEC 2017,cec2017|cec2017_f10|d10,hho,no_novel_operator,4.0
+CEC 2017,cec2017|cec2017_f10|d10,hho,root_mapped,1.0
+CEC 2017,cec2017|cec2017_f10|d10,mpa,full,3.0
+CEC 2017,cec2017|cec2017_f10|d10,mpa,generic_phase,1.0
+CEC 2017,cec2017|cec2017_f10|d10,mpa,no_novel_operator,2.0
+CEC 2017,cec2017|cec2017_f10|d10,mpa,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f10|d10,rime,full,1.0
+CEC 2017,cec2017|cec2017_f10|d10,rime,generic_phase,3.0
+CEC 2017,cec2017|cec2017_f10|d10,rime,no_novel_operator,2.0
+CEC 2017,cec2017|cec2017_f10|d10,rime,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f10|d10,sma,full,4.0
+CEC 2017,cec2017|cec2017_f10|d10,sma,generic_phase,2.0
+CEC 2017,cec2017|cec2017_f10|d10,sma,no_novel_operator,3.0
+CEC 2017,cec2017|cec2017_f10|d10,sma,root_mapped,1.0
+CEC 2017,cec2017|cec2017_f10|d10,woa,full,2.0
+CEC 2017,cec2017|cec2017_f10|d10,woa,generic_phase,1.0
+CEC 2017,cec2017|cec2017_f10|d10,woa,no_novel_operator,3.0
+CEC 2017,cec2017|cec2017_f10|d10,woa,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f10|d30,eo,full,3.0
+CEC 2017,cec2017|cec2017_f10|d30,eo,generic_phase,4.0
+CEC 2017,cec2017|cec2017_f10|d30,eo,no_novel_operator,2.0
+CEC 2017,cec2017|cec2017_f10|d30,eo,root_mapped,1.0
+CEC 2017,cec2017|cec2017_f10|d30,gwo,full,2.0
+CEC 2017,cec2017|cec2017_f10|d30,gwo,generic_phase,1.0
+CEC 2017,cec2017|cec2017_f10|d30,gwo,no_novel_operator,3.0
+CEC 2017,cec2017|cec2017_f10|d30,gwo,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f10|d30,hho,full,1.0
+CEC 2017,cec2017|cec2017_f10|d30,hho,generic_phase,3.0
+CEC 2017,cec2017|cec2017_f10|d30,hho,no_novel_operator,4.0
+CEC 2017,cec2017|cec2017_f10|d30,hho,root_mapped,2.0
+CEC 2017,cec2017|cec2017_f10|d30,mpa,full,2.0
+CEC 2017,cec2017|cec2017_f10|d30,mpa,generic_phase,3.0
+CEC 2017,cec2017|cec2017_f10|d30,mpa,no_novel_operator,1.0
+CEC 2017,cec2017|cec2017_f10|d30,mpa,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f10|d30,rime,full,1.0
+CEC 2017,cec2017|cec2017_f10|d30,rime,generic_phase,3.0
+CEC 2017,cec2017|cec2017_f10|d30,rime,no_novel_operator,2.0
+CEC 2017,cec2017|cec2017_f10|d30,rime,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f10|d30,sma,full,3.0
+CEC 2017,cec2017|cec2017_f10|d30,sma,generic_phase,1.0
+CEC 2017,cec2017|cec2017_f10|d30,sma,no_novel_operator,2.0
+CEC 2017,cec2017|cec2017_f10|d30,sma,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f10|d30,woa,full,1.0
+CEC 2017,cec2017|cec2017_f10|d30,woa,generic_phase,2.0
+CEC 2017,cec2017|cec2017_f10|d30,woa,no_novel_operator,3.0
+CEC 2017,cec2017|cec2017_f10|d30,woa,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f11|d10,eo,full,3.0
+CEC 2017,cec2017|cec2017_f11|d10,eo,generic_phase,4.0
+CEC 2017,cec2017|cec2017_f11|d10,eo,no_novel_operator,2.0
+CEC 2017,cec2017|cec2017_f11|d10,eo,root_mapped,1.0
+CEC 2017,cec2017|cec2017_f11|d10,gwo,full,2.0
+CEC 2017,cec2017|cec2017_f11|d10,gwo,generic_phase,3.0
+CEC 2017,cec2017|cec2017_f11|d10,gwo,no_novel_operator,1.0
+CEC 2017,cec2017|cec2017_f11|d10,gwo,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f11|d10,hho,full,2.0
+CEC 2017,cec2017|cec2017_f11|d10,hho,generic_phase,3.0
+CEC 2017,cec2017|cec2017_f11|d10,hho,no_novel_operator,4.0
+CEC 2017,cec2017|cec2017_f11|d10,hho,root_mapped,1.0
+CEC 2017,cec2017|cec2017_f11|d10,mpa,full,2.0
+CEC 2017,cec2017|cec2017_f11|d10,mpa,generic_phase,1.0
+CEC 2017,cec2017|cec2017_f11|d10,mpa,no_novel_operator,3.0
+CEC 2017,cec2017|cec2017_f11|d10,mpa,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f11|d10,rime,full,1.0
+CEC 2017,cec2017|cec2017_f11|d10,rime,generic_phase,3.0
+CEC 2017,cec2017|cec2017_f11|d10,rime,no_novel_operator,2.0
+CEC 2017,cec2017|cec2017_f11|d10,rime,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f11|d10,sma,full,4.0
+CEC 2017,cec2017|cec2017_f11|d10,sma,generic_phase,1.0
+CEC 2017,cec2017|cec2017_f11|d10,sma,no_novel_operator,3.0
+CEC 2017,cec2017|cec2017_f11|d10,sma,root_mapped,2.0
+CEC 2017,cec2017|cec2017_f11|d10,woa,full,1.0
+CEC 2017,cec2017|cec2017_f11|d10,woa,generic_phase,2.0
+CEC 2017,cec2017|cec2017_f11|d10,woa,no_novel_operator,3.0
+CEC 2017,cec2017|cec2017_f11|d10,woa,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f11|d30,eo,full,3.0
+CEC 2017,cec2017|cec2017_f11|d30,eo,generic_phase,4.0
+CEC 2017,cec2017|cec2017_f11|d30,eo,no_novel_operator,1.0
+CEC 2017,cec2017|cec2017_f11|d30,eo,root_mapped,2.0
+CEC 2017,cec2017|cec2017_f11|d30,gwo,full,2.0
+CEC 2017,cec2017|cec2017_f11|d30,gwo,generic_phase,1.0
+CEC 2017,cec2017|cec2017_f11|d30,gwo,no_novel_operator,3.0
+CEC 2017,cec2017|cec2017_f11|d30,gwo,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f11|d30,hho,full,1.0
+CEC 2017,cec2017|cec2017_f11|d30,hho,generic_phase,4.0
+CEC 2017,cec2017|cec2017_f11|d30,hho,no_novel_operator,3.0
+CEC 2017,cec2017|cec2017_f11|d30,hho,root_mapped,2.0
+CEC 2017,cec2017|cec2017_f11|d30,mpa,full,3.0
+CEC 2017,cec2017|cec2017_f11|d30,mpa,generic_phase,2.0
+CEC 2017,cec2017|cec2017_f11|d30,mpa,no_novel_operator,1.0
+CEC 2017,cec2017|cec2017_f11|d30,mpa,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f11|d30,rime,full,1.0
+CEC 2017,cec2017|cec2017_f11|d30,rime,generic_phase,3.0
+CEC 2017,cec2017|cec2017_f11|d30,rime,no_novel_operator,2.0
+CEC 2017,cec2017|cec2017_f11|d30,rime,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f11|d30,sma,full,3.0
+CEC 2017,cec2017|cec2017_f11|d30,sma,generic_phase,2.0
+CEC 2017,cec2017|cec2017_f11|d30,sma,no_novel_operator,4.0
+CEC 2017,cec2017|cec2017_f11|d30,sma,root_mapped,1.0
+CEC 2017,cec2017|cec2017_f11|d30,woa,full,2.0
+CEC 2017,cec2017|cec2017_f11|d30,woa,generic_phase,1.0
+CEC 2017,cec2017|cec2017_f11|d30,woa,no_novel_operator,3.0
+CEC 2017,cec2017|cec2017_f11|d30,woa,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f12|d10,eo,full,3.0
+CEC 2017,cec2017|cec2017_f12|d10,eo,generic_phase,4.0
+CEC 2017,cec2017|cec2017_f12|d10,eo,no_novel_operator,1.0
+CEC 2017,cec2017|cec2017_f12|d10,eo,root_mapped,2.0
+CEC 2017,cec2017|cec2017_f12|d10,gwo,full,2.0
+CEC 2017,cec2017|cec2017_f12|d10,gwo,generic_phase,1.0
+CEC 2017,cec2017|cec2017_f12|d10,gwo,no_novel_operator,3.0
+CEC 2017,cec2017|cec2017_f12|d10,gwo,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f12|d10,hho,full,1.0
+CEC 2017,cec2017|cec2017_f12|d10,hho,generic_phase,3.0
+CEC 2017,cec2017|cec2017_f12|d10,hho,no_novel_operator,4.0
+CEC 2017,cec2017|cec2017_f12|d10,hho,root_mapped,2.0
+CEC 2017,cec2017|cec2017_f12|d10,mpa,full,1.0
+CEC 2017,cec2017|cec2017_f12|d10,mpa,generic_phase,3.0
+CEC 2017,cec2017|cec2017_f12|d10,mpa,no_novel_operator,2.0
+CEC 2017,cec2017|cec2017_f12|d10,mpa,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f12|d10,rime,full,1.0
+CEC 2017,cec2017|cec2017_f12|d10,rime,generic_phase,3.0
+CEC 2017,cec2017|cec2017_f12|d10,rime,no_novel_operator,2.0
+CEC 2017,cec2017|cec2017_f12|d10,rime,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f12|d10,sma,full,4.0
+CEC 2017,cec2017|cec2017_f12|d10,sma,generic_phase,1.0
+CEC 2017,cec2017|cec2017_f12|d10,sma,no_novel_operator,3.0
+CEC 2017,cec2017|cec2017_f12|d10,sma,root_mapped,2.0
+CEC 2017,cec2017|cec2017_f12|d10,woa,full,2.0
+CEC 2017,cec2017|cec2017_f12|d10,woa,generic_phase,1.0
+CEC 2017,cec2017|cec2017_f12|d10,woa,no_novel_operator,3.0
+CEC 2017,cec2017|cec2017_f12|d10,woa,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f12|d30,eo,full,4.0
+CEC 2017,cec2017|cec2017_f12|d30,eo,generic_phase,3.0
+CEC 2017,cec2017|cec2017_f12|d30,eo,no_novel_operator,2.0
+CEC 2017,cec2017|cec2017_f12|d30,eo,root_mapped,1.0
+CEC 2017,cec2017|cec2017_f12|d30,gwo,full,1.0
+CEC 2017,cec2017|cec2017_f12|d30,gwo,generic_phase,3.0
+CEC 2017,cec2017|cec2017_f12|d30,gwo,no_novel_operator,2.0
+CEC 2017,cec2017|cec2017_f12|d30,gwo,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f12|d30,hho,full,1.0
+CEC 2017,cec2017|cec2017_f12|d30,hho,generic_phase,3.0
+CEC 2017,cec2017|cec2017_f12|d30,hho,no_novel_operator,4.0
+CEC 2017,cec2017|cec2017_f12|d30,hho,root_mapped,2.0
+CEC 2017,cec2017|cec2017_f12|d30,mpa,full,3.0
+CEC 2017,cec2017|cec2017_f12|d30,mpa,generic_phase,2.0
+CEC 2017,cec2017|cec2017_f12|d30,mpa,no_novel_operator,1.0
+CEC 2017,cec2017|cec2017_f12|d30,mpa,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f12|d30,rime,full,2.0
+CEC 2017,cec2017|cec2017_f12|d30,rime,generic_phase,3.0
+CEC 2017,cec2017|cec2017_f12|d30,rime,no_novel_operator,1.0
+CEC 2017,cec2017|cec2017_f12|d30,rime,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f12|d30,sma,full,3.0
+CEC 2017,cec2017|cec2017_f12|d30,sma,generic_phase,1.0
+CEC 2017,cec2017|cec2017_f12|d30,sma,no_novel_operator,4.0
+CEC 2017,cec2017|cec2017_f12|d30,sma,root_mapped,2.0
+CEC 2017,cec2017|cec2017_f12|d30,woa,full,2.0
+CEC 2017,cec2017|cec2017_f12|d30,woa,generic_phase,1.0
+CEC 2017,cec2017|cec2017_f12|d30,woa,no_novel_operator,3.0
+CEC 2017,cec2017|cec2017_f12|d30,woa,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f13|d10,eo,full,2.0
+CEC 2017,cec2017|cec2017_f13|d10,eo,generic_phase,1.0
+CEC 2017,cec2017|cec2017_f13|d10,eo,no_novel_operator,4.0
+CEC 2017,cec2017|cec2017_f13|d10,eo,root_mapped,3.0
+CEC 2017,cec2017|cec2017_f13|d10,gwo,full,2.0
+CEC 2017,cec2017|cec2017_f13|d10,gwo,generic_phase,3.0
+CEC 2017,cec2017|cec2017_f13|d10,gwo,no_novel_operator,1.0
+CEC 2017,cec2017|cec2017_f13|d10,gwo,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f13|d10,hho,full,1.0
+CEC 2017,cec2017|cec2017_f13|d10,hho,generic_phase,2.0
+CEC 2017,cec2017|cec2017_f13|d10,hho,no_novel_operator,4.0
+CEC 2017,cec2017|cec2017_f13|d10,hho,root_mapped,3.0
+CEC 2017,cec2017|cec2017_f13|d10,mpa,full,3.0
+CEC 2017,cec2017|cec2017_f13|d10,mpa,generic_phase,2.0
+CEC 2017,cec2017|cec2017_f13|d10,mpa,no_novel_operator,1.0
+CEC 2017,cec2017|cec2017_f13|d10,mpa,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f13|d10,rime,full,2.0
+CEC 2017,cec2017|cec2017_f13|d10,rime,generic_phase,1.0
+CEC 2017,cec2017|cec2017_f13|d10,rime,no_novel_operator,3.0
+CEC 2017,cec2017|cec2017_f13|d10,rime,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f13|d10,sma,full,2.0
+CEC 2017,cec2017|cec2017_f13|d10,sma,generic_phase,3.0
+CEC 2017,cec2017|cec2017_f13|d10,sma,no_novel_operator,4.0
+CEC 2017,cec2017|cec2017_f13|d10,sma,root_mapped,1.0
+CEC 2017,cec2017|cec2017_f13|d10,woa,full,1.0
+CEC 2017,cec2017|cec2017_f13|d10,woa,generic_phase,2.0
+CEC 2017,cec2017|cec2017_f13|d10,woa,no_novel_operator,3.0
+CEC 2017,cec2017|cec2017_f13|d10,woa,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f13|d30,eo,full,1.0
+CEC 2017,cec2017|cec2017_f13|d30,eo,generic_phase,4.0
+CEC 2017,cec2017|cec2017_f13|d30,eo,no_novel_operator,3.0
+CEC 2017,cec2017|cec2017_f13|d30,eo,root_mapped,2.0
+CEC 2017,cec2017|cec2017_f13|d30,gwo,full,2.0
+CEC 2017,cec2017|cec2017_f13|d30,gwo,generic_phase,3.0
+CEC 2017,cec2017|cec2017_f13|d30,gwo,no_novel_operator,1.0
+CEC 2017,cec2017|cec2017_f13|d30,gwo,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f13|d30,hho,full,1.0
+CEC 2017,cec2017|cec2017_f13|d30,hho,generic_phase,4.0
+CEC 2017,cec2017|cec2017_f13|d30,hho,no_novel_operator,3.0
+CEC 2017,cec2017|cec2017_f13|d30,hho,root_mapped,2.0
+CEC 2017,cec2017|cec2017_f13|d30,mpa,full,1.0
+CEC 2017,cec2017|cec2017_f13|d30,mpa,generic_phase,2.0
+CEC 2017,cec2017|cec2017_f13|d30,mpa,no_novel_operator,3.0
+CEC 2017,cec2017|cec2017_f13|d30,mpa,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f13|d30,rime,full,2.0
+CEC 2017,cec2017|cec2017_f13|d30,rime,generic_phase,3.0
+CEC 2017,cec2017|cec2017_f13|d30,rime,no_novel_operator,1.0
+CEC 2017,cec2017|cec2017_f13|d30,rime,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f13|d30,sma,full,4.0
+CEC 2017,cec2017|cec2017_f13|d30,sma,generic_phase,1.0
+CEC 2017,cec2017|cec2017_f13|d30,sma,no_novel_operator,3.0
+CEC 2017,cec2017|cec2017_f13|d30,sma,root_mapped,2.0
+CEC 2017,cec2017|cec2017_f13|d30,woa,full,2.0
+CEC 2017,cec2017|cec2017_f13|d30,woa,generic_phase,1.0
+CEC 2017,cec2017|cec2017_f13|d30,woa,no_novel_operator,3.0
+CEC 2017,cec2017|cec2017_f13|d30,woa,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f14|d10,eo,full,2.0
+CEC 2017,cec2017|cec2017_f14|d10,eo,generic_phase,4.0
+CEC 2017,cec2017|cec2017_f14|d10,eo,no_novel_operator,3.0
+CEC 2017,cec2017|cec2017_f14|d10,eo,root_mapped,1.0
+CEC 2017,cec2017|cec2017_f14|d10,gwo,full,2.0
+CEC 2017,cec2017|cec2017_f14|d10,gwo,generic_phase,3.0
+CEC 2017,cec2017|cec2017_f14|d10,gwo,no_novel_operator,1.0
+CEC 2017,cec2017|cec2017_f14|d10,gwo,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f14|d10,hho,full,1.0
+CEC 2017,cec2017|cec2017_f14|d10,hho,generic_phase,3.0
+CEC 2017,cec2017|cec2017_f14|d10,hho,no_novel_operator,4.0
+CEC 2017,cec2017|cec2017_f14|d10,hho,root_mapped,2.0
+CEC 2017,cec2017|cec2017_f14|d10,mpa,full,2.0
+CEC 2017,cec2017|cec2017_f14|d10,mpa,generic_phase,1.0
+CEC 2017,cec2017|cec2017_f14|d10,mpa,no_novel_operator,3.0
+CEC 2017,cec2017|cec2017_f14|d10,mpa,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f14|d10,rime,full,2.0
+CEC 2017,cec2017|cec2017_f14|d10,rime,generic_phase,3.0
+CEC 2017,cec2017|cec2017_f14|d10,rime,no_novel_operator,1.0
+CEC 2017,cec2017|cec2017_f14|d10,rime,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f14|d10,sma,full,4.0
+CEC 2017,cec2017|cec2017_f14|d10,sma,generic_phase,2.0
+CEC 2017,cec2017|cec2017_f14|d10,sma,no_novel_operator,3.0
+CEC 2017,cec2017|cec2017_f14|d10,sma,root_mapped,1.0
+CEC 2017,cec2017|cec2017_f14|d10,woa,full,2.0
+CEC 2017,cec2017|cec2017_f14|d10,woa,generic_phase,1.0
+CEC 2017,cec2017|cec2017_f14|d10,woa,no_novel_operator,3.0
+CEC 2017,cec2017|cec2017_f14|d10,woa,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f14|d30,eo,full,3.0
+CEC 2017,cec2017|cec2017_f14|d30,eo,generic_phase,4.0
+CEC 2017,cec2017|cec2017_f14|d30,eo,no_novel_operator,2.0
+CEC 2017,cec2017|cec2017_f14|d30,eo,root_mapped,1.0
+CEC 2017,cec2017|cec2017_f14|d30,gwo,full,2.0
+CEC 2017,cec2017|cec2017_f14|d30,gwo,generic_phase,1.0
+CEC 2017,cec2017|cec2017_f14|d30,gwo,no_novel_operator,3.0
+CEC 2017,cec2017|cec2017_f14|d30,gwo,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f14|d30,hho,full,1.0
+CEC 2017,cec2017|cec2017_f14|d30,hho,generic_phase,3.0
+CEC 2017,cec2017|cec2017_f14|d30,hho,no_novel_operator,4.0
+CEC 2017,cec2017|cec2017_f14|d30,hho,root_mapped,2.0
+CEC 2017,cec2017|cec2017_f14|d30,mpa,full,3.0
+CEC 2017,cec2017|cec2017_f14|d30,mpa,generic_phase,2.0
+CEC 2017,cec2017|cec2017_f14|d30,mpa,no_novel_operator,1.0
+CEC 2017,cec2017|cec2017_f14|d30,mpa,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f14|d30,rime,full,1.0
+CEC 2017,cec2017|cec2017_f14|d30,rime,generic_phase,3.0
+CEC 2017,cec2017|cec2017_f14|d30,rime,no_novel_operator,2.0
+CEC 2017,cec2017|cec2017_f14|d30,rime,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f14|d30,sma,full,3.0
+CEC 2017,cec2017|cec2017_f14|d30,sma,generic_phase,1.0
+CEC 2017,cec2017|cec2017_f14|d30,sma,no_novel_operator,4.0
+CEC 2017,cec2017|cec2017_f14|d30,sma,root_mapped,2.0
+CEC 2017,cec2017|cec2017_f14|d30,woa,full,2.0
+CEC 2017,cec2017|cec2017_f14|d30,woa,generic_phase,1.0
+CEC 2017,cec2017|cec2017_f14|d30,woa,no_novel_operator,3.0
+CEC 2017,cec2017|cec2017_f14|d30,woa,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f15|d10,eo,full,1.0
+CEC 2017,cec2017|cec2017_f15|d10,eo,generic_phase,4.0
+CEC 2017,cec2017|cec2017_f15|d10,eo,no_novel_operator,2.0
+CEC 2017,cec2017|cec2017_f15|d10,eo,root_mapped,3.0
+CEC 2017,cec2017|cec2017_f15|d10,gwo,full,2.0
+CEC 2017,cec2017|cec2017_f15|d10,gwo,generic_phase,3.0
+CEC 2017,cec2017|cec2017_f15|d10,gwo,no_novel_operator,1.0
+CEC 2017,cec2017|cec2017_f15|d10,gwo,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f15|d10,hho,full,2.0
+CEC 2017,cec2017|cec2017_f15|d10,hho,generic_phase,3.0
+CEC 2017,cec2017|cec2017_f15|d10,hho,no_novel_operator,4.0
+CEC 2017,cec2017|cec2017_f15|d10,hho,root_mapped,1.0
+CEC 2017,cec2017|cec2017_f15|d10,mpa,full,2.0
+CEC 2017,cec2017|cec2017_f15|d10,mpa,generic_phase,3.0
+CEC 2017,cec2017|cec2017_f15|d10,mpa,no_novel_operator,1.0
+CEC 2017,cec2017|cec2017_f15|d10,mpa,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f15|d10,rime,full,1.0
+CEC 2017,cec2017|cec2017_f15|d10,rime,generic_phase,3.0
+CEC 2017,cec2017|cec2017_f15|d10,rime,no_novel_operator,2.0
+CEC 2017,cec2017|cec2017_f15|d10,rime,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f15|d10,sma,full,4.0
+CEC 2017,cec2017|cec2017_f15|d10,sma,generic_phase,2.0
+CEC 2017,cec2017|cec2017_f15|d10,sma,no_novel_operator,3.0
+CEC 2017,cec2017|cec2017_f15|d10,sma,root_mapped,1.0
+CEC 2017,cec2017|cec2017_f15|d10,woa,full,2.0
+CEC 2017,cec2017|cec2017_f15|d10,woa,generic_phase,1.0
+CEC 2017,cec2017|cec2017_f15|d10,woa,no_novel_operator,3.0
+CEC 2017,cec2017|cec2017_f15|d10,woa,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f15|d30,eo,full,2.0
+CEC 2017,cec2017|cec2017_f15|d30,eo,generic_phase,4.0
+CEC 2017,cec2017|cec2017_f15|d30,eo,no_novel_operator,3.0
+CEC 2017,cec2017|cec2017_f15|d30,eo,root_mapped,1.0
+CEC 2017,cec2017|cec2017_f15|d30,gwo,full,3.0
+CEC 2017,cec2017|cec2017_f15|d30,gwo,generic_phase,1.0
+CEC 2017,cec2017|cec2017_f15|d30,gwo,no_novel_operator,2.0
+CEC 2017,cec2017|cec2017_f15|d30,gwo,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f15|d30,hho,full,1.0
+CEC 2017,cec2017|cec2017_f15|d30,hho,generic_phase,3.0
+CEC 2017,cec2017|cec2017_f15|d30,hho,no_novel_operator,4.0
+CEC 2017,cec2017|cec2017_f15|d30,hho,root_mapped,2.0
+CEC 2017,cec2017|cec2017_f15|d30,mpa,full,2.0
+CEC 2017,cec2017|cec2017_f15|d30,mpa,generic_phase,1.0
+CEC 2017,cec2017|cec2017_f15|d30,mpa,no_novel_operator,3.0
+CEC 2017,cec2017|cec2017_f15|d30,mpa,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f15|d30,rime,full,1.0
+CEC 2017,cec2017|cec2017_f15|d30,rime,generic_phase,3.0
+CEC 2017,cec2017|cec2017_f15|d30,rime,no_novel_operator,2.0
+CEC 2017,cec2017|cec2017_f15|d30,rime,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f15|d30,sma,full,3.0
+CEC 2017,cec2017|cec2017_f15|d30,sma,generic_phase,1.0
+CEC 2017,cec2017|cec2017_f15|d30,sma,no_novel_operator,4.0
+CEC 2017,cec2017|cec2017_f15|d30,sma,root_mapped,2.0
+CEC 2017,cec2017|cec2017_f15|d30,woa,full,2.0
+CEC 2017,cec2017|cec2017_f15|d30,woa,generic_phase,1.0
+CEC 2017,cec2017|cec2017_f15|d30,woa,no_novel_operator,3.0
+CEC 2017,cec2017|cec2017_f15|d30,woa,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f16|d10,eo,full,3.0
+CEC 2017,cec2017|cec2017_f16|d10,eo,generic_phase,4.0
+CEC 2017,cec2017|cec2017_f16|d10,eo,no_novel_operator,1.0
+CEC 2017,cec2017|cec2017_f16|d10,eo,root_mapped,2.0
+CEC 2017,cec2017|cec2017_f16|d10,gwo,full,2.0
+CEC 2017,cec2017|cec2017_f16|d10,gwo,generic_phase,3.0
+CEC 2017,cec2017|cec2017_f16|d10,gwo,no_novel_operator,1.0
+CEC 2017,cec2017|cec2017_f16|d10,gwo,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f16|d10,hho,full,2.0
+CEC 2017,cec2017|cec2017_f16|d10,hho,generic_phase,3.0
+CEC 2017,cec2017|cec2017_f16|d10,hho,no_novel_operator,4.0
+CEC 2017,cec2017|cec2017_f16|d10,hho,root_mapped,1.0
+CEC 2017,cec2017|cec2017_f16|d10,mpa,full,2.0
+CEC 2017,cec2017|cec2017_f16|d10,mpa,generic_phase,1.0
+CEC 2017,cec2017|cec2017_f16|d10,mpa,no_novel_operator,3.0
+CEC 2017,cec2017|cec2017_f16|d10,mpa,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f16|d10,rime,full,1.0
+CEC 2017,cec2017|cec2017_f16|d10,rime,generic_phase,3.0
+CEC 2017,cec2017|cec2017_f16|d10,rime,no_novel_operator,2.0
+CEC 2017,cec2017|cec2017_f16|d10,rime,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f16|d10,sma,full,4.0
+CEC 2017,cec2017|cec2017_f16|d10,sma,generic_phase,3.0
+CEC 2017,cec2017|cec2017_f16|d10,sma,no_novel_operator,1.0
+CEC 2017,cec2017|cec2017_f16|d10,sma,root_mapped,2.0
+CEC 2017,cec2017|cec2017_f16|d10,woa,full,2.0
+CEC 2017,cec2017|cec2017_f16|d10,woa,generic_phase,1.0
+CEC 2017,cec2017|cec2017_f16|d10,woa,no_novel_operator,3.0
+CEC 2017,cec2017|cec2017_f16|d10,woa,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f16|d30,eo,full,3.0
+CEC 2017,cec2017|cec2017_f16|d30,eo,generic_phase,4.0
+CEC 2017,cec2017|cec2017_f16|d30,eo,no_novel_operator,2.0
+CEC 2017,cec2017|cec2017_f16|d30,eo,root_mapped,1.0
+CEC 2017,cec2017|cec2017_f16|d30,gwo,full,3.0
+CEC 2017,cec2017|cec2017_f16|d30,gwo,generic_phase,1.0
+CEC 2017,cec2017|cec2017_f16|d30,gwo,no_novel_operator,2.0
+CEC 2017,cec2017|cec2017_f16|d30,gwo,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f16|d30,hho,full,1.0
+CEC 2017,cec2017|cec2017_f16|d30,hho,generic_phase,4.0
+CEC 2017,cec2017|cec2017_f16|d30,hho,no_novel_operator,2.0
+CEC 2017,cec2017|cec2017_f16|d30,hho,root_mapped,3.0
+CEC 2017,cec2017|cec2017_f16|d30,mpa,full,3.0
+CEC 2017,cec2017|cec2017_f16|d30,mpa,generic_phase,2.0
+CEC 2017,cec2017|cec2017_f16|d30,mpa,no_novel_operator,1.0
+CEC 2017,cec2017|cec2017_f16|d30,mpa,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f16|d30,rime,full,1.0
+CEC 2017,cec2017|cec2017_f16|d30,rime,generic_phase,3.0
+CEC 2017,cec2017|cec2017_f16|d30,rime,no_novel_operator,2.0
+CEC 2017,cec2017|cec2017_f16|d30,rime,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f16|d30,sma,full,3.0
+CEC 2017,cec2017|cec2017_f16|d30,sma,generic_phase,1.0
+CEC 2017,cec2017|cec2017_f16|d30,sma,no_novel_operator,2.0
+CEC 2017,cec2017|cec2017_f16|d30,sma,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f16|d30,woa,full,2.0
+CEC 2017,cec2017|cec2017_f16|d30,woa,generic_phase,1.0
+CEC 2017,cec2017|cec2017_f16|d30,woa,no_novel_operator,3.0
+CEC 2017,cec2017|cec2017_f16|d30,woa,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f17|d30,eo,full,2.0
+CEC 2017,cec2017|cec2017_f17|d30,eo,generic_phase,4.0
+CEC 2017,cec2017|cec2017_f17|d30,eo,no_novel_operator,1.0
+CEC 2017,cec2017|cec2017_f17|d30,eo,root_mapped,3.0
+CEC 2017,cec2017|cec2017_f17|d30,gwo,full,3.0
+CEC 2017,cec2017|cec2017_f17|d30,gwo,generic_phase,2.0
+CEC 2017,cec2017|cec2017_f17|d30,gwo,no_novel_operator,1.0
+CEC 2017,cec2017|cec2017_f17|d30,gwo,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f17|d30,hho,full,1.0
+CEC 2017,cec2017|cec2017_f17|d30,hho,generic_phase,3.0
+CEC 2017,cec2017|cec2017_f17|d30,hho,no_novel_operator,2.0
+CEC 2017,cec2017|cec2017_f17|d30,hho,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f17|d30,mpa,full,1.0
+CEC 2017,cec2017|cec2017_f17|d30,mpa,generic_phase,2.0
+CEC 2017,cec2017|cec2017_f17|d30,mpa,no_novel_operator,3.0
+CEC 2017,cec2017|cec2017_f17|d30,mpa,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f17|d30,rime,full,2.0
+CEC 2017,cec2017|cec2017_f17|d30,rime,generic_phase,3.0
+CEC 2017,cec2017|cec2017_f17|d30,rime,no_novel_operator,1.0
+CEC 2017,cec2017|cec2017_f17|d30,rime,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f17|d30,sma,full,4.0
+CEC 2017,cec2017|cec2017_f17|d30,sma,generic_phase,2.0
+CEC 2017,cec2017|cec2017_f17|d30,sma,no_novel_operator,1.0
+CEC 2017,cec2017|cec2017_f17|d30,sma,root_mapped,3.0
+CEC 2017,cec2017|cec2017_f17|d30,woa,full,2.0
+CEC 2017,cec2017|cec2017_f17|d30,woa,generic_phase,1.0
+CEC 2017,cec2017|cec2017_f17|d30,woa,no_novel_operator,3.0
+CEC 2017,cec2017|cec2017_f17|d30,woa,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f18|d10,eo,full,3.0
+CEC 2017,cec2017|cec2017_f18|d10,eo,generic_phase,4.0
+CEC 2017,cec2017|cec2017_f18|d10,eo,no_novel_operator,2.0
+CEC 2017,cec2017|cec2017_f18|d10,eo,root_mapped,1.0
+CEC 2017,cec2017|cec2017_f18|d10,gwo,full,1.0
+CEC 2017,cec2017|cec2017_f18|d10,gwo,generic_phase,3.0
+CEC 2017,cec2017|cec2017_f18|d10,gwo,no_novel_operator,2.0
+CEC 2017,cec2017|cec2017_f18|d10,gwo,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f18|d10,hho,full,1.0
+CEC 2017,cec2017|cec2017_f18|d10,hho,generic_phase,4.0
+CEC 2017,cec2017|cec2017_f18|d10,hho,no_novel_operator,3.0
+CEC 2017,cec2017|cec2017_f18|d10,hho,root_mapped,2.0
+CEC 2017,cec2017|cec2017_f18|d10,mpa,full,2.0
+CEC 2017,cec2017|cec2017_f18|d10,mpa,generic_phase,3.0
+CEC 2017,cec2017|cec2017_f18|d10,mpa,no_novel_operator,1.0
+CEC 2017,cec2017|cec2017_f18|d10,mpa,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f18|d10,rime,full,1.0
+CEC 2017,cec2017|cec2017_f18|d10,rime,generic_phase,3.0
+CEC 2017,cec2017|cec2017_f18|d10,rime,no_novel_operator,2.0
+CEC 2017,cec2017|cec2017_f18|d10,rime,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f18|d10,sma,full,4.0
+CEC 2017,cec2017|cec2017_f18|d10,sma,generic_phase,1.0
+CEC 2017,cec2017|cec2017_f18|d10,sma,no_novel_operator,3.0
+CEC 2017,cec2017|cec2017_f18|d10,sma,root_mapped,2.0
+CEC 2017,cec2017|cec2017_f18|d10,woa,full,1.0
+CEC 2017,cec2017|cec2017_f18|d10,woa,generic_phase,3.0
+CEC 2017,cec2017|cec2017_f18|d10,woa,no_novel_operator,2.0
+CEC 2017,cec2017|cec2017_f18|d10,woa,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f18|d30,eo,full,4.0
+CEC 2017,cec2017|cec2017_f18|d30,eo,generic_phase,3.0
+CEC 2017,cec2017|cec2017_f18|d30,eo,no_novel_operator,2.0
+CEC 2017,cec2017|cec2017_f18|d30,eo,root_mapped,1.0
+CEC 2017,cec2017|cec2017_f18|d30,gwo,full,3.0
+CEC 2017,cec2017|cec2017_f18|d30,gwo,generic_phase,2.0
+CEC 2017,cec2017|cec2017_f18|d30,gwo,no_novel_operator,1.0
+CEC 2017,cec2017|cec2017_f18|d30,gwo,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f18|d30,hho,full,1.0
+CEC 2017,cec2017|cec2017_f18|d30,hho,generic_phase,3.0
+CEC 2017,cec2017|cec2017_f18|d30,hho,no_novel_operator,4.0
+CEC 2017,cec2017|cec2017_f18|d30,hho,root_mapped,2.0
+CEC 2017,cec2017|cec2017_f18|d30,mpa,full,3.0
+CEC 2017,cec2017|cec2017_f18|d30,mpa,generic_phase,2.0
+CEC 2017,cec2017|cec2017_f18|d30,mpa,no_novel_operator,1.0
+CEC 2017,cec2017|cec2017_f18|d30,mpa,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f18|d30,rime,full,1.0
+CEC 2017,cec2017|cec2017_f18|d30,rime,generic_phase,3.0
+CEC 2017,cec2017|cec2017_f18|d30,rime,no_novel_operator,2.0
+CEC 2017,cec2017|cec2017_f18|d30,rime,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f18|d30,sma,full,3.0
+CEC 2017,cec2017|cec2017_f18|d30,sma,generic_phase,1.0
+CEC 2017,cec2017|cec2017_f18|d30,sma,no_novel_operator,4.0
+CEC 2017,cec2017|cec2017_f18|d30,sma,root_mapped,2.0
+CEC 2017,cec2017|cec2017_f18|d30,woa,full,2.0
+CEC 2017,cec2017|cec2017_f18|d30,woa,generic_phase,1.0
+CEC 2017,cec2017|cec2017_f18|d30,woa,no_novel_operator,3.0
+CEC 2017,cec2017|cec2017_f18|d30,woa,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f19|d10,eo,full,2.0
+CEC 2017,cec2017|cec2017_f19|d10,eo,generic_phase,1.0
+CEC 2017,cec2017|cec2017_f19|d10,eo,no_novel_operator,3.0
+CEC 2017,cec2017|cec2017_f19|d10,eo,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f19|d10,gwo,full,2.0
+CEC 2017,cec2017|cec2017_f19|d10,gwo,generic_phase,3.0
+CEC 2017,cec2017|cec2017_f19|d10,gwo,no_novel_operator,1.0
+CEC 2017,cec2017|cec2017_f19|d10,gwo,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f19|d10,hho,full,2.0
+CEC 2017,cec2017|cec2017_f19|d10,hho,generic_phase,3.0
+CEC 2017,cec2017|cec2017_f19|d10,hho,no_novel_operator,4.0
+CEC 2017,cec2017|cec2017_f19|d10,hho,root_mapped,1.0
+CEC 2017,cec2017|cec2017_f19|d10,mpa,full,2.0
+CEC 2017,cec2017|cec2017_f19|d10,mpa,generic_phase,1.0
+CEC 2017,cec2017|cec2017_f19|d10,mpa,no_novel_operator,3.0
+CEC 2017,cec2017|cec2017_f19|d10,mpa,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f19|d10,rime,full,3.0
+CEC 2017,cec2017|cec2017_f19|d10,rime,generic_phase,2.0
+CEC 2017,cec2017|cec2017_f19|d10,rime,no_novel_operator,1.0
+CEC 2017,cec2017|cec2017_f19|d10,rime,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f19|d10,sma,full,3.0
+CEC 2017,cec2017|cec2017_f19|d10,sma,generic_phase,2.0
+CEC 2017,cec2017|cec2017_f19|d10,sma,no_novel_operator,4.0
+CEC 2017,cec2017|cec2017_f19|d10,sma,root_mapped,1.0
+CEC 2017,cec2017|cec2017_f19|d10,woa,full,1.0
+CEC 2017,cec2017|cec2017_f19|d10,woa,generic_phase,2.0
+CEC 2017,cec2017|cec2017_f19|d10,woa,no_novel_operator,3.0
+CEC 2017,cec2017|cec2017_f19|d10,woa,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f19|d30,eo,full,4.0
+CEC 2017,cec2017|cec2017_f19|d30,eo,generic_phase,1.0
+CEC 2017,cec2017|cec2017_f19|d30,eo,no_novel_operator,2.0
+CEC 2017,cec2017|cec2017_f19|d30,eo,root_mapped,3.0
+CEC 2017,cec2017|cec2017_f19|d30,gwo,full,1.0
+CEC 2017,cec2017|cec2017_f19|d30,gwo,generic_phase,2.0
+CEC 2017,cec2017|cec2017_f19|d30,gwo,no_novel_operator,3.0
+CEC 2017,cec2017|cec2017_f19|d30,gwo,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f19|d30,hho,full,2.0
+CEC 2017,cec2017|cec2017_f19|d30,hho,generic_phase,3.0
+CEC 2017,cec2017|cec2017_f19|d30,hho,no_novel_operator,4.0
+CEC 2017,cec2017|cec2017_f19|d30,hho,root_mapped,1.0
+CEC 2017,cec2017|cec2017_f19|d30,mpa,full,3.0
+CEC 2017,cec2017|cec2017_f19|d30,mpa,generic_phase,2.0
+CEC 2017,cec2017|cec2017_f19|d30,mpa,no_novel_operator,1.0
+CEC 2017,cec2017|cec2017_f19|d30,mpa,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f19|d30,rime,full,1.0
+CEC 2017,cec2017|cec2017_f19|d30,rime,generic_phase,3.0
+CEC 2017,cec2017|cec2017_f19|d30,rime,no_novel_operator,2.0
+CEC 2017,cec2017|cec2017_f19|d30,rime,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f19|d30,sma,full,3.0
+CEC 2017,cec2017|cec2017_f19|d30,sma,generic_phase,2.0
+CEC 2017,cec2017|cec2017_f19|d30,sma,no_novel_operator,4.0
+CEC 2017,cec2017|cec2017_f19|d30,sma,root_mapped,1.0
+CEC 2017,cec2017|cec2017_f19|d30,woa,full,2.0
+CEC 2017,cec2017|cec2017_f19|d30,woa,generic_phase,1.0
+CEC 2017,cec2017|cec2017_f19|d30,woa,no_novel_operator,3.0
+CEC 2017,cec2017|cec2017_f19|d30,woa,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f1|d10,eo,full,4.0
+CEC 2017,cec2017|cec2017_f1|d10,eo,generic_phase,3.0
+CEC 2017,cec2017|cec2017_f1|d10,eo,no_novel_operator,2.0
+CEC 2017,cec2017|cec2017_f1|d10,eo,root_mapped,1.0
+CEC 2017,cec2017|cec2017_f1|d10,gwo,full,3.0
+CEC 2017,cec2017|cec2017_f1|d10,gwo,generic_phase,1.0
+CEC 2017,cec2017|cec2017_f1|d10,gwo,no_novel_operator,2.0
+CEC 2017,cec2017|cec2017_f1|d10,gwo,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f1|d10,hho,full,1.0
+CEC 2017,cec2017|cec2017_f1|d10,hho,generic_phase,3.0
+CEC 2017,cec2017|cec2017_f1|d10,hho,no_novel_operator,4.0
+CEC 2017,cec2017|cec2017_f1|d10,hho,root_mapped,2.0
+CEC 2017,cec2017|cec2017_f1|d10,mpa,full,1.0
+CEC 2017,cec2017|cec2017_f1|d10,mpa,generic_phase,2.0
+CEC 2017,cec2017|cec2017_f1|d10,mpa,no_novel_operator,3.0
+CEC 2017,cec2017|cec2017_f1|d10,mpa,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f1|d10,rime,full,2.0
+CEC 2017,cec2017|cec2017_f1|d10,rime,generic_phase,3.0
+CEC 2017,cec2017|cec2017_f1|d10,rime,no_novel_operator,1.0
+CEC 2017,cec2017|cec2017_f1|d10,rime,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f1|d10,sma,full,3.0
+CEC 2017,cec2017|cec2017_f1|d10,sma,generic_phase,1.0
+CEC 2017,cec2017|cec2017_f1|d10,sma,no_novel_operator,4.0
+CEC 2017,cec2017|cec2017_f1|d10,sma,root_mapped,2.0
+CEC 2017,cec2017|cec2017_f1|d10,woa,full,2.0
+CEC 2017,cec2017|cec2017_f1|d10,woa,generic_phase,1.0
+CEC 2017,cec2017|cec2017_f1|d10,woa,no_novel_operator,3.0
+CEC 2017,cec2017|cec2017_f1|d10,woa,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f1|d30,eo,full,3.0
+CEC 2017,cec2017|cec2017_f1|d30,eo,generic_phase,1.0
+CEC 2017,cec2017|cec2017_f1|d30,eo,no_novel_operator,2.0
+CEC 2017,cec2017|cec2017_f1|d30,eo,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f1|d30,gwo,full,1.0
+CEC 2017,cec2017|cec2017_f1|d30,gwo,generic_phase,2.0
+CEC 2017,cec2017|cec2017_f1|d30,gwo,no_novel_operator,3.0
+CEC 2017,cec2017|cec2017_f1|d30,gwo,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f1|d30,hho,full,2.0
+CEC 2017,cec2017|cec2017_f1|d30,hho,generic_phase,3.0
+CEC 2017,cec2017|cec2017_f1|d30,hho,no_novel_operator,4.0
+CEC 2017,cec2017|cec2017_f1|d30,hho,root_mapped,1.0
+CEC 2017,cec2017|cec2017_f1|d30,mpa,full,2.0
+CEC 2017,cec2017|cec2017_f1|d30,mpa,generic_phase,3.0
+CEC 2017,cec2017|cec2017_f1|d30,mpa,no_novel_operator,1.0
+CEC 2017,cec2017|cec2017_f1|d30,mpa,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f1|d30,rime,full,1.0
+CEC 2017,cec2017|cec2017_f1|d30,rime,generic_phase,3.0
+CEC 2017,cec2017|cec2017_f1|d30,rime,no_novel_operator,2.0
+CEC 2017,cec2017|cec2017_f1|d30,rime,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f1|d30,sma,full,3.0
+CEC 2017,cec2017|cec2017_f1|d30,sma,generic_phase,2.0
+CEC 2017,cec2017|cec2017_f1|d30,sma,no_novel_operator,4.0
+CEC 2017,cec2017|cec2017_f1|d30,sma,root_mapped,1.0
+CEC 2017,cec2017|cec2017_f1|d30,woa,full,2.0
+CEC 2017,cec2017|cec2017_f1|d30,woa,generic_phase,1.0
+CEC 2017,cec2017|cec2017_f1|d30,woa,no_novel_operator,3.0
+CEC 2017,cec2017|cec2017_f1|d30,woa,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f20|d10,eo,full,3.0
+CEC 2017,cec2017|cec2017_f20|d10,eo,generic_phase,4.0
+CEC 2017,cec2017|cec2017_f20|d10,eo,no_novel_operator,2.0
+CEC 2017,cec2017|cec2017_f20|d10,eo,root_mapped,1.0
+CEC 2017,cec2017|cec2017_f20|d10,gwo,full,1.0
+CEC 2017,cec2017|cec2017_f20|d10,gwo,generic_phase,3.0
+CEC 2017,cec2017|cec2017_f20|d10,gwo,no_novel_operator,2.0
+CEC 2017,cec2017|cec2017_f20|d10,gwo,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f20|d10,hho,full,1.0
+CEC 2017,cec2017|cec2017_f20|d10,hho,generic_phase,3.0
+CEC 2017,cec2017|cec2017_f20|d10,hho,no_novel_operator,4.0
+CEC 2017,cec2017|cec2017_f20|d10,hho,root_mapped,2.0
+CEC 2017,cec2017|cec2017_f20|d10,mpa,full,3.0
+CEC 2017,cec2017|cec2017_f20|d10,mpa,generic_phase,2.0
+CEC 2017,cec2017|cec2017_f20|d10,mpa,no_novel_operator,1.0
+CEC 2017,cec2017|cec2017_f20|d10,mpa,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f20|d10,rime,full,1.0
+CEC 2017,cec2017|cec2017_f20|d10,rime,generic_phase,3.0
+CEC 2017,cec2017|cec2017_f20|d10,rime,no_novel_operator,2.0
+CEC 2017,cec2017|cec2017_f20|d10,rime,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f20|d10,sma,full,2.0
+CEC 2017,cec2017|cec2017_f20|d10,sma,generic_phase,4.0
+CEC 2017,cec2017|cec2017_f20|d10,sma,no_novel_operator,3.0
+CEC 2017,cec2017|cec2017_f20|d10,sma,root_mapped,1.0
+CEC 2017,cec2017|cec2017_f20|d10,woa,full,1.0
+CEC 2017,cec2017|cec2017_f20|d10,woa,generic_phase,2.0
+CEC 2017,cec2017|cec2017_f20|d10,woa,no_novel_operator,3.0
+CEC 2017,cec2017|cec2017_f20|d10,woa,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f20|d30,eo,full,4.0
+CEC 2017,cec2017|cec2017_f20|d30,eo,generic_phase,3.0
+CEC 2017,cec2017|cec2017_f20|d30,eo,no_novel_operator,1.0
+CEC 2017,cec2017|cec2017_f20|d30,eo,root_mapped,2.0
+CEC 2017,cec2017|cec2017_f20|d30,gwo,full,2.0
+CEC 2017,cec2017|cec2017_f20|d30,gwo,generic_phase,3.0
+CEC 2017,cec2017|cec2017_f20|d30,gwo,no_novel_operator,1.0
+CEC 2017,cec2017|cec2017_f20|d30,gwo,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f20|d30,hho,full,1.0
+CEC 2017,cec2017|cec2017_f20|d30,hho,generic_phase,3.0
+CEC 2017,cec2017|cec2017_f20|d30,hho,no_novel_operator,4.0
+CEC 2017,cec2017|cec2017_f20|d30,hho,root_mapped,2.0
+CEC 2017,cec2017|cec2017_f20|d30,mpa,full,3.0
+CEC 2017,cec2017|cec2017_f20|d30,mpa,generic_phase,2.0
+CEC 2017,cec2017|cec2017_f20|d30,mpa,no_novel_operator,1.0
+CEC 2017,cec2017|cec2017_f20|d30,mpa,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f20|d30,rime,full,1.0
+CEC 2017,cec2017|cec2017_f20|d30,rime,generic_phase,3.0
+CEC 2017,cec2017|cec2017_f20|d30,rime,no_novel_operator,2.0
+CEC 2017,cec2017|cec2017_f20|d30,rime,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f20|d30,sma,full,3.0
+CEC 2017,cec2017|cec2017_f20|d30,sma,generic_phase,2.0
+CEC 2017,cec2017|cec2017_f20|d30,sma,no_novel_operator,4.0
+CEC 2017,cec2017|cec2017_f20|d30,sma,root_mapped,1.0
+CEC 2017,cec2017|cec2017_f20|d30,woa,full,3.0
+CEC 2017,cec2017|cec2017_f20|d30,woa,generic_phase,2.0
+CEC 2017,cec2017|cec2017_f20|d30,woa,no_novel_operator,1.0
+CEC 2017,cec2017|cec2017_f20|d30,woa,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f21|d10,eo,full,3.0
+CEC 2017,cec2017|cec2017_f21|d10,eo,generic_phase,4.0
+CEC 2017,cec2017|cec2017_f21|d10,eo,no_novel_operator,2.0
+CEC 2017,cec2017|cec2017_f21|d10,eo,root_mapped,1.0
+CEC 2017,cec2017|cec2017_f21|d10,gwo,full,2.0
+CEC 2017,cec2017|cec2017_f21|d10,gwo,generic_phase,3.0
+CEC 2017,cec2017|cec2017_f21|d10,gwo,no_novel_operator,1.0
+CEC 2017,cec2017|cec2017_f21|d10,gwo,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f21|d10,hho,full,2.0
+CEC 2017,cec2017|cec2017_f21|d10,hho,generic_phase,3.0
+CEC 2017,cec2017|cec2017_f21|d10,hho,no_novel_operator,4.0
+CEC 2017,cec2017|cec2017_f21|d10,hho,root_mapped,1.0
+CEC 2017,cec2017|cec2017_f21|d10,mpa,full,2.0
+CEC 2017,cec2017|cec2017_f21|d10,mpa,generic_phase,1.0
+CEC 2017,cec2017|cec2017_f21|d10,mpa,no_novel_operator,3.0
+CEC 2017,cec2017|cec2017_f21|d10,mpa,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f21|d10,rime,full,1.0
+CEC 2017,cec2017|cec2017_f21|d10,rime,generic_phase,3.0
+CEC 2017,cec2017|cec2017_f21|d10,rime,no_novel_operator,2.0
+CEC 2017,cec2017|cec2017_f21|d10,rime,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f21|d10,sma,full,3.0
+CEC 2017,cec2017|cec2017_f21|d10,sma,generic_phase,2.0
+CEC 2017,cec2017|cec2017_f21|d10,sma,no_novel_operator,4.0
+CEC 2017,cec2017|cec2017_f21|d10,sma,root_mapped,1.0
+CEC 2017,cec2017|cec2017_f21|d10,woa,full,2.0
+CEC 2017,cec2017|cec2017_f21|d10,woa,generic_phase,3.0
+CEC 2017,cec2017|cec2017_f21|d10,woa,no_novel_operator,1.0
+CEC 2017,cec2017|cec2017_f21|d10,woa,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f21|d30,eo,full,2.0
+CEC 2017,cec2017|cec2017_f21|d30,eo,generic_phase,4.0
+CEC 2017,cec2017|cec2017_f21|d30,eo,no_novel_operator,3.0
+CEC 2017,cec2017|cec2017_f21|d30,eo,root_mapped,1.0
+CEC 2017,cec2017|cec2017_f21|d30,gwo,full,1.0
+CEC 2017,cec2017|cec2017_f21|d30,gwo,generic_phase,2.0
+CEC 2017,cec2017|cec2017_f21|d30,gwo,no_novel_operator,3.0
+CEC 2017,cec2017|cec2017_f21|d30,gwo,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f21|d30,hho,full,2.0
+CEC 2017,cec2017|cec2017_f21|d30,hho,generic_phase,3.0
+CEC 2017,cec2017|cec2017_f21|d30,hho,no_novel_operator,4.0
+CEC 2017,cec2017|cec2017_f21|d30,hho,root_mapped,1.0
+CEC 2017,cec2017|cec2017_f21|d30,mpa,full,3.0
+CEC 2017,cec2017|cec2017_f21|d30,mpa,generic_phase,1.0
+CEC 2017,cec2017|cec2017_f21|d30,mpa,no_novel_operator,2.0
+CEC 2017,cec2017|cec2017_f21|d30,mpa,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f21|d30,rime,full,2.0
+CEC 2017,cec2017|cec2017_f21|d30,rime,generic_phase,3.0
+CEC 2017,cec2017|cec2017_f21|d30,rime,no_novel_operator,1.0
+CEC 2017,cec2017|cec2017_f21|d30,rime,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f21|d30,sma,full,3.0
+CEC 2017,cec2017|cec2017_f21|d30,sma,generic_phase,2.0
+CEC 2017,cec2017|cec2017_f21|d30,sma,no_novel_operator,4.0
+CEC 2017,cec2017|cec2017_f21|d30,sma,root_mapped,1.0
+CEC 2017,cec2017|cec2017_f21|d30,woa,full,2.0
+CEC 2017,cec2017|cec2017_f21|d30,woa,generic_phase,1.0
+CEC 2017,cec2017|cec2017_f21|d30,woa,no_novel_operator,3.0
+CEC 2017,cec2017|cec2017_f21|d30,woa,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f22|d10,eo,full,3.0
+CEC 2017,cec2017|cec2017_f22|d10,eo,generic_phase,4.0
+CEC 2017,cec2017|cec2017_f22|d10,eo,no_novel_operator,2.0
+CEC 2017,cec2017|cec2017_f22|d10,eo,root_mapped,1.0
+CEC 2017,cec2017|cec2017_f22|d10,gwo,full,2.0
+CEC 2017,cec2017|cec2017_f22|d10,gwo,generic_phase,1.0
+CEC 2017,cec2017|cec2017_f22|d10,gwo,no_novel_operator,3.0
+CEC 2017,cec2017|cec2017_f22|d10,gwo,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f22|d10,hho,full,1.0
+CEC 2017,cec2017|cec2017_f22|d10,hho,generic_phase,3.0
+CEC 2017,cec2017|cec2017_f22|d10,hho,no_novel_operator,4.0
+CEC 2017,cec2017|cec2017_f22|d10,hho,root_mapped,2.0
+CEC 2017,cec2017|cec2017_f22|d10,mpa,full,3.0
+CEC 2017,cec2017|cec2017_f22|d10,mpa,generic_phase,1.0
+CEC 2017,cec2017|cec2017_f22|d10,mpa,no_novel_operator,2.0
+CEC 2017,cec2017|cec2017_f22|d10,mpa,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f22|d10,rime,full,1.0
+CEC 2017,cec2017|cec2017_f22|d10,rime,generic_phase,3.0
+CEC 2017,cec2017|cec2017_f22|d10,rime,no_novel_operator,2.0
+CEC 2017,cec2017|cec2017_f22|d10,rime,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f22|d10,sma,full,3.0
+CEC 2017,cec2017|cec2017_f22|d10,sma,generic_phase,1.0
+CEC 2017,cec2017|cec2017_f22|d10,sma,no_novel_operator,4.0
+CEC 2017,cec2017|cec2017_f22|d10,sma,root_mapped,2.0
+CEC 2017,cec2017|cec2017_f22|d10,woa,full,1.0
+CEC 2017,cec2017|cec2017_f22|d10,woa,generic_phase,2.0
+CEC 2017,cec2017|cec2017_f22|d10,woa,no_novel_operator,3.0
+CEC 2017,cec2017|cec2017_f22|d10,woa,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f22|d30,eo,full,2.0
+CEC 2017,cec2017|cec2017_f22|d30,eo,generic_phase,4.0
+CEC 2017,cec2017|cec2017_f22|d30,eo,no_novel_operator,1.0
+CEC 2017,cec2017|cec2017_f22|d30,eo,root_mapped,3.0
+CEC 2017,cec2017|cec2017_f22|d30,gwo,full,1.0
+CEC 2017,cec2017|cec2017_f22|d30,gwo,generic_phase,3.0
+CEC 2017,cec2017|cec2017_f22|d30,gwo,no_novel_operator,2.0
+CEC 2017,cec2017|cec2017_f22|d30,gwo,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f22|d30,hho,full,1.0
+CEC 2017,cec2017|cec2017_f22|d30,hho,generic_phase,3.0
+CEC 2017,cec2017|cec2017_f22|d30,hho,no_novel_operator,4.0
+CEC 2017,cec2017|cec2017_f22|d30,hho,root_mapped,2.0
+CEC 2017,cec2017|cec2017_f22|d30,mpa,full,2.0
+CEC 2017,cec2017|cec2017_f22|d30,mpa,generic_phase,3.0
+CEC 2017,cec2017|cec2017_f22|d30,mpa,no_novel_operator,1.0
+CEC 2017,cec2017|cec2017_f22|d30,mpa,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f22|d30,rime,full,2.0
+CEC 2017,cec2017|cec2017_f22|d30,rime,generic_phase,3.0
+CEC 2017,cec2017|cec2017_f22|d30,rime,no_novel_operator,1.0
+CEC 2017,cec2017|cec2017_f22|d30,rime,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f22|d30,sma,full,3.0
+CEC 2017,cec2017|cec2017_f22|d30,sma,generic_phase,2.0
+CEC 2017,cec2017|cec2017_f22|d30,sma,no_novel_operator,4.0
+CEC 2017,cec2017|cec2017_f22|d30,sma,root_mapped,1.0
+CEC 2017,cec2017|cec2017_f22|d30,woa,full,2.0
+CEC 2017,cec2017|cec2017_f22|d30,woa,generic_phase,1.0
+CEC 2017,cec2017|cec2017_f22|d30,woa,no_novel_operator,3.0
+CEC 2017,cec2017|cec2017_f22|d30,woa,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f23|d10,eo,full,3.0
+CEC 2017,cec2017|cec2017_f23|d10,eo,generic_phase,4.0
+CEC 2017,cec2017|cec2017_f23|d10,eo,no_novel_operator,2.0
+CEC 2017,cec2017|cec2017_f23|d10,eo,root_mapped,1.0
+CEC 2017,cec2017|cec2017_f23|d10,gwo,full,2.0
+CEC 2017,cec2017|cec2017_f23|d10,gwo,generic_phase,1.0
+CEC 2017,cec2017|cec2017_f23|d10,gwo,no_novel_operator,3.0
+CEC 2017,cec2017|cec2017_f23|d10,gwo,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f23|d10,hho,full,1.0
+CEC 2017,cec2017|cec2017_f23|d10,hho,generic_phase,4.0
+CEC 2017,cec2017|cec2017_f23|d10,hho,no_novel_operator,3.0
+CEC 2017,cec2017|cec2017_f23|d10,hho,root_mapped,2.0
+CEC 2017,cec2017|cec2017_f23|d10,mpa,full,3.0
+CEC 2017,cec2017|cec2017_f23|d10,mpa,generic_phase,2.0
+CEC 2017,cec2017|cec2017_f23|d10,mpa,no_novel_operator,1.0
+CEC 2017,cec2017|cec2017_f23|d10,mpa,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f23|d10,rime,full,1.0
+CEC 2017,cec2017|cec2017_f23|d10,rime,generic_phase,3.0
+CEC 2017,cec2017|cec2017_f23|d10,rime,no_novel_operator,2.0
+CEC 2017,cec2017|cec2017_f23|d10,rime,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f23|d10,sma,full,3.0
+CEC 2017,cec2017|cec2017_f23|d10,sma,generic_phase,2.0
+CEC 2017,cec2017|cec2017_f23|d10,sma,no_novel_operator,4.0
+CEC 2017,cec2017|cec2017_f23|d10,sma,root_mapped,1.0
+CEC 2017,cec2017|cec2017_f23|d10,woa,full,1.0
+CEC 2017,cec2017|cec2017_f23|d10,woa,generic_phase,2.0
+CEC 2017,cec2017|cec2017_f23|d10,woa,no_novel_operator,3.0
+CEC 2017,cec2017|cec2017_f23|d10,woa,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f23|d30,eo,full,1.0
+CEC 2017,cec2017|cec2017_f23|d30,eo,generic_phase,2.0
+CEC 2017,cec2017|cec2017_f23|d30,eo,no_novel_operator,3.0
+CEC 2017,cec2017|cec2017_f23|d30,eo,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f23|d30,gwo,full,1.0
+CEC 2017,cec2017|cec2017_f23|d30,gwo,generic_phase,3.0
+CEC 2017,cec2017|cec2017_f23|d30,gwo,no_novel_operator,2.0
+CEC 2017,cec2017|cec2017_f23|d30,gwo,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f23|d30,hho,full,2.0
+CEC 2017,cec2017|cec2017_f23|d30,hho,generic_phase,3.0
+CEC 2017,cec2017|cec2017_f23|d30,hho,no_novel_operator,4.0
+CEC 2017,cec2017|cec2017_f23|d30,hho,root_mapped,1.0
+CEC 2017,cec2017|cec2017_f23|d30,mpa,full,3.0
+CEC 2017,cec2017|cec2017_f23|d30,mpa,generic_phase,2.0
+CEC 2017,cec2017|cec2017_f23|d30,mpa,no_novel_operator,1.0
+CEC 2017,cec2017|cec2017_f23|d30,mpa,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f23|d30,rime,full,1.0
+CEC 2017,cec2017|cec2017_f23|d30,rime,generic_phase,3.0
+CEC 2017,cec2017|cec2017_f23|d30,rime,no_novel_operator,2.0
+CEC 2017,cec2017|cec2017_f23|d30,rime,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f23|d30,sma,full,3.0
+CEC 2017,cec2017|cec2017_f23|d30,sma,generic_phase,2.0
+CEC 2017,cec2017|cec2017_f23|d30,sma,no_novel_operator,4.0
+CEC 2017,cec2017|cec2017_f23|d30,sma,root_mapped,1.0
+CEC 2017,cec2017|cec2017_f23|d30,woa,full,1.0
+CEC 2017,cec2017|cec2017_f23|d30,woa,generic_phase,2.0
+CEC 2017,cec2017|cec2017_f23|d30,woa,no_novel_operator,3.0
+CEC 2017,cec2017|cec2017_f23|d30,woa,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f24|d10,eo,full,2.0
+CEC 2017,cec2017|cec2017_f24|d10,eo,generic_phase,4.0
+CEC 2017,cec2017|cec2017_f24|d10,eo,no_novel_operator,1.0
+CEC 2017,cec2017|cec2017_f24|d10,eo,root_mapped,3.0
+CEC 2017,cec2017|cec2017_f24|d10,gwo,full,1.0
+CEC 2017,cec2017|cec2017_f24|d10,gwo,generic_phase,3.0
+CEC 2017,cec2017|cec2017_f24|d10,gwo,no_novel_operator,2.0
+CEC 2017,cec2017|cec2017_f24|d10,gwo,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f24|d10,hho,full,2.0
+CEC 2017,cec2017|cec2017_f24|d10,hho,generic_phase,3.0
+CEC 2017,cec2017|cec2017_f24|d10,hho,no_novel_operator,4.0
+CEC 2017,cec2017|cec2017_f24|d10,hho,root_mapped,1.0
+CEC 2017,cec2017|cec2017_f24|d10,mpa,full,2.0
+CEC 2017,cec2017|cec2017_f24|d10,mpa,generic_phase,1.0
+CEC 2017,cec2017|cec2017_f24|d10,mpa,no_novel_operator,3.0
+CEC 2017,cec2017|cec2017_f24|d10,mpa,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f24|d10,rime,full,1.0
+CEC 2017,cec2017|cec2017_f24|d10,rime,generic_phase,3.0
+CEC 2017,cec2017|cec2017_f24|d10,rime,no_novel_operator,2.0
+CEC 2017,cec2017|cec2017_f24|d10,rime,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f24|d10,sma,full,3.0
+CEC 2017,cec2017|cec2017_f24|d10,sma,generic_phase,2.0
+CEC 2017,cec2017|cec2017_f24|d10,sma,no_novel_operator,4.0
+CEC 2017,cec2017|cec2017_f24|d10,sma,root_mapped,1.0
+CEC 2017,cec2017|cec2017_f24|d10,woa,full,2.0
+CEC 2017,cec2017|cec2017_f24|d10,woa,generic_phase,1.0
+CEC 2017,cec2017|cec2017_f24|d10,woa,no_novel_operator,3.0
+CEC 2017,cec2017|cec2017_f24|d10,woa,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f24|d30,eo,full,3.0
+CEC 2017,cec2017|cec2017_f24|d30,eo,generic_phase,2.0
+CEC 2017,cec2017|cec2017_f24|d30,eo,no_novel_operator,1.0
+CEC 2017,cec2017|cec2017_f24|d30,eo,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f24|d30,gwo,full,1.0
+CEC 2017,cec2017|cec2017_f24|d30,gwo,generic_phase,2.0
+CEC 2017,cec2017|cec2017_f24|d30,gwo,no_novel_operator,3.0
+CEC 2017,cec2017|cec2017_f24|d30,gwo,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f24|d30,hho,full,2.0
+CEC 2017,cec2017|cec2017_f24|d30,hho,generic_phase,3.0
+CEC 2017,cec2017|cec2017_f24|d30,hho,no_novel_operator,4.0
+CEC 2017,cec2017|cec2017_f24|d30,hho,root_mapped,1.0
+CEC 2017,cec2017|cec2017_f24|d30,mpa,full,2.0
+CEC 2017,cec2017|cec2017_f24|d30,mpa,generic_phase,3.0
+CEC 2017,cec2017|cec2017_f24|d30,mpa,no_novel_operator,1.0
+CEC 2017,cec2017|cec2017_f24|d30,mpa,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f24|d30,rime,full,1.0
+CEC 2017,cec2017|cec2017_f24|d30,rime,generic_phase,3.0
+CEC 2017,cec2017|cec2017_f24|d30,rime,no_novel_operator,2.0
+CEC 2017,cec2017|cec2017_f24|d30,rime,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f24|d30,sma,full,3.0
+CEC 2017,cec2017|cec2017_f24|d30,sma,generic_phase,2.0
+CEC 2017,cec2017|cec2017_f24|d30,sma,no_novel_operator,4.0
+CEC 2017,cec2017|cec2017_f24|d30,sma,root_mapped,1.0
+CEC 2017,cec2017|cec2017_f24|d30,woa,full,2.0
+CEC 2017,cec2017|cec2017_f24|d30,woa,generic_phase,1.0
+CEC 2017,cec2017|cec2017_f24|d30,woa,no_novel_operator,3.0
+CEC 2017,cec2017|cec2017_f24|d30,woa,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f25|d10,eo,full,4.0
+CEC 2017,cec2017|cec2017_f25|d10,eo,generic_phase,3.0
+CEC 2017,cec2017|cec2017_f25|d10,eo,no_novel_operator,2.0
+CEC 2017,cec2017|cec2017_f25|d10,eo,root_mapped,1.0
+CEC 2017,cec2017|cec2017_f25|d10,gwo,full,2.0
+CEC 2017,cec2017|cec2017_f25|d10,gwo,generic_phase,3.0
+CEC 2017,cec2017|cec2017_f25|d10,gwo,no_novel_operator,1.0
+CEC 2017,cec2017|cec2017_f25|d10,gwo,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f25|d10,hho,full,1.0
+CEC 2017,cec2017|cec2017_f25|d10,hho,generic_phase,2.0
+CEC 2017,cec2017|cec2017_f25|d10,hho,no_novel_operator,4.0
+CEC 2017,cec2017|cec2017_f25|d10,hho,root_mapped,3.0
+CEC 2017,cec2017|cec2017_f25|d10,mpa,full,2.0
+CEC 2017,cec2017|cec2017_f25|d10,mpa,generic_phase,1.0
+CEC 2017,cec2017|cec2017_f25|d10,mpa,no_novel_operator,3.0
+CEC 2017,cec2017|cec2017_f25|d10,mpa,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f25|d10,rime,full,2.0
+CEC 2017,cec2017|cec2017_f25|d10,rime,generic_phase,3.0
+CEC 2017,cec2017|cec2017_f25|d10,rime,no_novel_operator,1.0
+CEC 2017,cec2017|cec2017_f25|d10,rime,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f25|d10,sma,full,2.0
+CEC 2017,cec2017|cec2017_f25|d10,sma,generic_phase,3.0
+CEC 2017,cec2017|cec2017_f25|d10,sma,no_novel_operator,1.0
+CEC 2017,cec2017|cec2017_f25|d10,sma,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f25|d10,woa,full,1.0
+CEC 2017,cec2017|cec2017_f25|d10,woa,generic_phase,2.0
+CEC 2017,cec2017|cec2017_f25|d10,woa,no_novel_operator,3.0
+CEC 2017,cec2017|cec2017_f25|d10,woa,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f25|d30,eo,full,3.0
+CEC 2017,cec2017|cec2017_f25|d30,eo,generic_phase,4.0
+CEC 2017,cec2017|cec2017_f25|d30,eo,no_novel_operator,2.0
+CEC 2017,cec2017|cec2017_f25|d30,eo,root_mapped,1.0
+CEC 2017,cec2017|cec2017_f25|d30,gwo,full,1.0
+CEC 2017,cec2017|cec2017_f25|d30,gwo,generic_phase,3.0
+CEC 2017,cec2017|cec2017_f25|d30,gwo,no_novel_operator,2.0
+CEC 2017,cec2017|cec2017_f25|d30,gwo,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f25|d30,hho,full,1.0
+CEC 2017,cec2017|cec2017_f25|d30,hho,generic_phase,4.0
+CEC 2017,cec2017|cec2017_f25|d30,hho,no_novel_operator,2.0
+CEC 2017,cec2017|cec2017_f25|d30,hho,root_mapped,3.0
+CEC 2017,cec2017|cec2017_f25|d30,mpa,full,2.0
+CEC 2017,cec2017|cec2017_f25|d30,mpa,generic_phase,1.0
+CEC 2017,cec2017|cec2017_f25|d30,mpa,no_novel_operator,3.0
+CEC 2017,cec2017|cec2017_f25|d30,mpa,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f25|d30,rime,full,2.0
+CEC 2017,cec2017|cec2017_f25|d30,rime,generic_phase,3.0
+CEC 2017,cec2017|cec2017_f25|d30,rime,no_novel_operator,1.0
+CEC 2017,cec2017|cec2017_f25|d30,rime,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f25|d30,sma,full,2.0
+CEC 2017,cec2017|cec2017_f25|d30,sma,generic_phase,3.0
+CEC 2017,cec2017|cec2017_f25|d30,sma,no_novel_operator,1.0
+CEC 2017,cec2017|cec2017_f25|d30,sma,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f25|d30,woa,full,2.0
+CEC 2017,cec2017|cec2017_f25|d30,woa,generic_phase,1.0
+CEC 2017,cec2017|cec2017_f25|d30,woa,no_novel_operator,3.0
+CEC 2017,cec2017|cec2017_f25|d30,woa,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f26|d10,eo,full,3.0
+CEC 2017,cec2017|cec2017_f26|d10,eo,generic_phase,4.0
+CEC 2017,cec2017|cec2017_f26|d10,eo,no_novel_operator,1.0
+CEC 2017,cec2017|cec2017_f26|d10,eo,root_mapped,2.0
+CEC 2017,cec2017|cec2017_f26|d10,gwo,full,2.0
+CEC 2017,cec2017|cec2017_f26|d10,gwo,generic_phase,3.0
+CEC 2017,cec2017|cec2017_f26|d10,gwo,no_novel_operator,1.0
+CEC 2017,cec2017|cec2017_f26|d10,gwo,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f26|d10,hho,full,1.0
+CEC 2017,cec2017|cec2017_f26|d10,hho,generic_phase,4.0
+CEC 2017,cec2017|cec2017_f26|d10,hho,no_novel_operator,3.0
+CEC 2017,cec2017|cec2017_f26|d10,hho,root_mapped,2.0
+CEC 2017,cec2017|cec2017_f26|d10,mpa,full,3.0
+CEC 2017,cec2017|cec2017_f26|d10,mpa,generic_phase,2.0
+CEC 2017,cec2017|cec2017_f26|d10,mpa,no_novel_operator,1.0
+CEC 2017,cec2017|cec2017_f26|d10,mpa,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f26|d10,rime,full,2.0
+CEC 2017,cec2017|cec2017_f26|d10,rime,generic_phase,3.0
+CEC 2017,cec2017|cec2017_f26|d10,rime,no_novel_operator,1.0
+CEC 2017,cec2017|cec2017_f26|d10,rime,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f26|d10,sma,full,2.0
+CEC 2017,cec2017|cec2017_f26|d10,sma,generic_phase,3.0
+CEC 2017,cec2017|cec2017_f26|d10,sma,no_novel_operator,1.0
+CEC 2017,cec2017|cec2017_f26|d10,sma,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f26|d10,woa,full,1.0
+CEC 2017,cec2017|cec2017_f26|d10,woa,generic_phase,2.0
+CEC 2017,cec2017|cec2017_f26|d10,woa,no_novel_operator,3.0
+CEC 2017,cec2017|cec2017_f26|d10,woa,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f26|d30,eo,full,3.0
+CEC 2017,cec2017|cec2017_f26|d30,eo,generic_phase,4.0
+CEC 2017,cec2017|cec2017_f26|d30,eo,no_novel_operator,2.0
+CEC 2017,cec2017|cec2017_f26|d30,eo,root_mapped,1.0
+CEC 2017,cec2017|cec2017_f26|d30,gwo,full,1.0
+CEC 2017,cec2017|cec2017_f26|d30,gwo,generic_phase,3.0
+CEC 2017,cec2017|cec2017_f26|d30,gwo,no_novel_operator,2.0
+CEC 2017,cec2017|cec2017_f26|d30,gwo,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f26|d30,hho,full,1.0
+CEC 2017,cec2017|cec2017_f26|d30,hho,generic_phase,4.0
+CEC 2017,cec2017|cec2017_f26|d30,hho,no_novel_operator,2.0
+CEC 2017,cec2017|cec2017_f26|d30,hho,root_mapped,3.0
+CEC 2017,cec2017|cec2017_f26|d30,mpa,full,1.0
+CEC 2017,cec2017|cec2017_f26|d30,mpa,generic_phase,2.0
+CEC 2017,cec2017|cec2017_f26|d30,mpa,no_novel_operator,3.0
+CEC 2017,cec2017|cec2017_f26|d30,mpa,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f26|d30,rime,full,1.0
+CEC 2017,cec2017|cec2017_f26|d30,rime,generic_phase,3.0
+CEC 2017,cec2017|cec2017_f26|d30,rime,no_novel_operator,2.0
+CEC 2017,cec2017|cec2017_f26|d30,rime,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f26|d30,sma,full,2.0
+CEC 2017,cec2017|cec2017_f26|d30,sma,generic_phase,3.0
+CEC 2017,cec2017|cec2017_f26|d30,sma,no_novel_operator,1.0
+CEC 2017,cec2017|cec2017_f26|d30,sma,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f26|d30,woa,full,2.0
+CEC 2017,cec2017|cec2017_f26|d30,woa,generic_phase,1.0
+CEC 2017,cec2017|cec2017_f26|d30,woa,no_novel_operator,3.0
+CEC 2017,cec2017|cec2017_f26|d30,woa,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f27|d10,eo,full,3.0
+CEC 2017,cec2017|cec2017_f27|d10,eo,generic_phase,4.0
+CEC 2017,cec2017|cec2017_f27|d10,eo,no_novel_operator,2.0
+CEC 2017,cec2017|cec2017_f27|d10,eo,root_mapped,1.0
+CEC 2017,cec2017|cec2017_f27|d10,gwo,full,1.0
+CEC 2017,cec2017|cec2017_f27|d10,gwo,generic_phase,3.0
+CEC 2017,cec2017|cec2017_f27|d10,gwo,no_novel_operator,2.0
+CEC 2017,cec2017|cec2017_f27|d10,gwo,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f27|d10,hho,full,1.0
+CEC 2017,cec2017|cec2017_f27|d10,hho,generic_phase,3.0
+CEC 2017,cec2017|cec2017_f27|d10,hho,no_novel_operator,4.0
+CEC 2017,cec2017|cec2017_f27|d10,hho,root_mapped,2.0
+CEC 2017,cec2017|cec2017_f27|d10,mpa,full,2.0
+CEC 2017,cec2017|cec2017_f27|d10,mpa,generic_phase,3.0
+CEC 2017,cec2017|cec2017_f27|d10,mpa,no_novel_operator,1.0
+CEC 2017,cec2017|cec2017_f27|d10,mpa,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f27|d10,rime,full,1.0
+CEC 2017,cec2017|cec2017_f27|d10,rime,generic_phase,3.0
+CEC 2017,cec2017|cec2017_f27|d10,rime,no_novel_operator,2.0
+CEC 2017,cec2017|cec2017_f27|d10,rime,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f27|d10,sma,full,2.0
+CEC 2017,cec2017|cec2017_f27|d10,sma,generic_phase,3.0
+CEC 2017,cec2017|cec2017_f27|d10,sma,no_novel_operator,1.0
+CEC 2017,cec2017|cec2017_f27|d10,sma,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f27|d10,woa,full,2.0
+CEC 2017,cec2017|cec2017_f27|d10,woa,generic_phase,1.0
+CEC 2017,cec2017|cec2017_f27|d10,woa,no_novel_operator,3.0
+CEC 2017,cec2017|cec2017_f27|d10,woa,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f27|d30,eo,full,3.0
+CEC 2017,cec2017|cec2017_f27|d30,eo,generic_phase,4.0
+CEC 2017,cec2017|cec2017_f27|d30,eo,no_novel_operator,2.0
+CEC 2017,cec2017|cec2017_f27|d30,eo,root_mapped,1.0
+CEC 2017,cec2017|cec2017_f27|d30,gwo,full,1.0
+CEC 2017,cec2017|cec2017_f27|d30,gwo,generic_phase,2.0
+CEC 2017,cec2017|cec2017_f27|d30,gwo,no_novel_operator,3.0
+CEC 2017,cec2017|cec2017_f27|d30,gwo,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f27|d30,hho,full,1.0
+CEC 2017,cec2017|cec2017_f27|d30,hho,generic_phase,3.0
+CEC 2017,cec2017|cec2017_f27|d30,hho,no_novel_operator,4.0
+CEC 2017,cec2017|cec2017_f27|d30,hho,root_mapped,2.0
+CEC 2017,cec2017|cec2017_f27|d30,mpa,full,2.0
+CEC 2017,cec2017|cec2017_f27|d30,mpa,generic_phase,3.0
+CEC 2017,cec2017|cec2017_f27|d30,mpa,no_novel_operator,1.0
+CEC 2017,cec2017|cec2017_f27|d30,mpa,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f27|d30,rime,full,1.0
+CEC 2017,cec2017|cec2017_f27|d30,rime,generic_phase,3.0
+CEC 2017,cec2017|cec2017_f27|d30,rime,no_novel_operator,2.0
+CEC 2017,cec2017|cec2017_f27|d30,rime,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f27|d30,sma,full,4.0
+CEC 2017,cec2017|cec2017_f27|d30,sma,generic_phase,3.0
+CEC 2017,cec2017|cec2017_f27|d30,sma,no_novel_operator,1.0
+CEC 2017,cec2017|cec2017_f27|d30,sma,root_mapped,2.0
+CEC 2017,cec2017|cec2017_f27|d30,woa,full,2.0
+CEC 2017,cec2017|cec2017_f27|d30,woa,generic_phase,1.0
+CEC 2017,cec2017|cec2017_f27|d30,woa,no_novel_operator,3.0
+CEC 2017,cec2017|cec2017_f27|d30,woa,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f28|d10,eo,full,3.0
+CEC 2017,cec2017|cec2017_f28|d10,eo,generic_phase,4.0
+CEC 2017,cec2017|cec2017_f28|d10,eo,no_novel_operator,2.0
+CEC 2017,cec2017|cec2017_f28|d10,eo,root_mapped,1.0
+CEC 2017,cec2017|cec2017_f28|d10,gwo,full,3.0
+CEC 2017,cec2017|cec2017_f28|d10,gwo,generic_phase,2.0
+CEC 2017,cec2017|cec2017_f28|d10,gwo,no_novel_operator,1.0
+CEC 2017,cec2017|cec2017_f28|d10,gwo,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f28|d10,hho,full,1.0
+CEC 2017,cec2017|cec2017_f28|d10,hho,generic_phase,3.0
+CEC 2017,cec2017|cec2017_f28|d10,hho,no_novel_operator,4.0
+CEC 2017,cec2017|cec2017_f28|d10,hho,root_mapped,2.0
+CEC 2017,cec2017|cec2017_f28|d10,mpa,full,2.0
+CEC 2017,cec2017|cec2017_f28|d10,mpa,generic_phase,1.0
+CEC 2017,cec2017|cec2017_f28|d10,mpa,no_novel_operator,3.0
+CEC 2017,cec2017|cec2017_f28|d10,mpa,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f28|d10,rime,full,1.0
+CEC 2017,cec2017|cec2017_f28|d10,rime,generic_phase,3.0
+CEC 2017,cec2017|cec2017_f28|d10,rime,no_novel_operator,2.0
+CEC 2017,cec2017|cec2017_f28|d10,rime,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f28|d10,sma,full,3.0
+CEC 2017,cec2017|cec2017_f28|d10,sma,generic_phase,1.0
+CEC 2017,cec2017|cec2017_f28|d10,sma,no_novel_operator,2.0
+CEC 2017,cec2017|cec2017_f28|d10,sma,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f28|d10,woa,full,1.0
+CEC 2017,cec2017|cec2017_f28|d10,woa,generic_phase,2.0
+CEC 2017,cec2017|cec2017_f28|d10,woa,no_novel_operator,3.0
+CEC 2017,cec2017|cec2017_f28|d10,woa,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f28|d30,eo,full,3.0
+CEC 2017,cec2017|cec2017_f28|d30,eo,generic_phase,4.0
+CEC 2017,cec2017|cec2017_f28|d30,eo,no_novel_operator,1.0
+CEC 2017,cec2017|cec2017_f28|d30,eo,root_mapped,2.0
+CEC 2017,cec2017|cec2017_f28|d30,gwo,full,3.0
+CEC 2017,cec2017|cec2017_f28|d30,gwo,generic_phase,2.0
+CEC 2017,cec2017|cec2017_f28|d30,gwo,no_novel_operator,1.0
+CEC 2017,cec2017|cec2017_f28|d30,gwo,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f28|d30,hho,full,1.0
+CEC 2017,cec2017|cec2017_f28|d30,hho,generic_phase,4.0
+CEC 2017,cec2017|cec2017_f28|d30,hho,no_novel_operator,3.0
+CEC 2017,cec2017|cec2017_f28|d30,hho,root_mapped,2.0
+CEC 2017,cec2017|cec2017_f28|d30,mpa,full,2.0
+CEC 2017,cec2017|cec2017_f28|d30,mpa,generic_phase,3.0
+CEC 2017,cec2017|cec2017_f28|d30,mpa,no_novel_operator,1.0
+CEC 2017,cec2017|cec2017_f28|d30,mpa,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f28|d30,rime,full,1.0
+CEC 2017,cec2017|cec2017_f28|d30,rime,generic_phase,3.0
+CEC 2017,cec2017|cec2017_f28|d30,rime,no_novel_operator,2.0
+CEC 2017,cec2017|cec2017_f28|d30,rime,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f28|d30,sma,full,3.0
+CEC 2017,cec2017|cec2017_f28|d30,sma,generic_phase,1.0
+CEC 2017,cec2017|cec2017_f28|d30,sma,no_novel_operator,4.0
+CEC 2017,cec2017|cec2017_f28|d30,sma,root_mapped,2.0
+CEC 2017,cec2017|cec2017_f28|d30,woa,full,2.0
+CEC 2017,cec2017|cec2017_f28|d30,woa,generic_phase,1.0
+CEC 2017,cec2017|cec2017_f28|d30,woa,no_novel_operator,3.0
+CEC 2017,cec2017|cec2017_f28|d30,woa,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f29|d30,eo,full,3.0
+CEC 2017,cec2017|cec2017_f29|d30,eo,generic_phase,4.0
+CEC 2017,cec2017|cec2017_f29|d30,eo,no_novel_operator,2.0
+CEC 2017,cec2017|cec2017_f29|d30,eo,root_mapped,1.0
+CEC 2017,cec2017|cec2017_f29|d30,gwo,full,3.0
+CEC 2017,cec2017|cec2017_f29|d30,gwo,generic_phase,1.0
+CEC 2017,cec2017|cec2017_f29|d30,gwo,no_novel_operator,2.0
+CEC 2017,cec2017|cec2017_f29|d30,gwo,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f29|d30,hho,full,2.0
+CEC 2017,cec2017|cec2017_f29|d30,hho,generic_phase,3.0
+CEC 2017,cec2017|cec2017_f29|d30,hho,no_novel_operator,4.0
+CEC 2017,cec2017|cec2017_f29|d30,hho,root_mapped,1.0
+CEC 2017,cec2017|cec2017_f29|d30,mpa,full,3.0
+CEC 2017,cec2017|cec2017_f29|d30,mpa,generic_phase,2.0
+CEC 2017,cec2017|cec2017_f29|d30,mpa,no_novel_operator,1.0
+CEC 2017,cec2017|cec2017_f29|d30,mpa,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f29|d30,rime,full,2.0
+CEC 2017,cec2017|cec2017_f29|d30,rime,generic_phase,3.0
+CEC 2017,cec2017|cec2017_f29|d30,rime,no_novel_operator,1.0
+CEC 2017,cec2017|cec2017_f29|d30,rime,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f29|d30,sma,full,3.0
+CEC 2017,cec2017|cec2017_f29|d30,sma,generic_phase,1.0
+CEC 2017,cec2017|cec2017_f29|d30,sma,no_novel_operator,4.0
+CEC 2017,cec2017|cec2017_f29|d30,sma,root_mapped,2.0
+CEC 2017,cec2017|cec2017_f29|d30,woa,full,2.0
+CEC 2017,cec2017|cec2017_f29|d30,woa,generic_phase,1.0
+CEC 2017,cec2017|cec2017_f29|d30,woa,no_novel_operator,3.0
+CEC 2017,cec2017|cec2017_f29|d30,woa,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f2|d10,eo,full,2.0
+CEC 2017,cec2017|cec2017_f2|d10,eo,generic_phase,4.0
+CEC 2017,cec2017|cec2017_f2|d10,eo,no_novel_operator,1.0
+CEC 2017,cec2017|cec2017_f2|d10,eo,root_mapped,3.0
+CEC 2017,cec2017|cec2017_f2|d10,gwo,full,2.0
+CEC 2017,cec2017|cec2017_f2|d10,gwo,generic_phase,3.0
+CEC 2017,cec2017|cec2017_f2|d10,gwo,no_novel_operator,1.0
+CEC 2017,cec2017|cec2017_f2|d10,gwo,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f2|d10,hho,full,2.0
+CEC 2017,cec2017|cec2017_f2|d10,hho,generic_phase,3.0
+CEC 2017,cec2017|cec2017_f2|d10,hho,no_novel_operator,4.0
+CEC 2017,cec2017|cec2017_f2|d10,hho,root_mapped,1.0
+CEC 2017,cec2017|cec2017_f2|d10,mpa,full,2.0
+CEC 2017,cec2017|cec2017_f2|d10,mpa,generic_phase,1.0
+CEC 2017,cec2017|cec2017_f2|d10,mpa,no_novel_operator,3.0
+CEC 2017,cec2017|cec2017_f2|d10,mpa,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f2|d10,rime,full,1.0
+CEC 2017,cec2017|cec2017_f2|d10,rime,generic_phase,3.0
+CEC 2017,cec2017|cec2017_f2|d10,rime,no_novel_operator,2.0
+CEC 2017,cec2017|cec2017_f2|d10,rime,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f2|d10,sma,full,3.0
+CEC 2017,cec2017|cec2017_f2|d10,sma,generic_phase,2.0
+CEC 2017,cec2017|cec2017_f2|d10,sma,no_novel_operator,4.0
+CEC 2017,cec2017|cec2017_f2|d10,sma,root_mapped,1.0
+CEC 2017,cec2017|cec2017_f2|d10,woa,full,2.0
+CEC 2017,cec2017|cec2017_f2|d10,woa,generic_phase,1.0
+CEC 2017,cec2017|cec2017_f2|d10,woa,no_novel_operator,3.0
+CEC 2017,cec2017|cec2017_f2|d10,woa,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f2|d30,eo,full,1.0
+CEC 2017,cec2017|cec2017_f2|d30,eo,generic_phase,2.0
+CEC 2017,cec2017|cec2017_f2|d30,eo,no_novel_operator,3.0
+CEC 2017,cec2017|cec2017_f2|d30,eo,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f2|d30,gwo,full,2.0
+CEC 2017,cec2017|cec2017_f2|d30,gwo,generic_phase,3.0
+CEC 2017,cec2017|cec2017_f2|d30,gwo,no_novel_operator,1.0
+CEC 2017,cec2017|cec2017_f2|d30,gwo,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f2|d30,hho,full,3.0
+CEC 2017,cec2017|cec2017_f2|d30,hho,generic_phase,2.0
+CEC 2017,cec2017|cec2017_f2|d30,hho,no_novel_operator,4.0
+CEC 2017,cec2017|cec2017_f2|d30,hho,root_mapped,1.0
+CEC 2017,cec2017|cec2017_f2|d30,mpa,full,2.0
+CEC 2017,cec2017|cec2017_f2|d30,mpa,generic_phase,3.0
+CEC 2017,cec2017|cec2017_f2|d30,mpa,no_novel_operator,1.0
+CEC 2017,cec2017|cec2017_f2|d30,mpa,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f2|d30,rime,full,1.0
+CEC 2017,cec2017|cec2017_f2|d30,rime,generic_phase,3.0
+CEC 2017,cec2017|cec2017_f2|d30,rime,no_novel_operator,2.0
+CEC 2017,cec2017|cec2017_f2|d30,rime,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f2|d30,sma,full,3.0
+CEC 2017,cec2017|cec2017_f2|d30,sma,generic_phase,2.0
+CEC 2017,cec2017|cec2017_f2|d30,sma,no_novel_operator,4.0
+CEC 2017,cec2017|cec2017_f2|d30,sma,root_mapped,1.0
+CEC 2017,cec2017|cec2017_f2|d30,woa,full,2.0
+CEC 2017,cec2017|cec2017_f2|d30,woa,generic_phase,1.0
+CEC 2017,cec2017|cec2017_f2|d30,woa,no_novel_operator,3.0
+CEC 2017,cec2017|cec2017_f2|d30,woa,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f3|d10,eo,full,4.0
+CEC 2017,cec2017|cec2017_f3|d10,eo,generic_phase,3.0
+CEC 2017,cec2017|cec2017_f3|d10,eo,no_novel_operator,2.0
+CEC 2017,cec2017|cec2017_f3|d10,eo,root_mapped,1.0
+CEC 2017,cec2017|cec2017_f3|d10,gwo,full,3.0
+CEC 2017,cec2017|cec2017_f3|d10,gwo,generic_phase,1.0
+CEC 2017,cec2017|cec2017_f3|d10,gwo,no_novel_operator,2.0
+CEC 2017,cec2017|cec2017_f3|d10,gwo,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f3|d10,hho,full,2.0
+CEC 2017,cec2017|cec2017_f3|d10,hho,generic_phase,3.0
+CEC 2017,cec2017|cec2017_f3|d10,hho,no_novel_operator,4.0
+CEC 2017,cec2017|cec2017_f3|d10,hho,root_mapped,1.0
+CEC 2017,cec2017|cec2017_f3|d10,mpa,full,1.0
+CEC 2017,cec2017|cec2017_f3|d10,mpa,generic_phase,2.0
+CEC 2017,cec2017|cec2017_f3|d10,mpa,no_novel_operator,3.0
+CEC 2017,cec2017|cec2017_f3|d10,mpa,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f3|d10,rime,full,2.0
+CEC 2017,cec2017|cec2017_f3|d10,rime,generic_phase,3.0
+CEC 2017,cec2017|cec2017_f3|d10,rime,no_novel_operator,1.0
+CEC 2017,cec2017|cec2017_f3|d10,rime,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f3|d10,sma,full,3.0
+CEC 2017,cec2017|cec2017_f3|d10,sma,generic_phase,2.0
+CEC 2017,cec2017|cec2017_f3|d10,sma,no_novel_operator,4.0
+CEC 2017,cec2017|cec2017_f3|d10,sma,root_mapped,1.0
+CEC 2017,cec2017|cec2017_f3|d10,woa,full,2.0
+CEC 2017,cec2017|cec2017_f3|d10,woa,generic_phase,1.0
+CEC 2017,cec2017|cec2017_f3|d10,woa,no_novel_operator,3.0
+CEC 2017,cec2017|cec2017_f3|d10,woa,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f3|d30,eo,full,1.0
+CEC 2017,cec2017|cec2017_f3|d30,eo,generic_phase,2.0
+CEC 2017,cec2017|cec2017_f3|d30,eo,no_novel_operator,3.0
+CEC 2017,cec2017|cec2017_f3|d30,eo,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f3|d30,gwo,full,1.0
+CEC 2017,cec2017|cec2017_f3|d30,gwo,generic_phase,3.0
+CEC 2017,cec2017|cec2017_f3|d30,gwo,no_novel_operator,2.0
+CEC 2017,cec2017|cec2017_f3|d30,gwo,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f3|d30,hho,full,1.0
+CEC 2017,cec2017|cec2017_f3|d30,hho,generic_phase,3.0
+CEC 2017,cec2017|cec2017_f3|d30,hho,no_novel_operator,4.0
+CEC 2017,cec2017|cec2017_f3|d30,hho,root_mapped,2.0
+CEC 2017,cec2017|cec2017_f3|d30,mpa,full,2.0
+CEC 2017,cec2017|cec2017_f3|d30,mpa,generic_phase,3.0
+CEC 2017,cec2017|cec2017_f3|d30,mpa,no_novel_operator,1.0
+CEC 2017,cec2017|cec2017_f3|d30,mpa,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f3|d30,rime,full,1.0
+CEC 2017,cec2017|cec2017_f3|d30,rime,generic_phase,3.0
+CEC 2017,cec2017|cec2017_f3|d30,rime,no_novel_operator,2.0
+CEC 2017,cec2017|cec2017_f3|d30,rime,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f3|d30,sma,full,3.0
+CEC 2017,cec2017|cec2017_f3|d30,sma,generic_phase,2.0
+CEC 2017,cec2017|cec2017_f3|d30,sma,no_novel_operator,4.0
+CEC 2017,cec2017|cec2017_f3|d30,sma,root_mapped,1.0
+CEC 2017,cec2017|cec2017_f3|d30,woa,full,2.0
+CEC 2017,cec2017|cec2017_f3|d30,woa,generic_phase,1.0
+CEC 2017,cec2017|cec2017_f3|d30,woa,no_novel_operator,3.0
+CEC 2017,cec2017|cec2017_f3|d30,woa,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f4|d10,eo,full,2.0
+CEC 2017,cec2017|cec2017_f4|d10,eo,generic_phase,4.0
+CEC 2017,cec2017|cec2017_f4|d10,eo,no_novel_operator,1.0
+CEC 2017,cec2017|cec2017_f4|d10,eo,root_mapped,3.0
+CEC 2017,cec2017|cec2017_f4|d10,gwo,full,2.0
+CEC 2017,cec2017|cec2017_f4|d10,gwo,generic_phase,1.0
+CEC 2017,cec2017|cec2017_f4|d10,gwo,no_novel_operator,3.0
+CEC 2017,cec2017|cec2017_f4|d10,gwo,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f4|d10,hho,full,1.0
+CEC 2017,cec2017|cec2017_f4|d10,hho,generic_phase,3.0
+CEC 2017,cec2017|cec2017_f4|d10,hho,no_novel_operator,4.0
+CEC 2017,cec2017|cec2017_f4|d10,hho,root_mapped,2.0
+CEC 2017,cec2017|cec2017_f4|d10,mpa,full,2.0
+CEC 2017,cec2017|cec2017_f4|d10,mpa,generic_phase,1.0
+CEC 2017,cec2017|cec2017_f4|d10,mpa,no_novel_operator,3.0
+CEC 2017,cec2017|cec2017_f4|d10,mpa,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f4|d10,rime,full,1.0
+CEC 2017,cec2017|cec2017_f4|d10,rime,generic_phase,3.0
+CEC 2017,cec2017|cec2017_f4|d10,rime,no_novel_operator,2.0
+CEC 2017,cec2017|cec2017_f4|d10,rime,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f4|d10,sma,full,4.0
+CEC 2017,cec2017|cec2017_f4|d10,sma,generic_phase,2.0
+CEC 2017,cec2017|cec2017_f4|d10,sma,no_novel_operator,3.0
+CEC 2017,cec2017|cec2017_f4|d10,sma,root_mapped,1.0
+CEC 2017,cec2017|cec2017_f4|d10,woa,full,1.0
+CEC 2017,cec2017|cec2017_f4|d10,woa,generic_phase,2.0
+CEC 2017,cec2017|cec2017_f4|d10,woa,no_novel_operator,3.0
+CEC 2017,cec2017|cec2017_f4|d10,woa,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f4|d30,eo,full,3.0
+CEC 2017,cec2017|cec2017_f4|d30,eo,generic_phase,4.0
+CEC 2017,cec2017|cec2017_f4|d30,eo,no_novel_operator,2.0
+CEC 2017,cec2017|cec2017_f4|d30,eo,root_mapped,1.0
+CEC 2017,cec2017|cec2017_f4|d30,gwo,full,1.0
+CEC 2017,cec2017|cec2017_f4|d30,gwo,generic_phase,3.0
+CEC 2017,cec2017|cec2017_f4|d30,gwo,no_novel_operator,2.0
+CEC 2017,cec2017|cec2017_f4|d30,gwo,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f4|d30,hho,full,2.0
+CEC 2017,cec2017|cec2017_f4|d30,hho,generic_phase,3.0
+CEC 2017,cec2017|cec2017_f4|d30,hho,no_novel_operator,4.0
+CEC 2017,cec2017|cec2017_f4|d30,hho,root_mapped,1.0
+CEC 2017,cec2017|cec2017_f4|d30,mpa,full,3.0
+CEC 2017,cec2017|cec2017_f4|d30,mpa,generic_phase,2.0
+CEC 2017,cec2017|cec2017_f4|d30,mpa,no_novel_operator,1.0
+CEC 2017,cec2017|cec2017_f4|d30,mpa,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f4|d30,rime,full,1.0
+CEC 2017,cec2017|cec2017_f4|d30,rime,generic_phase,3.0
+CEC 2017,cec2017|cec2017_f4|d30,rime,no_novel_operator,2.0
+CEC 2017,cec2017|cec2017_f4|d30,rime,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f4|d30,sma,full,3.0
+CEC 2017,cec2017|cec2017_f4|d30,sma,generic_phase,2.0
+CEC 2017,cec2017|cec2017_f4|d30,sma,no_novel_operator,4.0
+CEC 2017,cec2017|cec2017_f4|d30,sma,root_mapped,1.0
+CEC 2017,cec2017|cec2017_f4|d30,woa,full,2.0
+CEC 2017,cec2017|cec2017_f4|d30,woa,generic_phase,1.0
+CEC 2017,cec2017|cec2017_f4|d30,woa,no_novel_operator,3.0
+CEC 2017,cec2017|cec2017_f4|d30,woa,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f5|d10,eo,full,2.0
+CEC 2017,cec2017|cec2017_f5|d10,eo,generic_phase,4.0
+CEC 2017,cec2017|cec2017_f5|d10,eo,no_novel_operator,1.0
+CEC 2017,cec2017|cec2017_f5|d10,eo,root_mapped,3.0
+CEC 2017,cec2017|cec2017_f5|d10,gwo,full,2.0
+CEC 2017,cec2017|cec2017_f5|d10,gwo,generic_phase,3.0
+CEC 2017,cec2017|cec2017_f5|d10,gwo,no_novel_operator,1.0
+CEC 2017,cec2017|cec2017_f5|d10,gwo,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f5|d10,hho,full,2.0
+CEC 2017,cec2017|cec2017_f5|d10,hho,generic_phase,4.0
+CEC 2017,cec2017|cec2017_f5|d10,hho,no_novel_operator,3.0
+CEC 2017,cec2017|cec2017_f5|d10,hho,root_mapped,1.0
+CEC 2017,cec2017|cec2017_f5|d10,mpa,full,2.0
+CEC 2017,cec2017|cec2017_f5|d10,mpa,generic_phase,3.0
+CEC 2017,cec2017|cec2017_f5|d10,mpa,no_novel_operator,1.0
+CEC 2017,cec2017|cec2017_f5|d10,mpa,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f5|d10,rime,full,1.0
+CEC 2017,cec2017|cec2017_f5|d10,rime,generic_phase,3.0
+CEC 2017,cec2017|cec2017_f5|d10,rime,no_novel_operator,2.0
+CEC 2017,cec2017|cec2017_f5|d10,rime,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f5|d10,sma,full,3.0
+CEC 2017,cec2017|cec2017_f5|d10,sma,generic_phase,4.0
+CEC 2017,cec2017|cec2017_f5|d10,sma,no_novel_operator,2.0
+CEC 2017,cec2017|cec2017_f5|d10,sma,root_mapped,1.0
+CEC 2017,cec2017|cec2017_f5|d10,woa,full,2.0
+CEC 2017,cec2017|cec2017_f5|d10,woa,generic_phase,1.0
+CEC 2017,cec2017|cec2017_f5|d10,woa,no_novel_operator,3.0
+CEC 2017,cec2017|cec2017_f5|d10,woa,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f5|d30,eo,full,2.0
+CEC 2017,cec2017|cec2017_f5|d30,eo,generic_phase,4.0
+CEC 2017,cec2017|cec2017_f5|d30,eo,no_novel_operator,1.0
+CEC 2017,cec2017|cec2017_f5|d30,eo,root_mapped,3.0
+CEC 2017,cec2017|cec2017_f5|d30,gwo,full,3.0
+CEC 2017,cec2017|cec2017_f5|d30,gwo,generic_phase,1.0
+CEC 2017,cec2017|cec2017_f5|d30,gwo,no_novel_operator,2.0
+CEC 2017,cec2017|cec2017_f5|d30,gwo,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f5|d30,hho,full,2.0
+CEC 2017,cec2017|cec2017_f5|d30,hho,generic_phase,4.0
+CEC 2017,cec2017|cec2017_f5|d30,hho,no_novel_operator,3.0
+CEC 2017,cec2017|cec2017_f5|d30,hho,root_mapped,1.0
+CEC 2017,cec2017|cec2017_f5|d30,mpa,full,3.0
+CEC 2017,cec2017|cec2017_f5|d30,mpa,generic_phase,2.0
+CEC 2017,cec2017|cec2017_f5|d30,mpa,no_novel_operator,1.0
+CEC 2017,cec2017|cec2017_f5|d30,mpa,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f5|d30,rime,full,1.0
+CEC 2017,cec2017|cec2017_f5|d30,rime,generic_phase,3.0
+CEC 2017,cec2017|cec2017_f5|d30,rime,no_novel_operator,2.0
+CEC 2017,cec2017|cec2017_f5|d30,rime,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f5|d30,sma,full,3.0
+CEC 2017,cec2017|cec2017_f5|d30,sma,generic_phase,2.0
+CEC 2017,cec2017|cec2017_f5|d30,sma,no_novel_operator,4.0
+CEC 2017,cec2017|cec2017_f5|d30,sma,root_mapped,1.0
+CEC 2017,cec2017|cec2017_f5|d30,woa,full,2.0
+CEC 2017,cec2017|cec2017_f5|d30,woa,generic_phase,1.0
+CEC 2017,cec2017|cec2017_f5|d30,woa,no_novel_operator,3.0
+CEC 2017,cec2017|cec2017_f5|d30,woa,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f6|d10,eo,full,4.0
+CEC 2017,cec2017|cec2017_f6|d10,eo,generic_phase,3.0
+CEC 2017,cec2017|cec2017_f6|d10,eo,no_novel_operator,1.0
+CEC 2017,cec2017|cec2017_f6|d10,eo,root_mapped,2.0
+CEC 2017,cec2017|cec2017_f6|d10,gwo,full,1.0
+CEC 2017,cec2017|cec2017_f6|d10,gwo,generic_phase,2.0
+CEC 2017,cec2017|cec2017_f6|d10,gwo,no_novel_operator,3.0
+CEC 2017,cec2017|cec2017_f6|d10,gwo,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f6|d10,hho,full,1.0
+CEC 2017,cec2017|cec2017_f6|d10,hho,generic_phase,3.0
+CEC 2017,cec2017|cec2017_f6|d10,hho,no_novel_operator,4.0
+CEC 2017,cec2017|cec2017_f6|d10,hho,root_mapped,2.0
+CEC 2017,cec2017|cec2017_f6|d10,mpa,full,2.0
+CEC 2017,cec2017|cec2017_f6|d10,mpa,generic_phase,1.0
+CEC 2017,cec2017|cec2017_f6|d10,mpa,no_novel_operator,3.0
+CEC 2017,cec2017|cec2017_f6|d10,mpa,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f6|d10,rime,full,1.0
+CEC 2017,cec2017|cec2017_f6|d10,rime,generic_phase,3.0
+CEC 2017,cec2017|cec2017_f6|d10,rime,no_novel_operator,2.0
+CEC 2017,cec2017|cec2017_f6|d10,rime,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f6|d10,sma,full,4.0
+CEC 2017,cec2017|cec2017_f6|d10,sma,generic_phase,2.0
+CEC 2017,cec2017|cec2017_f6|d10,sma,no_novel_operator,3.0
+CEC 2017,cec2017|cec2017_f6|d10,sma,root_mapped,1.0
+CEC 2017,cec2017|cec2017_f6|d10,woa,full,1.0
+CEC 2017,cec2017|cec2017_f6|d10,woa,generic_phase,2.0
+CEC 2017,cec2017|cec2017_f6|d10,woa,no_novel_operator,3.0
+CEC 2017,cec2017|cec2017_f6|d10,woa,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f6|d30,eo,full,2.0
+CEC 2017,cec2017|cec2017_f6|d30,eo,generic_phase,3.0
+CEC 2017,cec2017|cec2017_f6|d30,eo,no_novel_operator,1.0
+CEC 2017,cec2017|cec2017_f6|d30,eo,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f6|d30,gwo,full,1.0
+CEC 2017,cec2017|cec2017_f6|d30,gwo,generic_phase,3.0
+CEC 2017,cec2017|cec2017_f6|d30,gwo,no_novel_operator,2.0
+CEC 2017,cec2017|cec2017_f6|d30,gwo,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f6|d30,hho,full,1.0
+CEC 2017,cec2017|cec2017_f6|d30,hho,generic_phase,3.0
+CEC 2017,cec2017|cec2017_f6|d30,hho,no_novel_operator,4.0
+CEC 2017,cec2017|cec2017_f6|d30,hho,root_mapped,2.0
+CEC 2017,cec2017|cec2017_f6|d30,mpa,full,2.0
+CEC 2017,cec2017|cec2017_f6|d30,mpa,generic_phase,3.0
+CEC 2017,cec2017|cec2017_f6|d30,mpa,no_novel_operator,1.0
+CEC 2017,cec2017|cec2017_f6|d30,mpa,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f6|d30,rime,full,1.0
+CEC 2017,cec2017|cec2017_f6|d30,rime,generic_phase,3.0
+CEC 2017,cec2017|cec2017_f6|d30,rime,no_novel_operator,2.0
+CEC 2017,cec2017|cec2017_f6|d30,rime,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f6|d30,sma,full,3.0
+CEC 2017,cec2017|cec2017_f6|d30,sma,generic_phase,2.0
+CEC 2017,cec2017|cec2017_f6|d30,sma,no_novel_operator,4.0
+CEC 2017,cec2017|cec2017_f6|d30,sma,root_mapped,1.0
+CEC 2017,cec2017|cec2017_f6|d30,woa,full,2.0
+CEC 2017,cec2017|cec2017_f6|d30,woa,generic_phase,1.0
+CEC 2017,cec2017|cec2017_f6|d30,woa,no_novel_operator,3.0
+CEC 2017,cec2017|cec2017_f6|d30,woa,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f7|d10,eo,full,1.0
+CEC 2017,cec2017|cec2017_f7|d10,eo,generic_phase,2.0
+CEC 2017,cec2017|cec2017_f7|d10,eo,no_novel_operator,3.0
+CEC 2017,cec2017|cec2017_f7|d10,eo,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f7|d10,gwo,full,1.0
+CEC 2017,cec2017|cec2017_f7|d10,gwo,generic_phase,2.0
+CEC 2017,cec2017|cec2017_f7|d10,gwo,no_novel_operator,3.0
+CEC 2017,cec2017|cec2017_f7|d10,gwo,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f7|d10,hho,full,2.0
+CEC 2017,cec2017|cec2017_f7|d10,hho,generic_phase,4.0
+CEC 2017,cec2017|cec2017_f7|d10,hho,no_novel_operator,3.0
+CEC 2017,cec2017|cec2017_f7|d10,hho,root_mapped,1.0
+CEC 2017,cec2017|cec2017_f7|d10,mpa,full,2.0
+CEC 2017,cec2017|cec2017_f7|d10,mpa,generic_phase,3.0
+CEC 2017,cec2017|cec2017_f7|d10,mpa,no_novel_operator,1.0
+CEC 2017,cec2017|cec2017_f7|d10,mpa,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f7|d10,rime,full,1.0
+CEC 2017,cec2017|cec2017_f7|d10,rime,generic_phase,3.0
+CEC 2017,cec2017|cec2017_f7|d10,rime,no_novel_operator,2.0
+CEC 2017,cec2017|cec2017_f7|d10,rime,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f7|d10,sma,full,3.0
+CEC 2017,cec2017|cec2017_f7|d10,sma,generic_phase,2.0
+CEC 2017,cec2017|cec2017_f7|d10,sma,no_novel_operator,4.0
+CEC 2017,cec2017|cec2017_f7|d10,sma,root_mapped,1.0
+CEC 2017,cec2017|cec2017_f7|d10,woa,full,2.0
+CEC 2017,cec2017|cec2017_f7|d10,woa,generic_phase,1.0
+CEC 2017,cec2017|cec2017_f7|d10,woa,no_novel_operator,3.0
+CEC 2017,cec2017|cec2017_f7|d10,woa,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f7|d30,eo,full,1.0
+CEC 2017,cec2017|cec2017_f7|d30,eo,generic_phase,2.0
+CEC 2017,cec2017|cec2017_f7|d30,eo,no_novel_operator,4.0
+CEC 2017,cec2017|cec2017_f7|d30,eo,root_mapped,3.0
+CEC 2017,cec2017|cec2017_f7|d30,gwo,full,2.0
+CEC 2017,cec2017|cec2017_f7|d30,gwo,generic_phase,1.0
+CEC 2017,cec2017|cec2017_f7|d30,gwo,no_novel_operator,3.0
+CEC 2017,cec2017|cec2017_f7|d30,gwo,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f7|d30,hho,full,2.0
+CEC 2017,cec2017|cec2017_f7|d30,hho,generic_phase,3.0
+CEC 2017,cec2017|cec2017_f7|d30,hho,no_novel_operator,4.0
+CEC 2017,cec2017|cec2017_f7|d30,hho,root_mapped,1.0
+CEC 2017,cec2017|cec2017_f7|d30,mpa,full,2.0
+CEC 2017,cec2017|cec2017_f7|d30,mpa,generic_phase,3.0
+CEC 2017,cec2017|cec2017_f7|d30,mpa,no_novel_operator,1.0
+CEC 2017,cec2017|cec2017_f7|d30,mpa,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f7|d30,rime,full,1.0
+CEC 2017,cec2017|cec2017_f7|d30,rime,generic_phase,3.0
+CEC 2017,cec2017|cec2017_f7|d30,rime,no_novel_operator,2.0
+CEC 2017,cec2017|cec2017_f7|d30,rime,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f7|d30,sma,full,3.0
+CEC 2017,cec2017|cec2017_f7|d30,sma,generic_phase,2.0
+CEC 2017,cec2017|cec2017_f7|d30,sma,no_novel_operator,4.0
+CEC 2017,cec2017|cec2017_f7|d30,sma,root_mapped,1.0
+CEC 2017,cec2017|cec2017_f7|d30,woa,full,2.0
+CEC 2017,cec2017|cec2017_f7|d30,woa,generic_phase,1.0
+CEC 2017,cec2017|cec2017_f7|d30,woa,no_novel_operator,3.0
+CEC 2017,cec2017|cec2017_f7|d30,woa,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f8|d10,eo,full,1.0
+CEC 2017,cec2017|cec2017_f8|d10,eo,generic_phase,2.0
+CEC 2017,cec2017|cec2017_f8|d10,eo,no_novel_operator,3.0
+CEC 2017,cec2017|cec2017_f8|d10,eo,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f8|d10,gwo,full,1.0
+CEC 2017,cec2017|cec2017_f8|d10,gwo,generic_phase,3.0
+CEC 2017,cec2017|cec2017_f8|d10,gwo,no_novel_operator,2.0
+CEC 2017,cec2017|cec2017_f8|d10,gwo,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f8|d10,hho,full,2.0
+CEC 2017,cec2017|cec2017_f8|d10,hho,generic_phase,3.0
+CEC 2017,cec2017|cec2017_f8|d10,hho,no_novel_operator,4.0
+CEC 2017,cec2017|cec2017_f8|d10,hho,root_mapped,1.0
+CEC 2017,cec2017|cec2017_f8|d10,mpa,full,2.0
+CEC 2017,cec2017|cec2017_f8|d10,mpa,generic_phase,3.0
+CEC 2017,cec2017|cec2017_f8|d10,mpa,no_novel_operator,1.0
+CEC 2017,cec2017|cec2017_f8|d10,mpa,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f8|d10,rime,full,1.0
+CEC 2017,cec2017|cec2017_f8|d10,rime,generic_phase,3.0
+CEC 2017,cec2017|cec2017_f8|d10,rime,no_novel_operator,2.0
+CEC 2017,cec2017|cec2017_f8|d10,rime,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f8|d10,sma,full,3.0
+CEC 2017,cec2017|cec2017_f8|d10,sma,generic_phase,2.0
+CEC 2017,cec2017|cec2017_f8|d10,sma,no_novel_operator,4.0
+CEC 2017,cec2017|cec2017_f8|d10,sma,root_mapped,1.0
+CEC 2017,cec2017|cec2017_f8|d10,woa,full,2.0
+CEC 2017,cec2017|cec2017_f8|d10,woa,generic_phase,1.0
+CEC 2017,cec2017|cec2017_f8|d10,woa,no_novel_operator,3.0
+CEC 2017,cec2017|cec2017_f8|d10,woa,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f8|d30,eo,full,1.0
+CEC 2017,cec2017|cec2017_f8|d30,eo,generic_phase,2.0
+CEC 2017,cec2017|cec2017_f8|d30,eo,no_novel_operator,3.0
+CEC 2017,cec2017|cec2017_f8|d30,eo,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f8|d30,gwo,full,1.0
+CEC 2017,cec2017|cec2017_f8|d30,gwo,generic_phase,3.0
+CEC 2017,cec2017|cec2017_f8|d30,gwo,no_novel_operator,2.0
+CEC 2017,cec2017|cec2017_f8|d30,gwo,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f8|d30,hho,full,2.0
+CEC 2017,cec2017|cec2017_f8|d30,hho,generic_phase,3.0
+CEC 2017,cec2017|cec2017_f8|d30,hho,no_novel_operator,4.0
+CEC 2017,cec2017|cec2017_f8|d30,hho,root_mapped,1.0
+CEC 2017,cec2017|cec2017_f8|d30,mpa,full,2.0
+CEC 2017,cec2017|cec2017_f8|d30,mpa,generic_phase,3.0
+CEC 2017,cec2017|cec2017_f8|d30,mpa,no_novel_operator,1.0
+CEC 2017,cec2017|cec2017_f8|d30,mpa,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f8|d30,rime,full,1.0
+CEC 2017,cec2017|cec2017_f8|d30,rime,generic_phase,3.0
+CEC 2017,cec2017|cec2017_f8|d30,rime,no_novel_operator,2.0
+CEC 2017,cec2017|cec2017_f8|d30,rime,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f8|d30,sma,full,3.0
+CEC 2017,cec2017|cec2017_f8|d30,sma,generic_phase,2.0
+CEC 2017,cec2017|cec2017_f8|d30,sma,no_novel_operator,4.0
+CEC 2017,cec2017|cec2017_f8|d30,sma,root_mapped,1.0
+CEC 2017,cec2017|cec2017_f8|d30,woa,full,2.0
+CEC 2017,cec2017|cec2017_f8|d30,woa,generic_phase,1.0
+CEC 2017,cec2017|cec2017_f8|d30,woa,no_novel_operator,3.0
+CEC 2017,cec2017|cec2017_f8|d30,woa,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f9|d10,eo,full,4.0
+CEC 2017,cec2017|cec2017_f9|d10,eo,generic_phase,3.0
+CEC 2017,cec2017|cec2017_f9|d10,eo,no_novel_operator,1.0
+CEC 2017,cec2017|cec2017_f9|d10,eo,root_mapped,2.0
+CEC 2017,cec2017|cec2017_f9|d10,gwo,full,3.0
+CEC 2017,cec2017|cec2017_f9|d10,gwo,generic_phase,2.0
+CEC 2017,cec2017|cec2017_f9|d10,gwo,no_novel_operator,1.0
+CEC 2017,cec2017|cec2017_f9|d10,gwo,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f9|d10,hho,full,4.0
+CEC 2017,cec2017|cec2017_f9|d10,hho,generic_phase,3.0
+CEC 2017,cec2017|cec2017_f9|d10,hho,no_novel_operator,2.0
+CEC 2017,cec2017|cec2017_f9|d10,hho,root_mapped,1.0
+CEC 2017,cec2017|cec2017_f9|d10,mpa,full,2.0
+CEC 2017,cec2017|cec2017_f9|d10,mpa,generic_phase,3.0
+CEC 2017,cec2017|cec2017_f9|d10,mpa,no_novel_operator,1.0
+CEC 2017,cec2017|cec2017_f9|d10,mpa,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f9|d10,rime,full,1.0
+CEC 2017,cec2017|cec2017_f9|d10,rime,generic_phase,3.0
+CEC 2017,cec2017|cec2017_f9|d10,rime,no_novel_operator,2.0
+CEC 2017,cec2017|cec2017_f9|d10,rime,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f9|d10,sma,full,4.0
+CEC 2017,cec2017|cec2017_f9|d10,sma,generic_phase,3.0
+CEC 2017,cec2017|cec2017_f9|d10,sma,no_novel_operator,2.0
+CEC 2017,cec2017|cec2017_f9|d10,sma,root_mapped,1.0
+CEC 2017,cec2017|cec2017_f9|d10,woa,full,2.0
+CEC 2017,cec2017|cec2017_f9|d10,woa,generic_phase,1.0
+CEC 2017,cec2017|cec2017_f9|d10,woa,no_novel_operator,3.0
+CEC 2017,cec2017|cec2017_f9|d10,woa,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f9|d30,eo,full,4.0
+CEC 2017,cec2017|cec2017_f9|d30,eo,generic_phase,3.0
+CEC 2017,cec2017|cec2017_f9|d30,eo,no_novel_operator,2.0
+CEC 2017,cec2017|cec2017_f9|d30,eo,root_mapped,1.0
+CEC 2017,cec2017|cec2017_f9|d30,gwo,full,3.0
+CEC 2017,cec2017|cec2017_f9|d30,gwo,generic_phase,1.0
+CEC 2017,cec2017|cec2017_f9|d30,gwo,no_novel_operator,2.0
+CEC 2017,cec2017|cec2017_f9|d30,gwo,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f9|d30,hho,full,4.0
+CEC 2017,cec2017|cec2017_f9|d30,hho,generic_phase,2.0
+CEC 2017,cec2017|cec2017_f9|d30,hho,no_novel_operator,3.0
+CEC 2017,cec2017|cec2017_f9|d30,hho,root_mapped,1.0
+CEC 2017,cec2017|cec2017_f9|d30,mpa,full,1.0
+CEC 2017,cec2017|cec2017_f9|d30,mpa,generic_phase,2.0
+CEC 2017,cec2017|cec2017_f9|d30,mpa,no_novel_operator,3.0
+CEC 2017,cec2017|cec2017_f9|d30,mpa,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f9|d30,rime,full,1.0
+CEC 2017,cec2017|cec2017_f9|d30,rime,generic_phase,3.0
+CEC 2017,cec2017|cec2017_f9|d30,rime,no_novel_operator,2.0
+CEC 2017,cec2017|cec2017_f9|d30,rime,root_mapped,4.0
+CEC 2017,cec2017|cec2017_f9|d30,sma,full,3.0
+CEC 2017,cec2017|cec2017_f9|d30,sma,generic_phase,4.0
+CEC 2017,cec2017|cec2017_f9|d30,sma,no_novel_operator,2.0
+CEC 2017,cec2017|cec2017_f9|d30,sma,root_mapped,1.0
+CEC 2017,cec2017|cec2017_f9|d30,woa,full,2.0
+CEC 2017,cec2017|cec2017_f9|d30,woa,generic_phase,1.0
+CEC 2017,cec2017|cec2017_f9|d30,woa,no_novel_operator,3.0
+CEC 2017,cec2017|cec2017_f9|d30,woa,root_mapped,4.0
+Core,classical|ackley|d10,eo,full,2.0
+Core,classical|ackley|d10,eo,generic_phase,1.0
+Core,classical|ackley|d10,eo,no_novel_operator,3.0
+Core,classical|ackley|d10,eo,root_mapped,4.0
+Core,classical|ackley|d10,gwo,full,2.0
+Core,classical|ackley|d10,gwo,generic_phase,2.0
+Core,classical|ackley|d10,gwo,no_novel_operator,2.0
+Core,classical|ackley|d10,gwo,root_mapped,4.0
+Core,classical|ackley|d10,hho,full,1.0
+Core,classical|ackley|d10,hho,generic_phase,3.0
+Core,classical|ackley|d10,hho,no_novel_operator,4.0
+Core,classical|ackley|d10,hho,root_mapped,2.0
+Core,classical|ackley|d10,mpa,full,2.0
+Core,classical|ackley|d10,mpa,generic_phase,1.0
+Core,classical|ackley|d10,mpa,no_novel_operator,3.0
+Core,classical|ackley|d10,mpa,root_mapped,4.0
+Core,classical|ackley|d10,rime,full,1.0
+Core,classical|ackley|d10,rime,generic_phase,3.0
+Core,classical|ackley|d10,rime,no_novel_operator,2.0
+Core,classical|ackley|d10,rime,root_mapped,4.0
+Core,classical|ackley|d10,sma,full,3.0
+Core,classical|ackley|d10,sma,generic_phase,2.0
+Core,classical|ackley|d10,sma,no_novel_operator,4.0
+Core,classical|ackley|d10,sma,root_mapped,1.0
+Core,classical|ackley|d10,woa,full,2.0
+Core,classical|ackley|d10,woa,generic_phase,2.0
+Core,classical|ackley|d10,woa,no_novel_operator,2.0
+Core,classical|ackley|d10,woa,root_mapped,4.0
+Core,classical|ackley|d30,eo,full,2.0
+Core,classical|ackley|d30,eo,generic_phase,1.0
+Core,classical|ackley|d30,eo,no_novel_operator,3.0
+Core,classical|ackley|d30,eo,root_mapped,4.0
+Core,classical|ackley|d30,gwo,full,2.0
+Core,classical|ackley|d30,gwo,generic_phase,2.0
+Core,classical|ackley|d30,gwo,no_novel_operator,2.0
+Core,classical|ackley|d30,gwo,root_mapped,4.0
+Core,classical|ackley|d30,hho,full,2.0
+Core,classical|ackley|d30,hho,generic_phase,3.0
+Core,classical|ackley|d30,hho,no_novel_operator,4.0
+Core,classical|ackley|d30,hho,root_mapped,1.0
+Core,classical|ackley|d30,mpa,full,3.0
+Core,classical|ackley|d30,mpa,generic_phase,2.0
+Core,classical|ackley|d30,mpa,no_novel_operator,1.0
+Core,classical|ackley|d30,mpa,root_mapped,4.0
+Core,classical|ackley|d30,rime,full,1.0
+Core,classical|ackley|d30,rime,generic_phase,3.0
+Core,classical|ackley|d30,rime,no_novel_operator,2.0
+Core,classical|ackley|d30,rime,root_mapped,4.0
+Core,classical|ackley|d30,sma,full,3.0
+Core,classical|ackley|d30,sma,generic_phase,2.0
+Core,classical|ackley|d30,sma,no_novel_operator,4.0
+Core,classical|ackley|d30,sma,root_mapped,1.0
+Core,classical|ackley|d30,woa,full,2.0
+Core,classical|ackley|d30,woa,generic_phase,2.0
+Core,classical|ackley|d30,woa,no_novel_operator,2.0
+Core,classical|ackley|d30,woa,root_mapped,4.0
+Core,classical|bent_cigar|d10,eo,full,2.0
+Core,classical|bent_cigar|d10,eo,generic_phase,1.0
+Core,classical|bent_cigar|d10,eo,no_novel_operator,3.0
+Core,classical|bent_cigar|d10,eo,root_mapped,4.0
+Core,classical|bent_cigar|d10,gwo,full,2.0
+Core,classical|bent_cigar|d10,gwo,generic_phase,2.0
+Core,classical|bent_cigar|d10,gwo,no_novel_operator,2.0
+Core,classical|bent_cigar|d10,gwo,root_mapped,4.0
+Core,classical|bent_cigar|d10,hho,full,1.0
+Core,classical|bent_cigar|d10,hho,generic_phase,3.0
+Core,classical|bent_cigar|d10,hho,no_novel_operator,4.0
+Core,classical|bent_cigar|d10,hho,root_mapped,2.0
+Core,classical|bent_cigar|d10,mpa,full,1.0
+Core,classical|bent_cigar|d10,mpa,generic_phase,2.0
+Core,classical|bent_cigar|d10,mpa,no_novel_operator,3.0
+Core,classical|bent_cigar|d10,mpa,root_mapped,4.0
+Core,classical|bent_cigar|d10,rime,full,1.0
+Core,classical|bent_cigar|d10,rime,generic_phase,3.0
+Core,classical|bent_cigar|d10,rime,no_novel_operator,2.0
+Core,classical|bent_cigar|d10,rime,root_mapped,4.0
+Core,classical|bent_cigar|d10,sma,full,3.0
+Core,classical|bent_cigar|d10,sma,generic_phase,2.0
+Core,classical|bent_cigar|d10,sma,no_novel_operator,4.0
+Core,classical|bent_cigar|d10,sma,root_mapped,1.0
+Core,classical|bent_cigar|d10,woa,full,2.0
+Core,classical|bent_cigar|d10,woa,generic_phase,2.0
+Core,classical|bent_cigar|d10,woa,no_novel_operator,2.0
+Core,classical|bent_cigar|d10,woa,root_mapped,4.0
+Core,classical|bent_cigar|d30,eo,full,2.0
+Core,classical|bent_cigar|d30,eo,generic_phase,1.0
+Core,classical|bent_cigar|d30,eo,no_novel_operator,3.0
+Core,classical|bent_cigar|d30,eo,root_mapped,4.0
+Core,classical|bent_cigar|d30,gwo,full,2.0
+Core,classical|bent_cigar|d30,gwo,generic_phase,2.0
+Core,classical|bent_cigar|d30,gwo,no_novel_operator,2.0
+Core,classical|bent_cigar|d30,gwo,root_mapped,4.0
+Core,classical|bent_cigar|d30,hho,full,2.0
+Core,classical|bent_cigar|d30,hho,generic_phase,3.0
+Core,classical|bent_cigar|d30,hho,no_novel_operator,4.0
+Core,classical|bent_cigar|d30,hho,root_mapped,1.0
+Core,classical|bent_cigar|d30,mpa,full,1.0
+Core,classical|bent_cigar|d30,mpa,generic_phase,2.0
+Core,classical|bent_cigar|d30,mpa,no_novel_operator,3.0
+Core,classical|bent_cigar|d30,mpa,root_mapped,4.0
+Core,classical|bent_cigar|d30,rime,full,1.0
+Core,classical|bent_cigar|d30,rime,generic_phase,3.0
+Core,classical|bent_cigar|d30,rime,no_novel_operator,2.0
+Core,classical|bent_cigar|d30,rime,root_mapped,4.0
+Core,classical|bent_cigar|d30,sma,full,3.0
+Core,classical|bent_cigar|d30,sma,generic_phase,1.0
+Core,classical|bent_cigar|d30,sma,no_novel_operator,4.0
+Core,classical|bent_cigar|d30,sma,root_mapped,2.0
+Core,classical|bent_cigar|d30,woa,full,2.0
+Core,classical|bent_cigar|d30,woa,generic_phase,2.0
+Core,classical|bent_cigar|d30,woa,no_novel_operator,2.0
+Core,classical|bent_cigar|d30,woa,root_mapped,4.0
+Core,classical|discus|d10,eo,full,2.0
+Core,classical|discus|d10,eo,generic_phase,1.0
+Core,classical|discus|d10,eo,no_novel_operator,4.0
+Core,classical|discus|d10,eo,root_mapped,3.0
+Core,classical|discus|d10,gwo,full,2.0
+Core,classical|discus|d10,gwo,generic_phase,2.0
+Core,classical|discus|d10,gwo,no_novel_operator,2.0
+Core,classical|discus|d10,gwo,root_mapped,4.0
+Core,classical|discus|d10,hho,full,3.0
+Core,classical|discus|d10,hho,generic_phase,2.0
+Core,classical|discus|d10,hho,no_novel_operator,4.0
+Core,classical|discus|d10,hho,root_mapped,1.0
+Core,classical|discus|d10,mpa,full,3.0
+Core,classical|discus|d10,mpa,generic_phase,1.0
+Core,classical|discus|d10,mpa,no_novel_operator,2.0
+Core,classical|discus|d10,mpa,root_mapped,4.0
+Core,classical|discus|d10,rime,full,1.0
+Core,classical|discus|d10,rime,generic_phase,2.0
+Core,classical|discus|d10,rime,no_novel_operator,3.0
+Core,classical|discus|d10,rime,root_mapped,4.0
+Core,classical|discus|d10,sma,full,4.0
+Core,classical|discus|d10,sma,generic_phase,2.0
+Core,classical|discus|d10,sma,no_novel_operator,3.0
+Core,classical|discus|d10,sma,root_mapped,1.0
+Core,classical|discus|d10,woa,full,2.0
+Core,classical|discus|d10,woa,generic_phase,2.0
+Core,classical|discus|d10,woa,no_novel_operator,2.0
+Core,classical|discus|d10,woa,root_mapped,4.0
+Core,classical|discus|d30,eo,full,1.0
+Core,classical|discus|d30,eo,generic_phase,2.0
+Core,classical|discus|d30,eo,no_novel_operator,4.0
+Core,classical|discus|d30,eo,root_mapped,3.0
+Core,classical|discus|d30,gwo,full,2.0
+Core,classical|discus|d30,gwo,generic_phase,2.0
+Core,classical|discus|d30,gwo,no_novel_operator,2.0
+Core,classical|discus|d30,gwo,root_mapped,4.0
+Core,classical|discus|d30,hho,full,3.0
+Core,classical|discus|d30,hho,generic_phase,2.0
+Core,classical|discus|d30,hho,no_novel_operator,4.0
+Core,classical|discus|d30,hho,root_mapped,1.0
+Core,classical|discus|d30,mpa,full,2.0
+Core,classical|discus|d30,mpa,generic_phase,3.0
+Core,classical|discus|d30,mpa,no_novel_operator,1.0
+Core,classical|discus|d30,mpa,root_mapped,4.0
+Core,classical|discus|d30,rime,full,1.0
+Core,classical|discus|d30,rime,generic_phase,4.0
+Core,classical|discus|d30,rime,no_novel_operator,3.0
+Core,classical|discus|d30,rime,root_mapped,2.0
+Core,classical|discus|d30,sma,full,3.0
+Core,classical|discus|d30,sma,generic_phase,1.0
+Core,classical|discus|d30,sma,no_novel_operator,4.0
+Core,classical|discus|d30,sma,root_mapped,2.0
+Core,classical|discus|d30,woa,full,2.0
+Core,classical|discus|d30,woa,generic_phase,2.0
+Core,classical|discus|d30,woa,no_novel_operator,2.0
+Core,classical|discus|d30,woa,root_mapped,4.0
+Core,classical|ellipsoid|d10,eo,full,1.0
+Core,classical|ellipsoid|d10,eo,generic_phase,2.0
+Core,classical|ellipsoid|d10,eo,no_novel_operator,4.0
+Core,classical|ellipsoid|d10,eo,root_mapped,3.0
+Core,classical|ellipsoid|d10,gwo,full,2.0
+Core,classical|ellipsoid|d10,gwo,generic_phase,2.0
+Core,classical|ellipsoid|d10,gwo,no_novel_operator,2.0
+Core,classical|ellipsoid|d10,gwo,root_mapped,4.0
+Core,classical|ellipsoid|d10,hho,full,3.0
+Core,classical|ellipsoid|d10,hho,generic_phase,2.0
+Core,classical|ellipsoid|d10,hho,no_novel_operator,4.0
+Core,classical|ellipsoid|d10,hho,root_mapped,1.0
+Core,classical|ellipsoid|d10,mpa,full,3.0
+Core,classical|ellipsoid|d10,mpa,generic_phase,2.0
+Core,classical|ellipsoid|d10,mpa,no_novel_operator,1.0
+Core,classical|ellipsoid|d10,mpa,root_mapped,4.0
+Core,classical|ellipsoid|d10,rime,full,1.0
+Core,classical|ellipsoid|d10,rime,generic_phase,3.0
+Core,classical|ellipsoid|d10,rime,no_novel_operator,2.0
+Core,classical|ellipsoid|d10,rime,root_mapped,4.0
+Core,classical|ellipsoid|d10,sma,full,4.0
+Core,classical|ellipsoid|d10,sma,generic_phase,2.0
+Core,classical|ellipsoid|d10,sma,no_novel_operator,3.0
+Core,classical|ellipsoid|d10,sma,root_mapped,1.0
+Core,classical|ellipsoid|d10,woa,full,2.0
+Core,classical|ellipsoid|d10,woa,generic_phase,2.0
+Core,classical|ellipsoid|d10,woa,no_novel_operator,2.0
+Core,classical|ellipsoid|d10,woa,root_mapped,4.0
+Core,classical|ellipsoid|d30,eo,full,2.0
+Core,classical|ellipsoid|d30,eo,generic_phase,1.0
+Core,classical|ellipsoid|d30,eo,no_novel_operator,3.0
+Core,classical|ellipsoid|d30,eo,root_mapped,4.0
+Core,classical|ellipsoid|d30,gwo,full,2.0
+Core,classical|ellipsoid|d30,gwo,generic_phase,2.0
+Core,classical|ellipsoid|d30,gwo,no_novel_operator,2.0
+Core,classical|ellipsoid|d30,gwo,root_mapped,4.0
+Core,classical|ellipsoid|d30,hho,full,1.0
+Core,classical|ellipsoid|d30,hho,generic_phase,3.0
+Core,classical|ellipsoid|d30,hho,no_novel_operator,4.0
+Core,classical|ellipsoid|d30,hho,root_mapped,2.0
+Core,classical|ellipsoid|d30,mpa,full,2.0
+Core,classical|ellipsoid|d30,mpa,generic_phase,3.0
+Core,classical|ellipsoid|d30,mpa,no_novel_operator,1.0
+Core,classical|ellipsoid|d30,mpa,root_mapped,4.0
+Core,classical|ellipsoid|d30,rime,full,1.0
+Core,classical|ellipsoid|d30,rime,generic_phase,3.0
+Core,classical|ellipsoid|d30,rime,no_novel_operator,2.0
+Core,classical|ellipsoid|d30,rime,root_mapped,4.0
+Core,classical|ellipsoid|d30,sma,full,3.0
+Core,classical|ellipsoid|d30,sma,generic_phase,1.0
+Core,classical|ellipsoid|d30,sma,no_novel_operator,4.0
+Core,classical|ellipsoid|d30,sma,root_mapped,2.0
+Core,classical|ellipsoid|d30,woa,full,2.0
+Core,classical|ellipsoid|d30,woa,generic_phase,2.0
+Core,classical|ellipsoid|d30,woa,no_novel_operator,2.0
+Core,classical|ellipsoid|d30,woa,root_mapped,4.0
+Core,classical|griewank|d10,eo,full,2.0
+Core,classical|griewank|d10,eo,generic_phase,1.0
+Core,classical|griewank|d10,eo,no_novel_operator,3.0
+Core,classical|griewank|d10,eo,root_mapped,4.0
+Core,classical|griewank|d10,gwo,full,1.5
+Core,classical|griewank|d10,gwo,generic_phase,3.0
+Core,classical|griewank|d10,gwo,no_novel_operator,1.5
+Core,classical|griewank|d10,gwo,root_mapped,4.0
+Core,classical|griewank|d10,hho,full,1.0
+Core,classical|griewank|d10,hho,generic_phase,3.0
+Core,classical|griewank|d10,hho,no_novel_operator,4.0
+Core,classical|griewank|d10,hho,root_mapped,2.0
+Core,classical|griewank|d10,mpa,full,1.0
+Core,classical|griewank|d10,mpa,generic_phase,2.0
+Core,classical|griewank|d10,mpa,no_novel_operator,3.0
+Core,classical|griewank|d10,mpa,root_mapped,4.0
+Core,classical|griewank|d10,rime,full,1.0
+Core,classical|griewank|d10,rime,generic_phase,3.0
+Core,classical|griewank|d10,rime,no_novel_operator,2.0
+Core,classical|griewank|d10,rime,root_mapped,4.0
+Core,classical|griewank|d10,sma,full,3.0
+Core,classical|griewank|d10,sma,generic_phase,2.0
+Core,classical|griewank|d10,sma,no_novel_operator,4.0
+Core,classical|griewank|d10,sma,root_mapped,1.0
+Core,classical|griewank|d10,woa,full,2.0
+Core,classical|griewank|d10,woa,generic_phase,2.0
+Core,classical|griewank|d10,woa,no_novel_operator,2.0
+Core,classical|griewank|d10,woa,root_mapped,4.0
+Core,classical|griewank|d30,eo,full,2.0
+Core,classical|griewank|d30,eo,generic_phase,1.0
+Core,classical|griewank|d30,eo,no_novel_operator,3.0
+Core,classical|griewank|d30,eo,root_mapped,4.0
+Core,classical|griewank|d30,gwo,full,2.0
+Core,classical|griewank|d30,gwo,generic_phase,2.0
+Core,classical|griewank|d30,gwo,no_novel_operator,2.0
+Core,classical|griewank|d30,gwo,root_mapped,4.0
+Core,classical|griewank|d30,hho,full,2.0
+Core,classical|griewank|d30,hho,generic_phase,3.0
+Core,classical|griewank|d30,hho,no_novel_operator,4.0
+Core,classical|griewank|d30,hho,root_mapped,1.0
+Core,classical|griewank|d30,mpa,full,3.0
+Core,classical|griewank|d30,mpa,generic_phase,2.0
+Core,classical|griewank|d30,mpa,no_novel_operator,1.0
+Core,classical|griewank|d30,mpa,root_mapped,4.0
+Core,classical|griewank|d30,rime,full,1.0
+Core,classical|griewank|d30,rime,generic_phase,3.0
+Core,classical|griewank|d30,rime,no_novel_operator,2.0
+Core,classical|griewank|d30,rime,root_mapped,4.0
+Core,classical|griewank|d30,sma,full,3.0
+Core,classical|griewank|d30,sma,generic_phase,1.0
+Core,classical|griewank|d30,sma,no_novel_operator,4.0
+Core,classical|griewank|d30,sma,root_mapped,2.0
+Core,classical|griewank|d30,woa,full,2.0
+Core,classical|griewank|d30,woa,generic_phase,2.0
+Core,classical|griewank|d30,woa,no_novel_operator,2.0
+Core,classical|griewank|d30,woa,root_mapped,4.0
+Core,classical|rastrigin|d10,eo,full,3.0
+Core,classical|rastrigin|d10,eo,generic_phase,4.0
+Core,classical|rastrigin|d10,eo,no_novel_operator,1.0
+Core,classical|rastrigin|d10,eo,root_mapped,2.0
+Core,classical|rastrigin|d10,gwo,full,1.5
+Core,classical|rastrigin|d10,gwo,generic_phase,3.0
+Core,classical|rastrigin|d10,gwo,no_novel_operator,1.5
+Core,classical|rastrigin|d10,gwo,root_mapped,4.0
+Core,classical|rastrigin|d10,hho,full,2.0
+Core,classical|rastrigin|d10,hho,generic_phase,4.0
+Core,classical|rastrigin|d10,hho,no_novel_operator,3.0
+Core,classical|rastrigin|d10,hho,root_mapped,1.0
+Core,classical|rastrigin|d10,mpa,full,2.0
+Core,classical|rastrigin|d10,mpa,generic_phase,1.0
+Core,classical|rastrigin|d10,mpa,no_novel_operator,3.0
+Core,classical|rastrigin|d10,mpa,root_mapped,4.0
+Core,classical|rastrigin|d10,rime,full,1.0
+Core,classical|rastrigin|d10,rime,generic_phase,3.0
+Core,classical|rastrigin|d10,rime,no_novel_operator,2.0
+Core,classical|rastrigin|d10,rime,root_mapped,4.0
+Core,classical|rastrigin|d10,sma,full,3.0
+Core,classical|rastrigin|d10,sma,generic_phase,2.0
+Core,classical|rastrigin|d10,sma,no_novel_operator,4.0
+Core,classical|rastrigin|d10,sma,root_mapped,1.0
+Core,classical|rastrigin|d10,woa,full,2.0
+Core,classical|rastrigin|d10,woa,generic_phase,2.0
+Core,classical|rastrigin|d10,woa,no_novel_operator,2.0
+Core,classical|rastrigin|d10,woa,root_mapped,4.0
+Core,classical|rastrigin|d30,eo,full,1.0
+Core,classical|rastrigin|d30,eo,generic_phase,2.0
+Core,classical|rastrigin|d30,eo,no_novel_operator,4.0
+Core,classical|rastrigin|d30,eo,root_mapped,3.0
+Core,classical|rastrigin|d30,gwo,full,1.5
+Core,classical|rastrigin|d30,gwo,generic_phase,3.0
+Core,classical|rastrigin|d30,gwo,no_novel_operator,1.5
+Core,classical|rastrigin|d30,gwo,root_mapped,4.0
+Core,classical|rastrigin|d30,hho,full,2.0
+Core,classical|rastrigin|d30,hho,generic_phase,3.0
+Core,classical|rastrigin|d30,hho,no_novel_operator,4.0
+Core,classical|rastrigin|d30,hho,root_mapped,1.0
+Core,classical|rastrigin|d30,mpa,full,3.0
+Core,classical|rastrigin|d30,mpa,generic_phase,2.0
+Core,classical|rastrigin|d30,mpa,no_novel_operator,1.0
+Core,classical|rastrigin|d30,mpa,root_mapped,4.0
+Core,classical|rastrigin|d30,rime,full,1.0
+Core,classical|rastrigin|d30,rime,generic_phase,4.0
+Core,classical|rastrigin|d30,rime,no_novel_operator,2.0
+Core,classical|rastrigin|d30,rime,root_mapped,3.0
+Core,classical|rastrigin|d30,sma,full,3.0
+Core,classical|rastrigin|d30,sma,generic_phase,2.0
+Core,classical|rastrigin|d30,sma,no_novel_operator,4.0
+Core,classical|rastrigin|d30,sma,root_mapped,1.0
+Core,classical|rastrigin|d30,woa,full,2.0
+Core,classical|rastrigin|d30,woa,generic_phase,2.0
+Core,classical|rastrigin|d30,woa,no_novel_operator,2.0
+Core,classical|rastrigin|d30,woa,root_mapped,4.0
+Core,classical|rosenbrock|d10,eo,full,2.0
+Core,classical|rosenbrock|d10,eo,generic_phase,1.0
+Core,classical|rosenbrock|d10,eo,no_novel_operator,3.0
+Core,classical|rosenbrock|d10,eo,root_mapped,4.0
+Core,classical|rosenbrock|d10,gwo,full,2.0
+Core,classical|rosenbrock|d10,gwo,generic_phase,3.0
+Core,classical|rosenbrock|d10,gwo,no_novel_operator,1.0
+Core,classical|rosenbrock|d10,gwo,root_mapped,4.0
+Core,classical|rosenbrock|d10,hho,full,1.0
+Core,classical|rosenbrock|d10,hho,generic_phase,3.0
+Core,classical|rosenbrock|d10,hho,no_novel_operator,4.0
+Core,classical|rosenbrock|d10,hho,root_mapped,2.0
+Core,classical|rosenbrock|d10,mpa,full,1.0
+Core,classical|rosenbrock|d10,mpa,generic_phase,2.0
+Core,classical|rosenbrock|d10,mpa,no_novel_operator,3.0
+Core,classical|rosenbrock|d10,mpa,root_mapped,4.0
+Core,classical|rosenbrock|d10,rime,full,1.0
+Core,classical|rosenbrock|d10,rime,generic_phase,3.0
+Core,classical|rosenbrock|d10,rime,no_novel_operator,2.0
+Core,classical|rosenbrock|d10,rime,root_mapped,4.0
+Core,classical|rosenbrock|d10,sma,full,3.0
+Core,classical|rosenbrock|d10,sma,generic_phase,2.0
+Core,classical|rosenbrock|d10,sma,no_novel_operator,4.0
+Core,classical|rosenbrock|d10,sma,root_mapped,1.0
+Core,classical|rosenbrock|d10,woa,full,1.0
+Core,classical|rosenbrock|d10,woa,generic_phase,2.0
+Core,classical|rosenbrock|d10,woa,no_novel_operator,3.0
+Core,classical|rosenbrock|d10,woa,root_mapped,4.0
+Core,classical|rosenbrock|d30,eo,full,2.0
+Core,classical|rosenbrock|d30,eo,generic_phase,1.0
+Core,classical|rosenbrock|d30,eo,no_novel_operator,3.0
+Core,classical|rosenbrock|d30,eo,root_mapped,4.0
+Core,classical|rosenbrock|d30,gwo,full,2.0
+Core,classical|rosenbrock|d30,gwo,generic_phase,3.0
+Core,classical|rosenbrock|d30,gwo,no_novel_operator,1.0
+Core,classical|rosenbrock|d30,gwo,root_mapped,4.0
+Core,classical|rosenbrock|d30,hho,full,2.0
+Core,classical|rosenbrock|d30,hho,generic_phase,3.0
+Core,classical|rosenbrock|d30,hho,no_novel_operator,4.0
+Core,classical|rosenbrock|d30,hho,root_mapped,1.0
+Core,classical|rosenbrock|d30,mpa,full,2.0
+Core,classical|rosenbrock|d30,mpa,generic_phase,3.0
+Core,classical|rosenbrock|d30,mpa,no_novel_operator,1.0
+Core,classical|rosenbrock|d30,mpa,root_mapped,4.0
+Core,classical|rosenbrock|d30,rime,full,1.0
+Core,classical|rosenbrock|d30,rime,generic_phase,3.0
+Core,classical|rosenbrock|d30,rime,no_novel_operator,2.0
+Core,classical|rosenbrock|d30,rime,root_mapped,4.0
+Core,classical|rosenbrock|d30,sma,full,3.0
+Core,classical|rosenbrock|d30,sma,generic_phase,2.0
+Core,classical|rosenbrock|d30,sma,no_novel_operator,4.0
+Core,classical|rosenbrock|d30,sma,root_mapped,1.0
+Core,classical|rosenbrock|d30,woa,full,1.0
+Core,classical|rosenbrock|d30,woa,generic_phase,2.0
+Core,classical|rosenbrock|d30,woa,no_novel_operator,3.0
+Core,classical|rosenbrock|d30,woa,root_mapped,4.0
+Core,classical|schwefel|d10,eo,full,4.0
+Core,classical|schwefel|d10,eo,generic_phase,3.0
+Core,classical|schwefel|d10,eo,no_novel_operator,2.0
+Core,classical|schwefel|d10,eo,root_mapped,1.0
+Core,classical|schwefel|d10,gwo,full,3.0
+Core,classical|schwefel|d10,gwo,generic_phase,4.0
+Core,classical|schwefel|d10,gwo,no_novel_operator,1.0
+Core,classical|schwefel|d10,gwo,root_mapped,2.0
+Core,classical|schwefel|d10,hho,full,2.0
+Core,classical|schwefel|d10,hho,generic_phase,3.0
+Core,classical|schwefel|d10,hho,no_novel_operator,4.0
+Core,classical|schwefel|d10,hho,root_mapped,1.0
+Core,classical|schwefel|d10,mpa,full,3.0
+Core,classical|schwefel|d10,mpa,generic_phase,2.0
+Core,classical|schwefel|d10,mpa,no_novel_operator,1.0
+Core,classical|schwefel|d10,mpa,root_mapped,4.0
+Core,classical|schwefel|d10,rime,full,1.0
+Core,classical|schwefel|d10,rime,generic_phase,2.0
+Core,classical|schwefel|d10,rime,no_novel_operator,3.0
+Core,classical|schwefel|d10,rime,root_mapped,4.0
+Core,classical|schwefel|d10,sma,full,1.0
+Core,classical|schwefel|d10,sma,generic_phase,3.0
+Core,classical|schwefel|d10,sma,no_novel_operator,2.0
+Core,classical|schwefel|d10,sma,root_mapped,4.0
+Core,classical|schwefel|d10,woa,full,1.0
+Core,classical|schwefel|d10,woa,generic_phase,2.0
+Core,classical|schwefel|d10,woa,no_novel_operator,3.0
+Core,classical|schwefel|d10,woa,root_mapped,4.0
+Core,classical|schwefel|d30,eo,full,3.0
+Core,classical|schwefel|d30,eo,generic_phase,4.0
+Core,classical|schwefel|d30,eo,no_novel_operator,2.0
+Core,classical|schwefel|d30,eo,root_mapped,1.0
+Core,classical|schwefel|d30,gwo,full,3.0
+Core,classical|schwefel|d30,gwo,generic_phase,4.0
+Core,classical|schwefel|d30,gwo,no_novel_operator,1.0
+Core,classical|schwefel|d30,gwo,root_mapped,2.0
+Core,classical|schwefel|d30,hho,full,1.0
+Core,classical|schwefel|d30,hho,generic_phase,2.0
+Core,classical|schwefel|d30,hho,no_novel_operator,3.0
+Core,classical|schwefel|d30,hho,root_mapped,4.0
+Core,classical|schwefel|d30,mpa,full,2.0
+Core,classical|schwefel|d30,mpa,generic_phase,3.0
+Core,classical|schwefel|d30,mpa,no_novel_operator,1.0
+Core,classical|schwefel|d30,mpa,root_mapped,4.0
+Core,classical|schwefel|d30,rime,full,1.0
+Core,classical|schwefel|d30,rime,generic_phase,3.0
+Core,classical|schwefel|d30,rime,no_novel_operator,2.0
+Core,classical|schwefel|d30,rime,root_mapped,4.0
+Core,classical|schwefel|d30,sma,full,3.0
+Core,classical|schwefel|d30,sma,generic_phase,2.0
+Core,classical|schwefel|d30,sma,no_novel_operator,1.0
+Core,classical|schwefel|d30,sma,root_mapped,4.0
+Core,classical|schwefel|d30,woa,full,1.0
+Core,classical|schwefel|d30,woa,generic_phase,3.0
+Core,classical|schwefel|d30,woa,no_novel_operator,2.0
+Core,classical|schwefel|d30,woa,root_mapped,4.0
+Core,classical|sphere|d10,eo,full,2.0
+Core,classical|sphere|d10,eo,generic_phase,1.0
+Core,classical|sphere|d10,eo,no_novel_operator,3.0
+Core,classical|sphere|d10,eo,root_mapped,4.0
+Core,classical|sphere|d10,gwo,full,2.0
+Core,classical|sphere|d10,gwo,generic_phase,2.0
+Core,classical|sphere|d10,gwo,no_novel_operator,2.0
+Core,classical|sphere|d10,gwo,root_mapped,4.0
+Core,classical|sphere|d10,hho,full,1.0
+Core,classical|sphere|d10,hho,generic_phase,3.0
+Core,classical|sphere|d10,hho,no_novel_operator,4.0
+Core,classical|sphere|d10,hho,root_mapped,2.0
+Core,classical|sphere|d10,mpa,full,1.0
+Core,classical|sphere|d10,mpa,generic_phase,2.0
+Core,classical|sphere|d10,mpa,no_novel_operator,3.0
+Core,classical|sphere|d10,mpa,root_mapped,4.0
+Core,classical|sphere|d10,rime,full,1.0
+Core,classical|sphere|d10,rime,generic_phase,3.0
+Core,classical|sphere|d10,rime,no_novel_operator,2.0
+Core,classical|sphere|d10,rime,root_mapped,4.0
+Core,classical|sphere|d10,sma,full,4.0
+Core,classical|sphere|d10,sma,generic_phase,2.0
+Core,classical|sphere|d10,sma,no_novel_operator,3.0
+Core,classical|sphere|d10,sma,root_mapped,1.0
+Core,classical|sphere|d10,woa,full,2.0
+Core,classical|sphere|d10,woa,generic_phase,2.0
+Core,classical|sphere|d10,woa,no_novel_operator,2.0
+Core,classical|sphere|d10,woa,root_mapped,4.0
+Core,classical|sphere|d30,eo,full,2.0
+Core,classical|sphere|d30,eo,generic_phase,1.0
+Core,classical|sphere|d30,eo,no_novel_operator,3.0
+Core,classical|sphere|d30,eo,root_mapped,4.0
+Core,classical|sphere|d30,gwo,full,2.0
+Core,classical|sphere|d30,gwo,generic_phase,2.0
+Core,classical|sphere|d30,gwo,no_novel_operator,2.0
+Core,classical|sphere|d30,gwo,root_mapped,4.0
+Core,classical|sphere|d30,hho,full,2.0
+Core,classical|sphere|d30,hho,generic_phase,3.0
+Core,classical|sphere|d30,hho,no_novel_operator,4.0
+Core,classical|sphere|d30,hho,root_mapped,1.0
+Core,classical|sphere|d30,mpa,full,2.0
+Core,classical|sphere|d30,mpa,generic_phase,1.0
+Core,classical|sphere|d30,mpa,no_novel_operator,3.0
+Core,classical|sphere|d30,mpa,root_mapped,4.0
+Core,classical|sphere|d30,rime,full,1.0
+Core,classical|sphere|d30,rime,generic_phase,3.0
+Core,classical|sphere|d30,rime,no_novel_operator,2.0
+Core,classical|sphere|d30,rime,root_mapped,4.0
+Core,classical|sphere|d30,sma,full,3.0
+Core,classical|sphere|d30,sma,generic_phase,1.0
+Core,classical|sphere|d30,sma,no_novel_operator,4.0
+Core,classical|sphere|d30,sma,root_mapped,2.0
+Core,classical|sphere|d30,woa,full,2.0
+Core,classical|sphere|d30,woa,generic_phase,2.0
+Core,classical|sphere|d30,woa,no_novel_operator,2.0
+Core,classical|sphere|d30,woa,root_mapped,4.0
+Core,engineering|pressure_vessel|d4,eo,full,4.0
+Core,engineering|pressure_vessel|d4,eo,generic_phase,3.0
+Core,engineering|pressure_vessel|d4,eo,no_novel_operator,2.0
+Core,engineering|pressure_vessel|d4,eo,root_mapped,1.0
+Core,engineering|pressure_vessel|d4,gwo,full,2.0
+Core,engineering|pressure_vessel|d4,gwo,generic_phase,1.0
+Core,engineering|pressure_vessel|d4,gwo,no_novel_operator,3.0
+Core,engineering|pressure_vessel|d4,gwo,root_mapped,4.0
+Core,engineering|pressure_vessel|d4,hho,full,1.0
+Core,engineering|pressure_vessel|d4,hho,generic_phase,3.0
+Core,engineering|pressure_vessel|d4,hho,no_novel_operator,2.0
+Core,engineering|pressure_vessel|d4,hho,root_mapped,4.0
+Core,engineering|pressure_vessel|d4,mpa,full,2.0
+Core,engineering|pressure_vessel|d4,mpa,generic_phase,1.0
+Core,engineering|pressure_vessel|d4,mpa,no_novel_operator,3.0
+Core,engineering|pressure_vessel|d4,mpa,root_mapped,4.0
+Core,engineering|pressure_vessel|d4,rime,full,1.0
+Core,engineering|pressure_vessel|d4,rime,generic_phase,3.0
+Core,engineering|pressure_vessel|d4,rime,no_novel_operator,2.0
+Core,engineering|pressure_vessel|d4,rime,root_mapped,4.0
+Core,engineering|pressure_vessel|d4,sma,full,3.0
+Core,engineering|pressure_vessel|d4,sma,generic_phase,2.0
+Core,engineering|pressure_vessel|d4,sma,no_novel_operator,1.0
+Core,engineering|pressure_vessel|d4,sma,root_mapped,4.0
+Core,engineering|pressure_vessel|d4,woa,full,1.0
+Core,engineering|pressure_vessel|d4,woa,generic_phase,2.0
+Core,engineering|pressure_vessel|d4,woa,no_novel_operator,3.0
+Core,engineering|pressure_vessel|d4,woa,root_mapped,4.0
+Core,engineering|tension_spring|d3,eo,full,4.0
+Core,engineering|tension_spring|d3,eo,generic_phase,3.0
+Core,engineering|tension_spring|d3,eo,no_novel_operator,1.0
+Core,engineering|tension_spring|d3,eo,root_mapped,2.0
+Core,engineering|tension_spring|d3,gwo,full,2.0
+Core,engineering|tension_spring|d3,gwo,generic_phase,3.0
+Core,engineering|tension_spring|d3,gwo,no_novel_operator,1.0
+Core,engineering|tension_spring|d3,gwo,root_mapped,4.0
+Core,engineering|tension_spring|d3,hho,full,1.0
+Core,engineering|tension_spring|d3,hho,generic_phase,2.0
+Core,engineering|tension_spring|d3,hho,no_novel_operator,3.0
+Core,engineering|tension_spring|d3,hho,root_mapped,4.0
+Core,engineering|tension_spring|d3,mpa,full,1.0
+Core,engineering|tension_spring|d3,mpa,generic_phase,2.0
+Core,engineering|tension_spring|d3,mpa,no_novel_operator,3.0
+Core,engineering|tension_spring|d3,mpa,root_mapped,4.0
+Core,engineering|tension_spring|d3,rime,full,2.0
+Core,engineering|tension_spring|d3,rime,generic_phase,1.0
+Core,engineering|tension_spring|d3,rime,no_novel_operator,3.0
+Core,engineering|tension_spring|d3,rime,root_mapped,4.0
+Core,engineering|tension_spring|d3,sma,full,3.0
+Core,engineering|tension_spring|d3,sma,generic_phase,2.0
+Core,engineering|tension_spring|d3,sma,no_novel_operator,1.0
+Core,engineering|tension_spring|d3,sma,root_mapped,4.0
+Core,engineering|tension_spring|d3,woa,full,1.0
+Core,engineering|tension_spring|d3,woa,generic_phase,2.0
+Core,engineering|tension_spring|d3,woa,no_novel_operator,3.0
+Core,engineering|tension_spring|d3,woa,root_mapped,4.0
+Core,engineering|three_bar_truss|d2,eo,full,3.0
+Core,engineering|three_bar_truss|d2,eo,generic_phase,4.0
+Core,engineering|three_bar_truss|d2,eo,no_novel_operator,2.0
+Core,engineering|three_bar_truss|d2,eo,root_mapped,1.0
+Core,engineering|three_bar_truss|d2,gwo,full,2.0
+Core,engineering|three_bar_truss|d2,gwo,generic_phase,3.0
+Core,engineering|three_bar_truss|d2,gwo,no_novel_operator,1.0
+Core,engineering|three_bar_truss|d2,gwo,root_mapped,4.0
+Core,engineering|three_bar_truss|d2,hho,full,1.0
+Core,engineering|three_bar_truss|d2,hho,generic_phase,3.0
+Core,engineering|three_bar_truss|d2,hho,no_novel_operator,2.0
+Core,engineering|three_bar_truss|d2,hho,root_mapped,4.0
+Core,engineering|three_bar_truss|d2,mpa,full,1.0
+Core,engineering|three_bar_truss|d2,mpa,generic_phase,2.0
+Core,engineering|three_bar_truss|d2,mpa,no_novel_operator,3.0
+Core,engineering|three_bar_truss|d2,mpa,root_mapped,4.0
+Core,engineering|three_bar_truss|d2,rime,full,1.0
+Core,engineering|three_bar_truss|d2,rime,generic_phase,3.0
+Core,engineering|three_bar_truss|d2,rime,no_novel_operator,2.0
+Core,engineering|three_bar_truss|d2,rime,root_mapped,4.0
+Core,engineering|three_bar_truss|d2,sma,full,3.0
+Core,engineering|three_bar_truss|d2,sma,generic_phase,1.0
+Core,engineering|three_bar_truss|d2,sma,no_novel_operator,2.0
+Core,engineering|three_bar_truss|d2,sma,root_mapped,4.0
+Core,engineering|three_bar_truss|d2,woa,full,1.0
+Core,engineering|three_bar_truss|d2,woa,generic_phase,3.0
+Core,engineering|three_bar_truss|d2,woa,no_novel_operator,2.0
+Core,engineering|three_bar_truss|d2,woa,root_mapped,4.0
+Core,transformed|rotated_ackley|d10,eo,full,1.0
+Core,transformed|rotated_ackley|d10,eo,generic_phase,3.0
+Core,transformed|rotated_ackley|d10,eo,no_novel_operator,2.0
+Core,transformed|rotated_ackley|d10,eo,root_mapped,4.0
+Core,transformed|rotated_ackley|d10,gwo,full,1.0
+Core,transformed|rotated_ackley|d10,gwo,generic_phase,3.0
+Core,transformed|rotated_ackley|d10,gwo,no_novel_operator,2.0
+Core,transformed|rotated_ackley|d10,gwo,root_mapped,4.0
+Core,transformed|rotated_ackley|d10,hho,full,2.0
+Core,transformed|rotated_ackley|d10,hho,generic_phase,3.0
+Core,transformed|rotated_ackley|d10,hho,no_novel_operator,4.0
+Core,transformed|rotated_ackley|d10,hho,root_mapped,1.0
+Core,transformed|rotated_ackley|d10,mpa,full,1.0
+Core,transformed|rotated_ackley|d10,mpa,generic_phase,2.0
+Core,transformed|rotated_ackley|d10,mpa,no_novel_operator,3.0
+Core,transformed|rotated_ackley|d10,mpa,root_mapped,4.0
+Core,transformed|rotated_ackley|d10,rime,full,1.0
+Core,transformed|rotated_ackley|d10,rime,generic_phase,3.0
+Core,transformed|rotated_ackley|d10,rime,no_novel_operator,2.0
+Core,transformed|rotated_ackley|d10,rime,root_mapped,4.0
+Core,transformed|rotated_ackley|d10,sma,full,3.0
+Core,transformed|rotated_ackley|d10,sma,generic_phase,2.0
+Core,transformed|rotated_ackley|d10,sma,no_novel_operator,4.0
+Core,transformed|rotated_ackley|d10,sma,root_mapped,1.0
+Core,transformed|rotated_ackley|d10,woa,full,1.0
+Core,transformed|rotated_ackley|d10,woa,generic_phase,2.0
+Core,transformed|rotated_ackley|d10,woa,no_novel_operator,3.0
+Core,transformed|rotated_ackley|d10,woa,root_mapped,4.0
+Core,transformed|rotated_ackley|d30,eo,full,2.0
+Core,transformed|rotated_ackley|d30,eo,generic_phase,1.0
+Core,transformed|rotated_ackley|d30,eo,no_novel_operator,3.0
+Core,transformed|rotated_ackley|d30,eo,root_mapped,4.0
+Core,transformed|rotated_ackley|d30,gwo,full,1.0
+Core,transformed|rotated_ackley|d30,gwo,generic_phase,2.0
+Core,transformed|rotated_ackley|d30,gwo,no_novel_operator,3.0
+Core,transformed|rotated_ackley|d30,gwo,root_mapped,4.0
+Core,transformed|rotated_ackley|d30,hho,full,2.0
+Core,transformed|rotated_ackley|d30,hho,generic_phase,3.0
+Core,transformed|rotated_ackley|d30,hho,no_novel_operator,4.0
+Core,transformed|rotated_ackley|d30,hho,root_mapped,1.0
+Core,transformed|rotated_ackley|d30,mpa,full,2.0
+Core,transformed|rotated_ackley|d30,mpa,generic_phase,3.0
+Core,transformed|rotated_ackley|d30,mpa,no_novel_operator,1.0
+Core,transformed|rotated_ackley|d30,mpa,root_mapped,4.0
+Core,transformed|rotated_ackley|d30,rime,full,1.0
+Core,transformed|rotated_ackley|d30,rime,generic_phase,3.0
+Core,transformed|rotated_ackley|d30,rime,no_novel_operator,2.0
+Core,transformed|rotated_ackley|d30,rime,root_mapped,4.0
+Core,transformed|rotated_ackley|d30,sma,full,3.0
+Core,transformed|rotated_ackley|d30,sma,generic_phase,2.0
+Core,transformed|rotated_ackley|d30,sma,no_novel_operator,4.0
+Core,transformed|rotated_ackley|d30,sma,root_mapped,1.0
+Core,transformed|rotated_ackley|d30,woa,full,2.0
+Core,transformed|rotated_ackley|d30,woa,generic_phase,1.0
+Core,transformed|rotated_ackley|d30,woa,no_novel_operator,3.0
+Core,transformed|rotated_ackley|d30,woa,root_mapped,4.0
+Core,transformed|rotated_rastrigin|d10,eo,full,1.0
+Core,transformed|rotated_rastrigin|d10,eo,generic_phase,4.0
+Core,transformed|rotated_rastrigin|d10,eo,no_novel_operator,2.0
+Core,transformed|rotated_rastrigin|d10,eo,root_mapped,3.0
+Core,transformed|rotated_rastrigin|d10,gwo,full,2.0
+Core,transformed|rotated_rastrigin|d10,gwo,generic_phase,1.0
+Core,transformed|rotated_rastrigin|d10,gwo,no_novel_operator,3.0
+Core,transformed|rotated_rastrigin|d10,gwo,root_mapped,4.0
+Core,transformed|rotated_rastrigin|d10,hho,full,2.0
+Core,transformed|rotated_rastrigin|d10,hho,generic_phase,3.0
+Core,transformed|rotated_rastrigin|d10,hho,no_novel_operator,4.0
+Core,transformed|rotated_rastrigin|d10,hho,root_mapped,1.0
+Core,transformed|rotated_rastrigin|d10,mpa,full,2.0
+Core,transformed|rotated_rastrigin|d10,mpa,generic_phase,3.0
+Core,transformed|rotated_rastrigin|d10,mpa,no_novel_operator,1.0
+Core,transformed|rotated_rastrigin|d10,mpa,root_mapped,4.0
+Core,transformed|rotated_rastrigin|d10,rime,full,1.0
+Core,transformed|rotated_rastrigin|d10,rime,generic_phase,3.0
+Core,transformed|rotated_rastrigin|d10,rime,no_novel_operator,2.0
+Core,transformed|rotated_rastrigin|d10,rime,root_mapped,4.0
+Core,transformed|rotated_rastrigin|d10,sma,full,3.0
+Core,transformed|rotated_rastrigin|d10,sma,generic_phase,2.0
+Core,transformed|rotated_rastrigin|d10,sma,no_novel_operator,4.0
+Core,transformed|rotated_rastrigin|d10,sma,root_mapped,1.0
+Core,transformed|rotated_rastrigin|d10,woa,full,2.0
+Core,transformed|rotated_rastrigin|d10,woa,generic_phase,1.0
+Core,transformed|rotated_rastrigin|d10,woa,no_novel_operator,3.0
+Core,transformed|rotated_rastrigin|d10,woa,root_mapped,4.0
+Core,transformed|rotated_rastrigin|d30,eo,full,3.0
+Core,transformed|rotated_rastrigin|d30,eo,generic_phase,1.0
+Core,transformed|rotated_rastrigin|d30,eo,no_novel_operator,2.0
+Core,transformed|rotated_rastrigin|d30,eo,root_mapped,4.0
+Core,transformed|rotated_rastrigin|d30,gwo,full,2.0
+Core,transformed|rotated_rastrigin|d30,gwo,generic_phase,1.0
+Core,transformed|rotated_rastrigin|d30,gwo,no_novel_operator,3.0
+Core,transformed|rotated_rastrigin|d30,gwo,root_mapped,4.0
+Core,transformed|rotated_rastrigin|d30,hho,full,2.0
+Core,transformed|rotated_rastrigin|d30,hho,generic_phase,3.0
+Core,transformed|rotated_rastrigin|d30,hho,no_novel_operator,4.0
+Core,transformed|rotated_rastrigin|d30,hho,root_mapped,1.0
+Core,transformed|rotated_rastrigin|d30,mpa,full,3.0
+Core,transformed|rotated_rastrigin|d30,mpa,generic_phase,2.0
+Core,transformed|rotated_rastrigin|d30,mpa,no_novel_operator,1.0
+Core,transformed|rotated_rastrigin|d30,mpa,root_mapped,4.0
+Core,transformed|rotated_rastrigin|d30,rime,full,1.0
+Core,transformed|rotated_rastrigin|d30,rime,generic_phase,3.0
+Core,transformed|rotated_rastrigin|d30,rime,no_novel_operator,2.0
+Core,transformed|rotated_rastrigin|d30,rime,root_mapped,4.0
+Core,transformed|rotated_rastrigin|d30,sma,full,3.0
+Core,transformed|rotated_rastrigin|d30,sma,generic_phase,2.0
+Core,transformed|rotated_rastrigin|d30,sma,no_novel_operator,4.0
+Core,transformed|rotated_rastrigin|d30,sma,root_mapped,1.0
+Core,transformed|rotated_rastrigin|d30,woa,full,2.0
+Core,transformed|rotated_rastrigin|d30,woa,generic_phase,1.0
+Core,transformed|rotated_rastrigin|d30,woa,no_novel_operator,3.0
+Core,transformed|rotated_rastrigin|d30,woa,root_mapped,4.0
+Core,transformed|shifted_rastrigin|d10,eo,full,1.0
+Core,transformed|shifted_rastrigin|d10,eo,generic_phase,3.0
+Core,transformed|shifted_rastrigin|d10,eo,no_novel_operator,2.0
+Core,transformed|shifted_rastrigin|d10,eo,root_mapped,4.0
+Core,transformed|shifted_rastrigin|d10,gwo,full,2.0
+Core,transformed|shifted_rastrigin|d10,gwo,generic_phase,1.0
+Core,transformed|shifted_rastrigin|d10,gwo,no_novel_operator,3.0
+Core,transformed|shifted_rastrigin|d10,gwo,root_mapped,4.0
+Core,transformed|shifted_rastrigin|d10,hho,full,2.0
+Core,transformed|shifted_rastrigin|d10,hho,generic_phase,4.0
+Core,transformed|shifted_rastrigin|d10,hho,no_novel_operator,3.0
+Core,transformed|shifted_rastrigin|d10,hho,root_mapped,1.0
+Core,transformed|shifted_rastrigin|d10,mpa,full,1.0
+Core,transformed|shifted_rastrigin|d10,mpa,generic_phase,2.0
+Core,transformed|shifted_rastrigin|d10,mpa,no_novel_operator,3.0
+Core,transformed|shifted_rastrigin|d10,mpa,root_mapped,4.0
+Core,transformed|shifted_rastrigin|d10,rime,full,1.0
+Core,transformed|shifted_rastrigin|d10,rime,generic_phase,3.0
+Core,transformed|shifted_rastrigin|d10,rime,no_novel_operator,2.0
+Core,transformed|shifted_rastrigin|d10,rime,root_mapped,4.0
+Core,transformed|shifted_rastrigin|d10,sma,full,3.0
+Core,transformed|shifted_rastrigin|d10,sma,generic_phase,2.0
+Core,transformed|shifted_rastrigin|d10,sma,no_novel_operator,4.0
+Core,transformed|shifted_rastrigin|d10,sma,root_mapped,1.0
+Core,transformed|shifted_rastrigin|d10,woa,full,2.0
+Core,transformed|shifted_rastrigin|d10,woa,generic_phase,1.0
+Core,transformed|shifted_rastrigin|d10,woa,no_novel_operator,3.0
+Core,transformed|shifted_rastrigin|d10,woa,root_mapped,4.0
+Core,transformed|shifted_rastrigin|d30,eo,full,1.0
+Core,transformed|shifted_rastrigin|d30,eo,generic_phase,2.0
+Core,transformed|shifted_rastrigin|d30,eo,no_novel_operator,4.0
+Core,transformed|shifted_rastrigin|d30,eo,root_mapped,3.0
+Core,transformed|shifted_rastrigin|d30,gwo,full,2.0
+Core,transformed|shifted_rastrigin|d30,gwo,generic_phase,1.0
+Core,transformed|shifted_rastrigin|d30,gwo,no_novel_operator,3.0
+Core,transformed|shifted_rastrigin|d30,gwo,root_mapped,4.0
+Core,transformed|shifted_rastrigin|d30,hho,full,2.0
+Core,transformed|shifted_rastrigin|d30,hho,generic_phase,3.0
+Core,transformed|shifted_rastrigin|d30,hho,no_novel_operator,4.0
+Core,transformed|shifted_rastrigin|d30,hho,root_mapped,1.0
+Core,transformed|shifted_rastrigin|d30,mpa,full,3.0
+Core,transformed|shifted_rastrigin|d30,mpa,generic_phase,2.0
+Core,transformed|shifted_rastrigin|d30,mpa,no_novel_operator,1.0
+Core,transformed|shifted_rastrigin|d30,mpa,root_mapped,4.0
+Core,transformed|shifted_rastrigin|d30,rime,full,1.0
+Core,transformed|shifted_rastrigin|d30,rime,generic_phase,3.0
+Core,transformed|shifted_rastrigin|d30,rime,no_novel_operator,2.0
+Core,transformed|shifted_rastrigin|d30,rime,root_mapped,4.0
+Core,transformed|shifted_rastrigin|d30,sma,full,3.0
+Core,transformed|shifted_rastrigin|d30,sma,generic_phase,2.0
+Core,transformed|shifted_rastrigin|d30,sma,no_novel_operator,4.0
+Core,transformed|shifted_rastrigin|d30,sma,root_mapped,1.0
+Core,transformed|shifted_rastrigin|d30,woa,full,2.0
+Core,transformed|shifted_rastrigin|d30,woa,generic_phase,1.0
+Core,transformed|shifted_rastrigin|d30,woa,no_novel_operator,3.0
+Core,transformed|shifted_rastrigin|d30,woa,root_mapped,4.0

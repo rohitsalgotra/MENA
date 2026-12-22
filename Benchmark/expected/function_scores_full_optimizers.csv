@@ -1,0 +1,1225 @@
+family,function,algorithm,function_mean_rank
+BBOB,bbob|f1,aco,1.9500000000000002
+BBOB,bbob|f1,cmaes,5.1
+BBOB,bbob|f1,de,3.8
+BBOB,bbob|f1,eda,8.3
+BBOB,bbob|f1,eo,16.5
+BBOB,bbob|f1,es,2.3
+BBOB,bbob|f1,ga,8.0
+BBOB,bbob|f1,gwo,11.1
+BBOB,bbob|f1,hho,15.600000000000001
+BBOB,bbob|f1,ls,3.4
+BBOB,bbob|f1,mpa,9.8
+BBOB,bbob|f1,pso,9.05
+BBOB,bbob|f1,rime,6.6
+BBOB,bbob|f1,rs,16.0
+BBOB,bbob|f1,sa,13.5
+BBOB,bbob|f1,sma,17.9
+BBOB,bbob|f1,ts,12.4
+BBOB,bbob|f1,woa,9.7
+BBOB,bbob|f10,aco,9.600000000000001
+BBOB,bbob|f10,cmaes,1.0
+BBOB,bbob|f10,de,2.9
+BBOB,bbob|f10,eda,12.9
+BBOB,bbob|f10,eo,17.0
+BBOB,bbob|f10,es,6.2
+BBOB,bbob|f10,ga,6.3
+BBOB,bbob|f10,gwo,10.899999999999999
+BBOB,bbob|f10,hho,16.2
+BBOB,bbob|f10,ls,2.1
+BBOB,bbob|f10,mpa,10.2
+BBOB,bbob|f10,pso,5.8
+BBOB,bbob|f10,rime,4.1
+BBOB,bbob|f10,rs,15.100000000000001
+BBOB,bbob|f10,sa,13.6
+BBOB,bbob|f10,sma,17.6
+BBOB,bbob|f10,ts,11.8
+BBOB,bbob|f10,woa,7.699999999999999
+BBOB,bbob|f11,aco,4.9
+BBOB,bbob|f11,cmaes,1.0
+BBOB,bbob|f11,de,2.0
+BBOB,bbob|f11,eda,14.2
+BBOB,bbob|f11,eo,13.0
+BBOB,bbob|f11,es,15.0
+BBOB,bbob|f11,ga,3.0
+BBOB,bbob|f11,gwo,9.899999999999999
+BBOB,bbob|f11,hho,17.299999999999997
+BBOB,bbob|f11,ls,15.6
+BBOB,bbob|f11,mpa,6.6
+BBOB,bbob|f11,pso,4.1
+BBOB,bbob|f11,rime,7.5
+BBOB,bbob|f11,rs,10.7
+BBOB,bbob|f11,sa,10.5
+BBOB,bbob|f11,sma,17.700000000000003
+BBOB,bbob|f11,ts,9.9
+BBOB,bbob|f11,woa,8.1
+BBOB,bbob|f12,aco,5.5
+BBOB,bbob|f12,cmaes,1.0
+BBOB,bbob|f12,de,3.7
+BBOB,bbob|f12,eda,10.0
+BBOB,bbob|f12,eo,16.2
+BBOB,bbob|f12,es,2.0
+BBOB,bbob|f12,ga,8.2
+BBOB,bbob|f12,gwo,10.5
+BBOB,bbob|f12,hho,16.6
+BBOB,bbob|f12,ls,4.1
+BBOB,bbob|f12,mpa,9.7
+BBOB,bbob|f12,pso,9.0
+BBOB,bbob|f12,rime,5.7
+BBOB,bbob|f12,rs,15.2
+BBOB,bbob|f12,sa,13.9
+BBOB,bbob|f12,sma,18.0
+BBOB,bbob|f12,ts,12.2
+BBOB,bbob|f12,woa,9.5
+BBOB,bbob|f13,aco,3.6
+BBOB,bbob|f13,cmaes,1.0
+BBOB,bbob|f13,de,3.9000000000000004
+BBOB,bbob|f13,eda,9.3
+BBOB,bbob|f13,eo,16.4
+BBOB,bbob|f13,es,2.9000000000000004
+BBOB,bbob|f13,ga,7.5
+BBOB,bbob|f13,gwo,11.4
+BBOB,bbob|f13,hho,16.4
+BBOB,bbob|f13,ls,5.5
+BBOB,bbob|f13,mpa,11.3
+BBOB,bbob|f13,pso,9.600000000000001
+BBOB,bbob|f13,rime,4.1
+BBOB,bbob|f13,rs,15.2
+BBOB,bbob|f13,sa,13.2
+BBOB,bbob|f13,sma,18.0
+BBOB,bbob|f13,ts,12.1
+BBOB,bbob|f13,woa,9.600000000000001
+BBOB,bbob|f14,aco,5.6
+BBOB,bbob|f14,cmaes,1.0
+BBOB,bbob|f14,de,2.9
+BBOB,bbob|f14,eda,11.6
+BBOB,bbob|f14,eo,16.2
+BBOB,bbob|f14,es,4.1
+BBOB,bbob|f14,ga,7.3
+BBOB,bbob|f14,gwo,10.1
+BBOB,bbob|f14,hho,16.5
+BBOB,bbob|f14,ls,2.3
+BBOB,bbob|f14,mpa,11.1
+BBOB,bbob|f14,pso,11.1
+BBOB,bbob|f14,rime,5.8
+BBOB,bbob|f14,rs,15.399999999999999
+BBOB,bbob|f14,sa,12.5
+BBOB,bbob|f14,sma,17.9
+BBOB,bbob|f14,ts,10.8
+BBOB,bbob|f14,woa,8.8
+BBOB,bbob|f15,aco,7.7
+BBOB,bbob|f15,cmaes,1.0
+BBOB,bbob|f15,de,2.2
+BBOB,bbob|f15,eda,5.0
+BBOB,bbob|f15,eo,15.399999999999999
+BBOB,bbob|f15,es,2.8
+BBOB,bbob|f15,ga,6.2
+BBOB,bbob|f15,gwo,9.9
+BBOB,bbob|f15,hho,16.9
+BBOB,bbob|f15,ls,8.899999999999999
+BBOB,bbob|f15,mpa,13.0
+BBOB,bbob|f15,pso,7.4
+BBOB,bbob|f15,rime,4.300000000000001
+BBOB,bbob|f15,rs,15.7
+BBOB,bbob|f15,sa,13.8
+BBOB,bbob|f15,sma,18.0
+BBOB,bbob|f15,ts,11.5
+BBOB,bbob|f15,woa,11.3
+BBOB,bbob|f16,aco,14.2
+BBOB,bbob|f16,cmaes,2.4
+BBOB,bbob|f16,de,7.1
+BBOB,bbob|f16,eda,8.8
+BBOB,bbob|f16,eo,17.7
+BBOB,bbob|f16,es,1.6
+BBOB,bbob|f16,ga,6.300000000000001
+BBOB,bbob|f16,gwo,10.0
+BBOB,bbob|f16,hho,16.3
+BBOB,bbob|f16,ls,5.0
+BBOB,bbob|f16,mpa,10.6
+BBOB,bbob|f16,pso,4.7
+BBOB,bbob|f16,rime,2.0
+BBOB,bbob|f16,rs,13.7
+BBOB,bbob|f16,sa,13.3
+BBOB,bbob|f16,sma,17.0
+BBOB,bbob|f16,ts,12.8
+BBOB,bbob|f16,woa,7.5
+BBOB,bbob|f17,aco,1.5
+BBOB,bbob|f17,cmaes,1.5
+BBOB,bbob|f17,de,3.9
+BBOB,bbob|f17,eda,8.1
+BBOB,bbob|f17,eo,15.3
+BBOB,bbob|f17,es,3.5
+BBOB,bbob|f17,ga,6.2
+BBOB,bbob|f17,gwo,7.699999999999999
+BBOB,bbob|f17,hho,17.0
+BBOB,bbob|f17,ls,13.9
+BBOB,bbob|f17,mpa,12.9
+BBOB,bbob|f17,pso,9.399999999999999
+BBOB,bbob|f17,rime,4.6
+BBOB,bbob|f17,rs,15.1
+BBOB,bbob|f17,sa,12.5
+BBOB,bbob|f17,sma,18.0
+BBOB,bbob|f17,ts,10.5
+BBOB,bbob|f17,woa,9.4
+BBOB,bbob|f18,aco,3.6
+BBOB,bbob|f18,cmaes,1.2
+BBOB,bbob|f18,de,3.7
+BBOB,bbob|f18,eda,8.0
+BBOB,bbob|f18,eo,15.3
+BBOB,bbob|f18,es,2.3
+BBOB,bbob|f18,ga,6.1
+BBOB,bbob|f18,gwo,7.5
+BBOB,bbob|f18,hho,16.8
+BBOB,bbob|f18,ls,14.399999999999999
+BBOB,bbob|f18,mpa,12.7
+BBOB,bbob|f18,pso,9.2
+BBOB,bbob|f18,rime,4.2
+BBOB,bbob|f18,rs,15.3
+BBOB,bbob|f18,sa,12.5
+BBOB,bbob|f18,sma,18.0
+BBOB,bbob|f18,ts,10.7
+BBOB,bbob|f18,woa,9.5
+BBOB,bbob|f19,aco,12.2
+BBOB,bbob|f19,cmaes,2.6
+BBOB,bbob|f19,de,9.7
+BBOB,bbob|f19,eda,3.8
+BBOB,bbob|f19,eo,12.7
+BBOB,bbob|f19,es,5.0
+BBOB,bbob|f19,ga,7.4
+BBOB,bbob|f19,gwo,2.6
+BBOB,bbob|f19,hho,16.5
+BBOB,bbob|f19,ls,8.2
+BBOB,bbob|f19,mpa,10.5
+BBOB,bbob|f19,pso,6.3
+BBOB,bbob|f19,rime,9.3
+BBOB,bbob|f19,rs,16.5
+BBOB,bbob|f19,sa,15.0
+BBOB,bbob|f19,sma,18.0
+BBOB,bbob|f19,ts,13.7
+BBOB,bbob|f19,woa,1.0
+BBOB,bbob|f2,aco,1.25
+BBOB,bbob|f2,cmaes,2.5
+BBOB,bbob|f2,de,2.25
+BBOB,bbob|f2,eda,8.8
+BBOB,bbob|f2,eo,17.1
+BBOB,bbob|f2,es,7.7
+BBOB,bbob|f2,ga,7.6
+BBOB,bbob|f2,gwo,12.2
+BBOB,bbob|f2,hho,16.1
+BBOB,bbob|f2,ls,4.0
+BBOB,bbob|f2,mpa,10.0
+BBOB,bbob|f2,pso,8.5
+BBOB,bbob|f2,rime,5.0
+BBOB,bbob|f2,rs,15.1
+BBOB,bbob|f2,sa,13.9
+BBOB,bbob|f2,sma,17.700000000000003
+BBOB,bbob|f2,ts,12.3
+BBOB,bbob|f2,woa,9.0
+BBOB,bbob|f20,aco,9.1
+BBOB,bbob|f20,cmaes,5.9
+BBOB,bbob|f20,de,1.0
+BBOB,bbob|f20,eda,9.5
+BBOB,bbob|f20,eo,13.7
+BBOB,bbob|f20,es,4.5
+BBOB,bbob|f20,ga,8.0
+BBOB,bbob|f20,gwo,11.0
+BBOB,bbob|f20,hho,16.8
+BBOB,bbob|f20,ls,6.0
+BBOB,bbob|f20,mpa,7.9
+BBOB,bbob|f20,pso,3.6
+BBOB,bbob|f20,rime,2.5
+BBOB,bbob|f20,rs,16.1
+BBOB,bbob|f20,sa,14.899999999999999
+BBOB,bbob|f20,sma,18.0
+BBOB,bbob|f20,ts,12.6
+BBOB,bbob|f20,woa,9.9
+BBOB,bbob|f21,aco,2.5
+BBOB,bbob|f21,cmaes,7.5
+BBOB,bbob|f21,de,3.1
+BBOB,bbob|f21,eda,12.5
+BBOB,bbob|f21,eo,16.8
+BBOB,bbob|f21,es,4.0
+BBOB,bbob|f21,ga,6.199999999999999
+BBOB,bbob|f21,gwo,9.0
+BBOB,bbob|f21,hho,16.2
+BBOB,bbob|f21,ls,11.7
+BBOB,bbob|f21,mpa,11.7
+BBOB,bbob|f21,pso,10.8
+BBOB,bbob|f21,rime,4.3
+BBOB,bbob|f21,rs,14.9
+BBOB,bbob|f21,sa,9.8
+BBOB,bbob|f21,sma,18.0
+BBOB,bbob|f21,ts,7.9
+BBOB,bbob|f21,woa,4.1
+BBOB,bbob|f22,aco,2.4
+BBOB,bbob|f22,cmaes,7.199999999999999
+BBOB,bbob|f22,de,3.2
+BBOB,bbob|f22,eda,11.4
+BBOB,bbob|f22,eo,16.9
+BBOB,bbob|f22,es,2.9
+BBOB,bbob|f22,ga,5.2
+BBOB,bbob|f22,gwo,9.0
+BBOB,bbob|f22,hho,16.1
+BBOB,bbob|f22,ls,11.8
+BBOB,bbob|f22,mpa,10.2
+BBOB,bbob|f22,pso,10.9
+BBOB,bbob|f22,rime,6.1
+BBOB,bbob|f22,rs,14.4
+BBOB,bbob|f22,sa,9.600000000000001
+BBOB,bbob|f22,sma,18.0
+BBOB,bbob|f22,ts,9.399999999999999
+BBOB,bbob|f22,woa,6.3
+BBOB,bbob|f23,aco,10.2
+BBOB,bbob|f23,cmaes,15.0
+BBOB,bbob|f23,de,12.7
+BBOB,bbob|f23,eda,4.2
+BBOB,bbob|f23,eo,17.0
+BBOB,bbob|f23,es,1.0
+BBOB,bbob|f23,ga,11.0
+BBOB,bbob|f23,gwo,9.6
+BBOB,bbob|f23,hho,17.8
+BBOB,bbob|f23,ls,3.5
+BBOB,bbob|f23,mpa,6.1
+BBOB,bbob|f23,pso,4.800000000000001
+BBOB,bbob|f23,rime,2.1
+BBOB,bbob|f23,rs,11.399999999999999
+BBOB,bbob|f23,sa,11.0
+BBOB,bbob|f23,sma,16.2
+BBOB,bbob|f23,ts,11.1
+BBOB,bbob|f23,woa,6.3
+BBOB,bbob|f24,aco,8.1
+BBOB,bbob|f24,cmaes,2.4
+BBOB,bbob|f24,de,6.1
+BBOB,bbob|f24,eda,2.5999999999999996
+BBOB,bbob|f24,eo,13.6
+BBOB,bbob|f24,es,1.8
+BBOB,bbob|f24,ga,6.4
+BBOB,bbob|f24,gwo,12.1
+BBOB,bbob|f24,hho,16.7
+BBOB,bbob|f24,ls,9.100000000000001
+BBOB,bbob|f24,mpa,10.600000000000001
+BBOB,bbob|f24,pso,3.7
+BBOB,bbob|f24,rime,5.0
+BBOB,bbob|f24,rs,16.3
+BBOB,bbob|f24,sa,14.9
+BBOB,bbob|f24,sma,18.0
+BBOB,bbob|f24,ts,12.5
+BBOB,bbob|f24,woa,11.1
+BBOB,bbob|f3,aco,8.6
+BBOB,bbob|f3,cmaes,2.1
+BBOB,bbob|f3,de,1.0
+BBOB,bbob|f3,eda,4.4
+BBOB,bbob|f3,eo,15.6
+BBOB,bbob|f3,es,3.3
+BBOB,bbob|f3,ga,7.4
+BBOB,bbob|f3,gwo,10.6
+BBOB,bbob|f3,hho,16.8
+BBOB,bbob|f3,ls,10.399999999999999
+BBOB,bbob|f3,mpa,6.8
+BBOB,bbob|f3,pso,7.3
+BBOB,bbob|f3,rime,4.7
+BBOB,bbob|f3,rs,15.600000000000001
+BBOB,bbob|f3,sa,14.0
+BBOB,bbob|f3,sma,18.0
+BBOB,bbob|f3,ts,12.9
+BBOB,bbob|f3,woa,11.5
+BBOB,bbob|f4,aco,6.4
+BBOB,bbob|f4,cmaes,2.2
+BBOB,bbob|f4,de,1.2
+BBOB,bbob|f4,eda,8.3
+BBOB,bbob|f4,eo,15.5
+BBOB,bbob|f4,es,3.6
+BBOB,bbob|f4,ga,7.6
+BBOB,bbob|f4,gwo,10.4
+BBOB,bbob|f4,hho,16.9
+BBOB,bbob|f4,ls,11.1
+BBOB,bbob|f4,mpa,5.3
+BBOB,bbob|f4,pso,5.9
+BBOB,bbob|f4,rime,4.8
+BBOB,bbob|f4,rs,15.6
+BBOB,bbob|f4,sa,14.0
+BBOB,bbob|f4,sma,18.0
+BBOB,bbob|f4,ts,13.0
+BBOB,bbob|f4,woa,11.2
+BBOB,bbob|f5,aco,4.95
+BBOB,bbob|f5,cmaes,6.65
+BBOB,bbob|f5,de,3.45
+BBOB,bbob|f5,eda,14.2
+BBOB,bbob|f5,eo,18.0
+BBOB,bbob|f5,es,7.8
+BBOB,bbob|f5,ga,5.95
+BBOB,bbob|f5,gwo,12.100000000000001
+BBOB,bbob|f5,hho,15.65
+BBOB,bbob|f5,ls,11.8
+BBOB,bbob|f5,mpa,3.45
+BBOB,bbob|f5,pso,8.55
+BBOB,bbob|f5,rime,5.45
+BBOB,bbob|f5,rs,17.0
+BBOB,bbob|f5,sa,11.2
+BBOB,bbob|f5,sma,14.3
+BBOB,bbob|f5,ts,7.05
+BBOB,bbob|f5,woa,3.45
+BBOB,bbob|f6,aco,2.65
+BBOB,bbob|f6,cmaes,2.7
+BBOB,bbob|f6,de,2.8499999999999996
+BBOB,bbob|f6,eda,11.8
+BBOB,bbob|f6,eo,17.5
+BBOB,bbob|f6,es,3.95
+BBOB,bbob|f6,ga,7.1
+BBOB,bbob|f6,gwo,9.7
+BBOB,bbob|f6,hho,15.7
+BBOB,bbob|f6,ls,3.55
+BBOB,bbob|f6,mpa,11.8
+BBOB,bbob|f6,pso,12.399999999999999
+BBOB,bbob|f6,rime,5.6
+BBOB,bbob|f6,rs,15.5
+BBOB,bbob|f6,sa,12.899999999999999
+BBOB,bbob|f6,sma,17.2
+BBOB,bbob|f6,ts,10.0
+BBOB,bbob|f6,woa,8.1
+BBOB,bbob|f7,aco,2.6
+BBOB,bbob|f7,cmaes,1.4
+BBOB,bbob|f7,de,4.6
+BBOB,bbob|f7,eda,11.1
+BBOB,bbob|f7,eo,16.6
+BBOB,bbob|f7,es,4.5
+BBOB,bbob|f7,ga,5.8
+BBOB,bbob|f7,gwo,9.3
+BBOB,bbob|f7,hho,16.3
+BBOB,bbob|f7,ls,8.1
+BBOB,bbob|f7,mpa,13.5
+BBOB,bbob|f7,pso,11.1
+BBOB,bbob|f7,rime,2.1
+BBOB,bbob|f7,rs,15.2
+BBOB,bbob|f7,sa,12.8
+BBOB,bbob|f7,sma,17.9
+BBOB,bbob|f7,ts,10.5
+BBOB,bbob|f7,woa,7.6
+BBOB,bbob|f8,aco,3.2
+BBOB,bbob|f8,cmaes,1.0
+BBOB,bbob|f8,de,6.1
+BBOB,bbob|f8,eda,9.3
+BBOB,bbob|f8,eo,15.3
+BBOB,bbob|f8,es,6.1
+BBOB,bbob|f8,ga,8.1
+BBOB,bbob|f8,gwo,11.0
+BBOB,bbob|f8,hho,16.9
+BBOB,bbob|f8,ls,2.0
+BBOB,bbob|f8,mpa,9.7
+BBOB,bbob|f8,pso,7.8
+BBOB,bbob|f8,rime,4.6
+BBOB,bbob|f8,rs,15.8
+BBOB,bbob|f8,sa,13.9
+BBOB,bbob|f8,sma,18.0
+BBOB,bbob|f8,ts,12.100000000000001
+BBOB,bbob|f8,woa,10.1
+BBOB,bbob|f9,aco,3.4
+BBOB,bbob|f9,cmaes,1.0
+BBOB,bbob|f9,de,6.9
+BBOB,bbob|f9,eda,10.899999999999999
+BBOB,bbob|f9,eo,13.0
+BBOB,bbob|f9,es,6.800000000000001
+BBOB,bbob|f9,ga,11.100000000000001
+BBOB,bbob|f9,gwo,9.2
+BBOB,bbob|f9,hho,15.4
+BBOB,bbob|f9,ls,2.0
+BBOB,bbob|f9,mpa,10.6
+BBOB,bbob|f9,pso,3.6
+BBOB,bbob|f9,rime,5.0
+BBOB,bbob|f9,rs,17.0
+BBOB,bbob|f9,sa,15.4
+BBOB,bbob|f9,sma,18.0
+BBOB,bbob|f9,ts,13.9
+BBOB,bbob|f9,woa,7.8
+CEC 2017,cec2017|cec2017_f1,aco,5.5
+CEC 2017,cec2017|cec2017_f1,cmaes,1.0
+CEC 2017,cec2017|cec2017_f1,de,4.0
+CEC 2017,cec2017|cec2017_f1,eda,9.5
+CEC 2017,cec2017|cec2017_f1,eo,16.0
+CEC 2017,cec2017|cec2017_f1,es,3.0
+CEC 2017,cec2017|cec2017_f1,ga,7.5
+CEC 2017,cec2017|cec2017_f1,gwo,11.5
+CEC 2017,cec2017|cec2017_f1,hho,16.0
+CEC 2017,cec2017|cec2017_f1,ls,3.0
+CEC 2017,cec2017|cec2017_f1,mpa,10.0
+CEC 2017,cec2017|cec2017_f1,pso,9.0
+CEC 2017,cec2017|cec2017_f1,rime,5.0
+CEC 2017,cec2017|cec2017_f1,rs,16.0
+CEC 2017,cec2017|cec2017_f1,sa,13.0
+CEC 2017,cec2017|cec2017_f1,sma,18.0
+CEC 2017,cec2017|cec2017_f1,ts,12.5
+CEC 2017,cec2017|cec2017_f1,woa,10.5
+CEC 2017,cec2017|cec2017_f10,aco,4.0
+CEC 2017,cec2017|cec2017_f10,cmaes,1.0
+CEC 2017,cec2017|cec2017_f10,de,2.5
+CEC 2017,cec2017|cec2017_f10,eda,10.0
+CEC 2017,cec2017|cec2017_f10,eo,17.0
+CEC 2017,cec2017|cec2017_f10,es,7.5
+CEC 2017,cec2017|cec2017_f10,ga,7.0
+CEC 2017,cec2017|cec2017_f10,gwo,11.0
+CEC 2017,cec2017|cec2017_f10,hho,16.0
+CEC 2017,cec2017|cec2017_f10,ls,6.0
+CEC 2017,cec2017|cec2017_f10,mpa,11.5
+CEC 2017,cec2017|cec2017_f10,pso,8.0
+CEC 2017,cec2017|cec2017_f10,rime,3.0
+CEC 2017,cec2017|cec2017_f10,rs,15.5
+CEC 2017,cec2017|cec2017_f10,sa,13.5
+CEC 2017,cec2017|cec2017_f10,sma,17.5
+CEC 2017,cec2017|cec2017_f10,ts,11.5
+CEC 2017,cec2017|cec2017_f10,woa,8.5
+CEC 2017,cec2017|cec2017_f11,aco,7.5
+CEC 2017,cec2017|cec2017_f11,cmaes,1.0
+CEC 2017,cec2017|cec2017_f11,de,2.0
+CEC 2017,cec2017|cec2017_f11,eda,7.5
+CEC 2017,cec2017|cec2017_f11,eo,17.0
+CEC 2017,cec2017|cec2017_f11,es,5.5
+CEC 2017,cec2017|cec2017_f11,ga,9.5
+CEC 2017,cec2017|cec2017_f11,gwo,11.0
+CEC 2017,cec2017|cec2017_f11,hho,16.0
+CEC 2017,cec2017|cec2017_f11,ls,3.0
+CEC 2017,cec2017|cec2017_f11,mpa,8.0
+CEC 2017,cec2017|cec2017_f11,pso,8.5
+CEC 2017,cec2017|cec2017_f11,rime,5.5
+CEC 2017,cec2017|cec2017_f11,rs,15.0
+CEC 2017,cec2017|cec2017_f11,sa,14.0
+CEC 2017,cec2017|cec2017_f11,sma,18.0
+CEC 2017,cec2017|cec2017_f11,ts,12.5
+CEC 2017,cec2017|cec2017_f11,woa,9.5
+CEC 2017,cec2017|cec2017_f12,aco,7.5
+CEC 2017,cec2017|cec2017_f12,cmaes,1.0
+CEC 2017,cec2017|cec2017_f12,de,2.0
+CEC 2017,cec2017|cec2017_f12,eda,5.0
+CEC 2017,cec2017|cec2017_f12,eo,17.0
+CEC 2017,cec2017|cec2017_f12,es,7.0
+CEC 2017,cec2017|cec2017_f12,ga,9.0
+CEC 2017,cec2017|cec2017_f12,gwo,12.0
+CEC 2017,cec2017|cec2017_f12,hho,15.5
+CEC 2017,cec2017|cec2017_f12,ls,4.5
+CEC 2017,cec2017|cec2017_f12,mpa,9.0
+CEC 2017,cec2017|cec2017_f12,pso,8.5
+CEC 2017,cec2017|cec2017_f12,rime,5.0
+CEC 2017,cec2017|cec2017_f12,rs,15.5
+CEC 2017,cec2017|cec2017_f12,sa,14.0
+CEC 2017,cec2017|cec2017_f12,sma,18.0
+CEC 2017,cec2017|cec2017_f12,ts,12.5
+CEC 2017,cec2017|cec2017_f12,woa,8.0
+CEC 2017,cec2017|cec2017_f13,aco,7.0
+CEC 2017,cec2017|cec2017_f13,cmaes,1.0
+CEC 2017,cec2017|cec2017_f13,de,2.0
+CEC 2017,cec2017|cec2017_f13,eda,14.5
+CEC 2017,cec2017|cec2017_f13,eo,16.0
+CEC 2017,cec2017|cec2017_f13,es,12.0
+CEC 2017,cec2017|cec2017_f13,ga,4.5
+CEC 2017,cec2017|cec2017_f13,gwo,12.5
+CEC 2017,cec2017|cec2017_f13,hho,16.0
+CEC 2017,cec2017|cec2017_f13,ls,10.5
+CEC 2017,cec2017|cec2017_f13,mpa,8.5
+CEC 2017,cec2017|cec2017_f13,pso,3.0
+CEC 2017,cec2017|cec2017_f13,rime,6.0
+CEC 2017,cec2017|cec2017_f13,rs,12.5
+CEC 2017,cec2017|cec2017_f13,sa,11.0
+CEC 2017,cec2017|cec2017_f13,sma,18.0
+CEC 2017,cec2017|cec2017_f13,ts,9.0
+CEC 2017,cec2017|cec2017_f13,woa,7.0
+CEC 2017,cec2017|cec2017_f14,aco,6.5
+CEC 2017,cec2017|cec2017_f14,cmaes,1.0
+CEC 2017,cec2017|cec2017_f14,de,2.0
+CEC 2017,cec2017|cec2017_f14,eda,9.0
+CEC 2017,cec2017|cec2017_f14,eo,17.0
+CEC 2017,cec2017|cec2017_f14,es,8.5
+CEC 2017,cec2017|cec2017_f14,ga,6.5
+CEC 2017,cec2017|cec2017_f14,gwo,12.5
+CEC 2017,cec2017|cec2017_f14,hho,16.0
+CEC 2017,cec2017|cec2017_f14,ls,6.5
+CEC 2017,cec2017|cec2017_f14,mpa,10.0
+CEC 2017,cec2017|cec2017_f14,pso,5.5
+CEC 2017,cec2017|cec2017_f14,rime,4.5
+CEC 2017,cec2017|cec2017_f14,rs,14.5
+CEC 2017,cec2017|cec2017_f14,sa,13.0
+CEC 2017,cec2017|cec2017_f14,sma,18.0
+CEC 2017,cec2017|cec2017_f14,ts,11.5
+CEC 2017,cec2017|cec2017_f14,woa,8.5
+CEC 2017,cec2017|cec2017_f15,aco,1.0
+CEC 2017,cec2017|cec2017_f15,cmaes,2.5
+CEC 2017,cec2017|cec2017_f15,de,2.5
+CEC 2017,cec2017|cec2017_f15,eda,11.0
+CEC 2017,cec2017|cec2017_f15,eo,16.5
+CEC 2017,cec2017|cec2017_f15,es,7.0
+CEC 2017,cec2017|cec2017_f15,ga,7.5
+CEC 2017,cec2017|cec2017_f15,gwo,12.0
+CEC 2017,cec2017|cec2017_f15,hho,16.5
+CEC 2017,cec2017|cec2017_f15,ls,6.5
+CEC 2017,cec2017|cec2017_f15,mpa,9.5
+CEC 2017,cec2017|cec2017_f15,pso,6.0
+CEC 2017,cec2017|cec2017_f15,rime,4.5
+CEC 2017,cec2017|cec2017_f15,rs,15.0
+CEC 2017,cec2017|cec2017_f15,sa,14.0
+CEC 2017,cec2017|cec2017_f15,sma,18.0
+CEC 2017,cec2017|cec2017_f15,ts,12.5
+CEC 2017,cec2017|cec2017_f15,woa,8.5
+CEC 2017,cec2017|cec2017_f16,aco,7.0
+CEC 2017,cec2017|cec2017_f16,cmaes,2.0
+CEC 2017,cec2017|cec2017_f16,de,1.0
+CEC 2017,cec2017|cec2017_f16,eda,10.0
+CEC 2017,cec2017|cec2017_f16,eo,17.0
+CEC 2017,cec2017|cec2017_f16,es,9.0
+CEC 2017,cec2017|cec2017_f16,ga,6.5
+CEC 2017,cec2017|cec2017_f16,gwo,13.5
+CEC 2017,cec2017|cec2017_f16,hho,16.0
+CEC 2017,cec2017|cec2017_f16,ls,6.0
+CEC 2017,cec2017|cec2017_f16,mpa,10.0
+CEC 2017,cec2017|cec2017_f16,pso,7.5
+CEC 2017,cec2017|cec2017_f16,rime,3.5
+CEC 2017,cec2017|cec2017_f16,rs,14.5
+CEC 2017,cec2017|cec2017_f16,sa,13.0
+CEC 2017,cec2017|cec2017_f16,sma,17.5
+CEC 2017,cec2017|cec2017_f16,ts,10.5
+CEC 2017,cec2017|cec2017_f16,woa,6.5
+CEC 2017,cec2017|cec2017_f17,aco,8.0
+CEC 2017,cec2017|cec2017_f17,cmaes,1.0
+CEC 2017,cec2017|cec2017_f17,de,2.0
+CEC 2017,cec2017|cec2017_f17,eda,16.0
+CEC 2017,cec2017|cec2017_f17,eo,17.0
+CEC 2017,cec2017|cec2017_f17,es,10.0
+CEC 2017,cec2017|cec2017_f17,ga,4.0
+CEC 2017,cec2017|cec2017_f17,gwo,13.0
+CEC 2017,cec2017|cec2017_f17,hho,14.0
+CEC 2017,cec2017|cec2017_f17,ls,7.0
+CEC 2017,cec2017|cec2017_f17,mpa,9.0
+CEC 2017,cec2017|cec2017_f17,pso,3.0
+CEC 2017,cec2017|cec2017_f17,rime,6.0
+CEC 2017,cec2017|cec2017_f17,rs,15.0
+CEC 2017,cec2017|cec2017_f17,sa,12.0
+CEC 2017,cec2017|cec2017_f17,sma,18.0
+CEC 2017,cec2017|cec2017_f17,ts,11.0
+CEC 2017,cec2017|cec2017_f17,woa,5.0
+CEC 2017,cec2017|cec2017_f18,aco,5.5
+CEC 2017,cec2017|cec2017_f18,cmaes,1.5
+CEC 2017,cec2017|cec2017_f18,de,1.5
+CEC 2017,cec2017|cec2017_f18,eda,8.0
+CEC 2017,cec2017|cec2017_f18,eo,17.0
+CEC 2017,cec2017|cec2017_f18,es,7.0
+CEC 2017,cec2017|cec2017_f18,ga,6.5
+CEC 2017,cec2017|cec2017_f18,gwo,8.5
+CEC 2017,cec2017|cec2017_f18,hho,16.0
+CEC 2017,cec2017|cec2017_f18,ls,7.5
+CEC 2017,cec2017|cec2017_f18,mpa,11.5
+CEC 2017,cec2017|cec2017_f18,pso,9.5
+CEC 2017,cec2017|cec2017_f18,rime,6.0
+CEC 2017,cec2017|cec2017_f18,rs,15.0
+CEC 2017,cec2017|cec2017_f18,sa,14.0
+CEC 2017,cec2017|cec2017_f18,sma,18.0
+CEC 2017,cec2017|cec2017_f18,ts,12.0
+CEC 2017,cec2017|cec2017_f18,woa,6.0
+CEC 2017,cec2017|cec2017_f19,aco,1.5
+CEC 2017,cec2017|cec2017_f19,cmaes,5.0
+CEC 2017,cec2017|cec2017_f19,de,1.5
+CEC 2017,cec2017|cec2017_f19,eda,11.0
+CEC 2017,cec2017|cec2017_f19,eo,16.0
+CEC 2017,cec2017|cec2017_f19,es,6.5
+CEC 2017,cec2017|cec2017_f19,ga,8.5
+CEC 2017,cec2017|cec2017_f19,gwo,10.0
+CEC 2017,cec2017|cec2017_f19,hho,17.0
+CEC 2017,cec2017|cec2017_f19,ls,13.5
+CEC 2017,cec2017|cec2017_f19,mpa,7.0
+CEC 2017,cec2017|cec2017_f19,pso,5.5
+CEC 2017,cec2017|cec2017_f19,rime,5.0
+CEC 2017,cec2017|cec2017_f19,rs,15.0
+CEC 2017,cec2017|cec2017_f19,sa,13.5
+CEC 2017,cec2017|cec2017_f19,sma,18.0
+CEC 2017,cec2017|cec2017_f19,ts,11.0
+CEC 2017,cec2017|cec2017_f19,woa,5.5
+CEC 2017,cec2017|cec2017_f2,aco,2.75
+CEC 2017,cec2017|cec2017_f2,cmaes,4.0
+CEC 2017,cec2017|cec2017_f2,de,3.75
+CEC 2017,cec2017|cec2017_f2,eda,15.5
+CEC 2017,cec2017|cec2017_f2,eo,15.5
+CEC 2017,cec2017|cec2017_f2,es,5.25
+CEC 2017,cec2017|cec2017_f2,ga,7.0
+CEC 2017,cec2017|cec2017_f2,gwo,10.5
+CEC 2017,cec2017|cec2017_f2,hho,17.5
+CEC 2017,cec2017|cec2017_f2,ls,3.0
+CEC 2017,cec2017|cec2017_f2,mpa,10.5
+CEC 2017,cec2017|cec2017_f2,pso,4.75
+CEC 2017,cec2017|cec2017_f2,rime,5.5
+CEC 2017,cec2017|cec2017_f2,rs,13.5
+CEC 2017,cec2017|cec2017_f2,sa,13.5
+CEC 2017,cec2017|cec2017_f2,sma,17.5
+CEC 2017,cec2017|cec2017_f2,ts,12.0
+CEC 2017,cec2017|cec2017_f2,woa,9.0
+CEC 2017,cec2017|cec2017_f20,aco,2.0
+CEC 2017,cec2017|cec2017_f20,cmaes,3.0
+CEC 2017,cec2017|cec2017_f20,de,2.0
+CEC 2017,cec2017|cec2017_f20,eda,9.5
+CEC 2017,cec2017|cec2017_f20,eo,17.5
+CEC 2017,cec2017|cec2017_f20,es,3.0
+CEC 2017,cec2017|cec2017_f20,ga,6.5
+CEC 2017,cec2017|cec2017_f20,gwo,11.0
+CEC 2017,cec2017|cec2017_f20,hho,16.0
+CEC 2017,cec2017|cec2017_f20,ls,6.5
+CEC 2017,cec2017|cec2017_f20,mpa,11.0
+CEC 2017,cec2017|cec2017_f20,pso,11.0
+CEC 2017,cec2017|cec2017_f20,rime,5.0
+CEC 2017,cec2017|cec2017_f20,rs,15.0
+CEC 2017,cec2017|cec2017_f20,sa,10.5
+CEC 2017,cec2017|cec2017_f20,sma,17.5
+CEC 2017,cec2017|cec2017_f20,ts,14.0
+CEC 2017,cec2017|cec2017_f20,woa,10.0
+CEC 2017,cec2017|cec2017_f21,aco,10.0
+CEC 2017,cec2017|cec2017_f21,cmaes,7.5
+CEC 2017,cec2017|cec2017_f21,de,5.5
+CEC 2017,cec2017|cec2017_f21,eda,10.0
+CEC 2017,cec2017|cec2017_f21,eo,16.5
+CEC 2017,cec2017|cec2017_f21,es,6.5
+CEC 2017,cec2017|cec2017_f21,ga,11.0
+CEC 2017,cec2017|cec2017_f21,gwo,11.0
+CEC 2017,cec2017|cec2017_f21,hho,16.5
+CEC 2017,cec2017|cec2017_f21,ls,3.5
+CEC 2017,cec2017|cec2017_f21,mpa,1.0
+CEC 2017,cec2017|cec2017_f21,pso,8.5
+CEC 2017,cec2017|cec2017_f21,rime,6.5
+CEC 2017,cec2017|cec2017_f21,rs,9.0
+CEC 2017,cec2017|cec2017_f21,sa,8.0
+CEC 2017,cec2017|cec2017_f21,sma,18.0
+CEC 2017,cec2017|cec2017_f21,ts,14.0
+CEC 2017,cec2017|cec2017_f21,woa,8.0
+CEC 2017,cec2017|cec2017_f22,aco,2.5
+CEC 2017,cec2017|cec2017_f22,cmaes,3.5
+CEC 2017,cec2017|cec2017_f22,de,3.0
+CEC 2017,cec2017|cec2017_f22,eda,8.5
+CEC 2017,cec2017|cec2017_f22,eo,17.5
+CEC 2017,cec2017|cec2017_f22,es,1.5
+CEC 2017,cec2017|cec2017_f22,ga,7.0
+CEC 2017,cec2017|cec2017_f22,gwo,10.0
+CEC 2017,cec2017|cec2017_f22,hho,15.5
+CEC 2017,cec2017|cec2017_f22,ls,6.0
+CEC 2017,cec2017|cec2017_f22,mpa,12.5
+CEC 2017,cec2017|cec2017_f22,pso,13.5
+CEC 2017,cec2017|cec2017_f22,rime,4.5
+CEC 2017,cec2017|cec2017_f22,rs,15.5
+CEC 2017,cec2017|cec2017_f22,sa,12.5
+CEC 2017,cec2017|cec2017_f22,sma,17.5
+CEC 2017,cec2017|cec2017_f22,ts,11.5
+CEC 2017,cec2017|cec2017_f22,woa,8.5
+CEC 2017,cec2017|cec2017_f23,aco,3.5
+CEC 2017,cec2017|cec2017_f23,cmaes,4.5
+CEC 2017,cec2017|cec2017_f23,de,3.5
+CEC 2017,cec2017|cec2017_f23,eda,8.5
+CEC 2017,cec2017|cec2017_f23,eo,17.0
+CEC 2017,cec2017|cec2017_f23,es,2.0
+CEC 2017,cec2017|cec2017_f23,ga,7.0
+CEC 2017,cec2017|cec2017_f23,gwo,9.5
+CEC 2017,cec2017|cec2017_f23,hho,16.5
+CEC 2017,cec2017|cec2017_f23,ls,2.0
+CEC 2017,cec2017|cec2017_f23,mpa,13.5
+CEC 2017,cec2017|cec2017_f23,pso,13.0
+CEC 2017,cec2017|cec2017_f23,rime,5.5
+CEC 2017,cec2017|cec2017_f23,rs,15.0
+CEC 2017,cec2017|cec2017_f23,sa,12.5
+CEC 2017,cec2017|cec2017_f23,sma,17.5
+CEC 2017,cec2017|cec2017_f23,ts,10.5
+CEC 2017,cec2017|cec2017_f23,woa,9.5
+CEC 2017,cec2017|cec2017_f24,aco,4.0
+CEC 2017,cec2017|cec2017_f24,cmaes,1.0
+CEC 2017,cec2017|cec2017_f24,de,3.5
+CEC 2017,cec2017|cec2017_f24,eda,12.5
+CEC 2017,cec2017|cec2017_f24,eo,15.5
+CEC 2017,cec2017|cec2017_f24,es,3.5
+CEC 2017,cec2017|cec2017_f24,ga,6.0
+CEC 2017,cec2017|cec2017_f24,gwo,8.5
+CEC 2017,cec2017|cec2017_f24,hho,17.0
+CEC 2017,cec2017|cec2017_f24,ls,9.0
+CEC 2017,cec2017|cec2017_f24,mpa,11.5
+CEC 2017,cec2017|cec2017_f24,pso,9.5
+CEC 2017,cec2017|cec2017_f24,rime,3.0
+CEC 2017,cec2017|cec2017_f24,rs,15.5
+CEC 2017,cec2017|cec2017_f24,sa,13.5
+CEC 2017,cec2017|cec2017_f24,sma,18.0
+CEC 2017,cec2017|cec2017_f24,ts,12.0
+CEC 2017,cec2017|cec2017_f24,woa,7.5
+CEC 2017,cec2017|cec2017_f25,aco,2.0
+CEC 2017,cec2017|cec2017_f25,cmaes,4.0
+CEC 2017,cec2017|cec2017_f25,de,7.0
+CEC 2017,cec2017|cec2017_f25,eda,14.0
+CEC 2017,cec2017|cec2017_f25,eo,18.0
+CEC 2017,cec2017|cec2017_f25,es,6.0
+CEC 2017,cec2017|cec2017_f25,ga,3.5
+CEC 2017,cec2017|cec2017_f25,gwo,11.0
+CEC 2017,cec2017|cec2017_f25,hho,15.5
+CEC 2017,cec2017|cec2017_f25,ls,9.0
+CEC 2017,cec2017|cec2017_f25,mpa,8.0
+CEC 2017,cec2017|cec2017_f25,pso,12.0
+CEC 2017,cec2017|cec2017_f25,rime,2.5
+CEC 2017,cec2017|cec2017_f25,rs,17.0
+CEC 2017,cec2017|cec2017_f25,sa,13.5
+CEC 2017,cec2017|cec2017_f25,sma,15.0
+CEC 2017,cec2017|cec2017_f25,ts,9.0
+CEC 2017,cec2017|cec2017_f25,woa,4.0
+CEC 2017,cec2017|cec2017_f26,aco,1.5
+CEC 2017,cec2017|cec2017_f26,cmaes,7.5
+CEC 2017,cec2017|cec2017_f26,de,5.5
+CEC 2017,cec2017|cec2017_f26,eda,12.5
+CEC 2017,cec2017|cec2017_f26,eo,18.0
+CEC 2017,cec2017|cec2017_f26,es,7.5
+CEC 2017,cec2017|cec2017_f26,ga,5.5
+CEC 2017,cec2017|cec2017_f26,gwo,9.5
+CEC 2017,cec2017|cec2017_f26,hho,15.5
+CEC 2017,cec2017|cec2017_f26,ls,11.0
+CEC 2017,cec2017|cec2017_f26,mpa,6.0
+CEC 2017,cec2017|cec2017_f26,pso,12.5
+CEC 2017,cec2017|cec2017_f26,rime,1.5
+CEC 2017,cec2017|cec2017_f26,rs,15.5
+CEC 2017,cec2017|cec2017_f26,sa,10.0
+CEC 2017,cec2017|cec2017_f26,sma,17.0
+CEC 2017,cec2017|cec2017_f26,ts,9.5
+CEC 2017,cec2017|cec2017_f26,woa,5.0
+CEC 2017,cec2017|cec2017_f27,aco,3.0
+CEC 2017,cec2017|cec2017_f27,cmaes,3.0
+CEC 2017,cec2017|cec2017_f27,de,3.0
+CEC 2017,cec2017|cec2017_f27,eda,10.5
+CEC 2017,cec2017|cec2017_f27,eo,18.0
+CEC 2017,cec2017|cec2017_f27,es,5.0
+CEC 2017,cec2017|cec2017_f27,ga,6.5
+CEC 2017,cec2017|cec2017_f27,gwo,9.5
+CEC 2017,cec2017|cec2017_f27,hho,16.0
+CEC 2017,cec2017|cec2017_f27,ls,3.0
+CEC 2017,cec2017|cec2017_f27,mpa,12.5
+CEC 2017,cec2017|cec2017_f27,pso,14.5
+CEC 2017,cec2017|cec2017_f27,rime,4.5
+CEC 2017,cec2017|cec2017_f27,rs,14.5
+CEC 2017,cec2017|cec2017_f27,sa,11.5
+CEC 2017,cec2017|cec2017_f27,sma,17.0
+CEC 2017,cec2017|cec2017_f27,ts,10.5
+CEC 2017,cec2017|cec2017_f27,woa,8.5
+CEC 2017,cec2017|cec2017_f28,aco,2.0
+CEC 2017,cec2017|cec2017_f28,cmaes,1.5
+CEC 2017,cec2017|cec2017_f28,de,2.5
+CEC 2017,cec2017|cec2017_f28,eda,13.0
+CEC 2017,cec2017|cec2017_f28,eo,17.5
+CEC 2017,cec2017|cec2017_f28,es,9.0
+CEC 2017,cec2017|cec2017_f28,ga,5.5
+CEC 2017,cec2017|cec2017_f28,gwo,12.5
+CEC 2017,cec2017|cec2017_f28,hho,15.5
+CEC 2017,cec2017|cec2017_f28,ls,7.5
+CEC 2017,cec2017|cec2017_f28,mpa,8.5
+CEC 2017,cec2017|cec2017_f28,pso,9.5
+CEC 2017,cec2017|cec2017_f28,rime,4.0
+CEC 2017,cec2017|cec2017_f28,rs,15.0
+CEC 2017,cec2017|cec2017_f28,sa,13.5
+CEC 2017,cec2017|cec2017_f28,sma,17.5
+CEC 2017,cec2017|cec2017_f28,ts,9.5
+CEC 2017,cec2017|cec2017_f28,woa,7.0
+CEC 2017,cec2017|cec2017_f29,aco,3.0
+CEC 2017,cec2017|cec2017_f29,cmaes,1.0
+CEC 2017,cec2017|cec2017_f29,de,2.0
+CEC 2017,cec2017|cec2017_f29,eda,9.0
+CEC 2017,cec2017|cec2017_f29,eo,17.0
+CEC 2017,cec2017|cec2017_f29,es,6.0
+CEC 2017,cec2017|cec2017_f29,ga,7.0
+CEC 2017,cec2017|cec2017_f29,gwo,11.0
+CEC 2017,cec2017|cec2017_f29,hho,16.0
+CEC 2017,cec2017|cec2017_f29,ls,4.0
+CEC 2017,cec2017|cec2017_f29,mpa,13.0
+CEC 2017,cec2017|cec2017_f29,pso,10.0
+CEC 2017,cec2017|cec2017_f29,rime,5.0
+CEC 2017,cec2017|cec2017_f29,rs,15.0
+CEC 2017,cec2017|cec2017_f29,sa,14.0
+CEC 2017,cec2017|cec2017_f29,sma,18.0
+CEC 2017,cec2017|cec2017_f29,ts,12.0
+CEC 2017,cec2017|cec2017_f29,woa,8.0
+CEC 2017,cec2017|cec2017_f3,aco,2.0
+CEC 2017,cec2017|cec2017_f3,cmaes,1.5
+CEC 2017,cec2017|cec2017_f3,de,5.5
+CEC 2017,cec2017|cec2017_f3,eda,10.5
+CEC 2017,cec2017|cec2017_f3,eo,16.0
+CEC 2017,cec2017|cec2017_f3,es,5.5
+CEC 2017,cec2017|cec2017_f3,ga,8.0
+CEC 2017,cec2017|cec2017_f3,gwo,11.0
+CEC 2017,cec2017|cec2017_f3,hho,17.0
+CEC 2017,cec2017|cec2017_f3,ls,3.0
+CEC 2017,cec2017|cec2017_f3,mpa,11.0
+CEC 2017,cec2017|cec2017_f3,pso,9.0
+CEC 2017,cec2017|cec2017_f3,rime,3.5
+CEC 2017,cec2017|cec2017_f3,rs,15.0
+CEC 2017,cec2017|cec2017_f3,sa,13.5
+CEC 2017,cec2017|cec2017_f3,sma,18.0
+CEC 2017,cec2017|cec2017_f3,ts,11.5
+CEC 2017,cec2017|cec2017_f3,woa,9.5
+CEC 2017,cec2017|cec2017_f4,aco,5.0
+CEC 2017,cec2017|cec2017_f4,cmaes,1.0
+CEC 2017,cec2017|cec2017_f4,de,2.5
+CEC 2017,cec2017|cec2017_f4,eda,8.0
+CEC 2017,cec2017|cec2017_f4,eo,16.5
+CEC 2017,cec2017|cec2017_f4,es,2.5
+CEC 2017,cec2017|cec2017_f4,ga,8.0
+CEC 2017,cec2017|cec2017_f4,gwo,10.5
+CEC 2017,cec2017|cec2017_f4,hho,16.5
+CEC 2017,cec2017|cec2017_f4,ls,6.0
+CEC 2017,cec2017|cec2017_f4,mpa,12.0
+CEC 2017,cec2017|cec2017_f4,pso,11.5
+CEC 2017,cec2017|cec2017_f4,rime,4.0
+CEC 2017,cec2017|cec2017_f4,rs,15.0
+CEC 2017,cec2017|cec2017_f4,sa,13.5
+CEC 2017,cec2017|cec2017_f4,sma,18.0
+CEC 2017,cec2017|cec2017_f4,ts,12.5
+CEC 2017,cec2017|cec2017_f4,woa,8.0
+CEC 2017,cec2017|cec2017_f5,aco,12.0
+CEC 2017,cec2017|cec2017_f5,cmaes,1.0
+CEC 2017,cec2017|cec2017_f5,de,2.0
+CEC 2017,cec2017|cec2017_f5,eda,6.5
+CEC 2017,cec2017|cec2017_f5,eo,15.5
+CEC 2017,cec2017|cec2017_f5,es,3.0
+CEC 2017,cec2017|cec2017_f5,ga,9.0
+CEC 2017,cec2017|cec2017_f5,gwo,11.0
+CEC 2017,cec2017|cec2017_f5,hho,17.0
+CEC 2017,cec2017|cec2017_f5,ls,5.5
+CEC 2017,cec2017|cec2017_f5,mpa,9.0
+CEC 2017,cec2017|cec2017_f5,pso,5.0
+CEC 2017,cec2017|cec2017_f5,rime,5.0
+CEC 2017,cec2017|cec2017_f5,rs,14.0
+CEC 2017,cec2017|cec2017_f5,sa,15.5
+CEC 2017,cec2017|cec2017_f5,sma,18.0
+CEC 2017,cec2017|cec2017_f5,ts,13.0
+CEC 2017,cec2017|cec2017_f5,woa,9.0
+CEC 2017,cec2017|cec2017_f6,aco,5.0
+CEC 2017,cec2017|cec2017_f6,cmaes,1.0
+CEC 2017,cec2017|cec2017_f6,de,2.5
+CEC 2017,cec2017|cec2017_f6,eda,8.5
+CEC 2017,cec2017|cec2017_f6,eo,17.0
+CEC 2017,cec2017|cec2017_f6,es,2.5
+CEC 2017,cec2017|cec2017_f6,ga,7.5
+CEC 2017,cec2017|cec2017_f6,gwo,10.5
+CEC 2017,cec2017|cec2017_f6,hho,15.5
+CEC 2017,cec2017|cec2017_f6,ls,6.0
+CEC 2017,cec2017|cec2017_f6,mpa,13.0
+CEC 2017,cec2017|cec2017_f6,pso,8.5
+CEC 2017,cec2017|cec2017_f6,rime,5.5
+CEC 2017,cec2017|cec2017_f6,rs,15.5
+CEC 2017,cec2017|cec2017_f6,sa,12.5
+CEC 2017,cec2017|cec2017_f6,sma,18.0
+CEC 2017,cec2017|cec2017_f6,ts,12.5
+CEC 2017,cec2017|cec2017_f6,woa,9.5
+CEC 2017,cec2017|cec2017_f7,aco,9.5
+CEC 2017,cec2017|cec2017_f7,cmaes,1.75
+CEC 2017,cec2017|cec2017_f7,de,2.25
+CEC 2017,cec2017|cec2017_f7,eda,2.5
+CEC 2017,cec2017|cec2017_f7,eo,13.0
+CEC 2017,cec2017|cec2017_f7,es,3.5
+CEC 2017,cec2017|cec2017_f7,ga,5.5
+CEC 2017,cec2017|cec2017_f7,gwo,8.5
+CEC 2017,cec2017|cec2017_f7,hho,17.0
+CEC 2017,cec2017|cec2017_f7,ls,15.5
+CEC 2017,cec2017|cec2017_f7,mpa,10.0
+CEC 2017,cec2017|cec2017_f7,pso,7.0
+CEC 2017,cec2017|cec2017_f7,rime,5.5
+CEC 2017,cec2017|cec2017_f7,rs,15.5
+CEC 2017,cec2017|cec2017_f7,sa,14.0
+CEC 2017,cec2017|cec2017_f7,sma,18.0
+CEC 2017,cec2017|cec2017_f7,ts,12.0
+CEC 2017,cec2017|cec2017_f7,woa,10.0
+CEC 2017,cec2017|cec2017_f8,aco,1.5
+CEC 2017,cec2017|cec2017_f8,cmaes,3.0
+CEC 2017,cec2017|cec2017_f8,de,4.0
+CEC 2017,cec2017|cec2017_f8,eda,7.0
+CEC 2017,cec2017|cec2017_f8,eo,13.5
+CEC 2017,cec2017|cec2017_f8,es,3.5
+CEC 2017,cec2017|cec2017_f8,ga,5.0
+CEC 2017,cec2017|cec2017_f8,gwo,8.0
+CEC 2017,cec2017|cec2017_f8,hho,16.5
+CEC 2017,cec2017|cec2017_f8,ls,16.0
+CEC 2017,cec2017|cec2017_f8,mpa,12.0
+CEC 2017,cec2017|cec2017_f8,pso,10.5
+CEC 2017,cec2017|cec2017_f8,rime,4.0
+CEC 2017,cec2017|cec2017_f8,rs,15.5
+CEC 2017,cec2017|cec2017_f8,sa,13.5
+CEC 2017,cec2017|cec2017_f8,sma,18.0
+CEC 2017,cec2017|cec2017_f8,ts,10.5
+CEC 2017,cec2017|cec2017_f8,woa,9.0
+CEC 2017,cec2017|cec2017_f9,aco,7.0
+CEC 2017,cec2017|cec2017_f9,cmaes,7.5
+CEC 2017,cec2017|cec2017_f9,de,1.0
+CEC 2017,cec2017|cec2017_f9,eda,8.0
+CEC 2017,cec2017|cec2017_f9,eo,17.0
+CEC 2017,cec2017|cec2017_f9,es,9.0
+CEC 2017,cec2017|cec2017_f9,ga,8.5
+CEC 2017,cec2017|cec2017_f9,gwo,12.0
+CEC 2017,cec2017|cec2017_f9,hho,18.0
+CEC 2017,cec2017|cec2017_f9,ls,11.0
+CEC 2017,cec2017|cec2017_f9,mpa,2.5
+CEC 2017,cec2017|cec2017_f9,pso,3.5
+CEC 2017,cec2017|cec2017_f9,rime,4.5
+CEC 2017,cec2017|cec2017_f9,rs,13.5
+CEC 2017,cec2017|cec2017_f9,sa,12.5
+CEC 2017,cec2017|cec2017_f9,sma,16.0
+CEC 2017,cec2017|cec2017_f9,ts,11.0
+CEC 2017,cec2017|cec2017_f9,woa,8.5
+Core,classical|ackley,aco,5.0
+Core,classical|ackley,cmaes,6.0
+Core,classical|ackley,de,5.25
+Core,classical|ackley,eda,10.0
+Core,classical|ackley,eo,12.0
+Core,classical|ackley,es,4.0
+Core,classical|ackley,ga,11.0
+Core,classical|ackley,gwo,1.5
+Core,classical|ackley,hho,15.5
+Core,classical|ackley,ls,13.0
+Core,classical|ackley,mpa,10.0
+Core,classical|ackley,pso,5.75
+Core,classical|ackley,rime,7.5
+Core,classical|ackley,rs,17.0
+Core,classical|ackley,sa,14.0
+Core,classical|ackley,sma,18.0
+Core,classical|ackley,ts,14.0
+Core,classical|ackley,woa,1.5
+Core,classical|bent_cigar,aco,3.5
+Core,classical|bent_cigar,cmaes,4.5
+Core,classical|bent_cigar,de,6.0
+Core,classical|bent_cigar,eda,8.5
+Core,classical|bent_cigar,eo,13.5
+Core,classical|bent_cigar,es,8.0
+Core,classical|bent_cigar,ga,12.5
+Core,classical|bent_cigar,gwo,1.5
+Core,classical|bent_cigar,hho,14.0
+Core,classical|bent_cigar,ls,6.0
+Core,classical|bent_cigar,mpa,9.5
+Core,classical|bent_cigar,pso,8.0
+Core,classical|bent_cigar,rime,9.0
+Core,classical|bent_cigar,rs,17.0
+Core,classical|bent_cigar,sa,15.0
+Core,classical|bent_cigar,sma,18.0
+Core,classical|bent_cigar,ts,15.0
+Core,classical|bent_cigar,woa,1.5
+Core,classical|discus,aco,4.0
+Core,classical|discus,cmaes,5.0
+Core,classical|discus,de,4.5
+Core,classical|discus,eda,6.5
+Core,classical|discus,eo,8.5
+Core,classical|discus,es,15.5
+Core,classical|discus,ga,7.5
+Core,classical|discus,gwo,1.5
+Core,classical|discus,hho,17.5
+Core,classical|discus,ls,14.0
+Core,classical|discus,mpa,10.5
+Core,classical|discus,pso,6.0
+Core,classical|discus,rime,10.5
+Core,classical|discus,rs,13.5
+Core,classical|discus,sa,13.5
+Core,classical|discus,sma,17.5
+Core,classical|discus,ts,13.5
+Core,classical|discus,woa,1.5
+Core,classical|ellipsoid,aco,3.5
+Core,classical|ellipsoid,cmaes,4.5
+Core,classical|ellipsoid,de,4.0
+Core,classical|ellipsoid,eda,7.0
+Core,classical|ellipsoid,eo,13.5
+Core,classical|ellipsoid,es,10.5
+Core,classical|ellipsoid,ga,10.0
+Core,classical|ellipsoid,gwo,1.5
+Core,classical|ellipsoid,hho,16.5
+Core,classical|ellipsoid,ls,6.5
+Core,classical|ellipsoid,mpa,11.0
+Core,classical|ellipsoid,pso,10.0
+Core,classical|ellipsoid,rime,8.0
+Core,classical|ellipsoid,rs,16.5
+Core,classical|ellipsoid,sa,15.0
+Core,classical|ellipsoid,sma,18.0
+Core,classical|ellipsoid,ts,13.5
+Core,classical|ellipsoid,woa,1.5
+Core,classical|griewank,aco,7.5
+Core,classical|griewank,cmaes,3.0
+Core,classical|griewank,de,6.5
+Core,classical|griewank,eda,8.0
+Core,classical|griewank,eo,13.0
+Core,classical|griewank,es,4.5
+Core,classical|griewank,ga,12.0
+Core,classical|griewank,gwo,1.5
+Core,classical|griewank,hho,14.0
+Core,classical|griewank,ls,8.0
+Core,classical|griewank,mpa,10.0
+Core,classical|griewank,pso,7.5
+Core,classical|griewank,rime,9.0
+Core,classical|griewank,rs,17.0
+Core,classical|griewank,sa,15.0
+Core,classical|griewank,sma,18.0
+Core,classical|griewank,ts,15.0
+Core,classical|griewank,woa,1.5
+Core,classical|rastrigin,aco,12.0
+Core,classical|rastrigin,cmaes,4.5
+Core,classical|rastrigin,de,3.5
+Core,classical|rastrigin,eda,5.5
+Core,classical|rastrigin,eo,12.0
+Core,classical|rastrigin,es,7.0
+Core,classical|rastrigin,ga,9.5
+Core,classical|rastrigin,gwo,1.5
+Core,classical|rastrigin,hho,17.5
+Core,classical|rastrigin,ls,14.0
+Core,classical|rastrigin,mpa,6.0
+Core,classical|rastrigin,pso,7.5
+Core,classical|rastrigin,rime,8.5
+Core,classical|rastrigin,rs,16.0
+Core,classical|rastrigin,sa,14.5
+Core,classical|rastrigin,sma,17.0
+Core,classical|rastrigin,ts,13.0
+Core,classical|rastrigin,woa,1.5
+Core,classical|rosenbrock,aco,3.5
+Core,classical|rosenbrock,cmaes,1.0
+Core,classical|rosenbrock,de,8.5
+Core,classical|rosenbrock,eda,11.0
+Core,classical|rosenbrock,eo,14.5
+Core,classical|rosenbrock,es,7.0
+Core,classical|rosenbrock,ga,10.0
+Core,classical|rosenbrock,gwo,8.0
+Core,classical|rosenbrock,hho,16.0
+Core,classical|rosenbrock,ls,2.0
+Core,classical|rosenbrock,mpa,8.5
+Core,classical|rosenbrock,pso,7.0
+Core,classical|rosenbrock,rime,5.0
+Core,classical|rosenbrock,rs,17.0
+Core,classical|rosenbrock,sa,14.5
+Core,classical|rosenbrock,sma,18.0
+Core,classical|rosenbrock,ts,13.0
+Core,classical|rosenbrock,woa,6.5
+Core,classical|schwefel,aco,13.0
+Core,classical|schwefel,cmaes,1.5
+Core,classical|schwefel,de,1.5
+Core,classical|schwefel,eda,12.0
+Core,classical|schwefel,eo,18.0
+Core,classical|schwefel,es,4.0
+Core,classical|schwefel,ga,7.0
+Core,classical|schwefel,gwo,17.0
+Core,classical|schwefel,hho,13.0
+Core,classical|schwefel,ls,8.5
+Core,classical|schwefel,mpa,6.5
+Core,classical|schwefel,pso,5.0
+Core,classical|schwefel,rime,3.0
+Core,classical|schwefel,rs,13.0
+Core,classical|schwefel,sa,13.0
+Core,classical|schwefel,sma,15.0
+Core,classical|schwefel,ts,10.5
+Core,classical|schwefel,woa,9.5
+Core,classical|sphere,aco,6.5
+Core,classical|sphere,cmaes,8.0
+Core,classical|sphere,de,6.5
+Core,classical|sphere,eda,11.0
+Core,classical|sphere,eo,13.5
+Core,classical|sphere,es,5.5
+Core,classical|sphere,ga,12.5
+Core,classical|sphere,gwo,1.75
+Core,classical|sphere,hho,14.0
+Core,classical|sphere,ls,2.5
+Core,classical|sphere,mpa,8.0
+Core,classical|sphere,pso,4.5
+Core,classical|sphere,rime,10.0
+Core,classical|sphere,rs,17.0
+Core,classical|sphere,sa,15.0
+Core,classical|sphere,sma,18.0
+Core,classical|sphere,ts,15.0
+Core,classical|sphere,woa,1.75
+Core,engineering|pressure_vessel,aco,2.0
+Core,engineering|pressure_vessel,cmaes,3.0
+Core,engineering|pressure_vessel,de,1.0
+Core,engineering|pressure_vessel,eda,17.0
+Core,engineering|pressure_vessel,eo,18.0
+Core,engineering|pressure_vessel,es,4.0
+Core,engineering|pressure_vessel,ga,11.0
+Core,engineering|pressure_vessel,gwo,9.0
+Core,engineering|pressure_vessel,hho,10.0
+Core,engineering|pressure_vessel,ls,15.0
+Core,engineering|pressure_vessel,mpa,5.0
+Core,engineering|pressure_vessel,pso,6.0
+Core,engineering|pressure_vessel,rime,7.0
+Core,engineering|pressure_vessel,rs,13.0
+Core,engineering|pressure_vessel,sa,14.0
+Core,engineering|pressure_vessel,sma,16.0
+Core,engineering|pressure_vessel,ts,12.0
+Core,engineering|pressure_vessel,woa,8.0
+Core,engineering|tension_spring,aco,3.0
+Core,engineering|tension_spring,cmaes,2.0
+Core,engineering|tension_spring,de,1.0
+Core,engineering|tension_spring,eda,16.0
+Core,engineering|tension_spring,eo,18.0
+Core,engineering|tension_spring,es,9.0
+Core,engineering|tension_spring,ga,13.0
+Core,engineering|tension_spring,gwo,8.0
+Core,engineering|tension_spring,hho,7.0
+Core,engineering|tension_spring,ls,11.0
+Core,engineering|tension_spring,mpa,5.0
+Core,engineering|tension_spring,pso,4.0
+Core,engineering|tension_spring,rime,10.0
+Core,engineering|tension_spring,rs,15.0
+Core,engineering|tension_spring,sa,14.0
+Core,engineering|tension_spring,sma,17.0
+Core,engineering|tension_spring,ts,12.0
+Core,engineering|tension_spring,woa,6.0
+Core,engineering|three_bar_truss,aco,3.0
+Core,engineering|three_bar_truss,cmaes,2.0
+Core,engineering|three_bar_truss,de,1.0
+Core,engineering|three_bar_truss,eda,14.0
+Core,engineering|three_bar_truss,eo,18.0
+Core,engineering|three_bar_truss,es,5.0
+Core,engineering|three_bar_truss,ga,10.0
+Core,engineering|three_bar_truss,gwo,9.0
+Core,engineering|three_bar_truss,hho,16.0
+Core,engineering|three_bar_truss,ls,7.0
+Core,engineering|three_bar_truss,mpa,11.0
+Core,engineering|three_bar_truss,pso,4.0
+Core,engineering|three_bar_truss,rime,8.0
+Core,engineering|three_bar_truss,rs,15.0
+Core,engineering|three_bar_truss,sa,13.0
+Core,engineering|three_bar_truss,sma,17.0
+Core,engineering|three_bar_truss,ts,12.0
+Core,engineering|three_bar_truss,woa,6.0
+Core,transformed|rotated_ackley,aco,3.5
+Core,transformed|rotated_ackley,cmaes,4.5
+Core,transformed|rotated_ackley,de,3.25
+Core,transformed|rotated_ackley,eda,7.5
+Core,transformed|rotated_ackley,eo,14.5
+Core,transformed|rotated_ackley,es,2.5
+Core,transformed|rotated_ackley,ga,8.0
+Core,transformed|rotated_ackley,gwo,10.5
+Core,transformed|rotated_ackley,hho,16.5
+Core,transformed|rotated_ackley,ls,9.5
+Core,transformed|rotated_ackley,mpa,10.5
+Core,transformed|rotated_ackley,pso,4.75
+Core,transformed|rotated_ackley,rime,5.5
+Core,transformed|rotated_ackley,rs,16.0
+Core,transformed|rotated_ackley,sa,12.5
+Core,transformed|rotated_ackley,sma,18.0
+Core,transformed|rotated_ackley,ts,13.0
+Core,transformed|rotated_ackley,woa,10.5
+Core,transformed|rotated_rastrigin,aco,11.0
+Core,transformed|rotated_rastrigin,cmaes,1.0
+Core,transformed|rotated_rastrigin,de,2.0
+Core,transformed|rotated_rastrigin,eda,3.0
+Core,transformed|rotated_rastrigin,eo,13.0
+Core,transformed|rotated_rastrigin,es,4.0
+Core,transformed|rotated_rastrigin,ga,8.5
+Core,transformed|rotated_rastrigin,gwo,7.0
+Core,transformed|rotated_rastrigin,hho,17.0
+Core,transformed|rotated_rastrigin,ls,12.5
+Core,transformed|rotated_rastrigin,mpa,10.5
+Core,transformed|rotated_rastrigin,pso,7.5
+Core,transformed|rotated_rastrigin,rime,6.0
+Core,transformed|rotated_rastrigin,rs,16.0
+Core,transformed|rotated_rastrigin,sa,15.0
+Core,transformed|rotated_rastrigin,sma,18.0
+Core,transformed|rotated_rastrigin,ts,13.0
+Core,transformed|rotated_rastrigin,woa,6.0
+Core,transformed|shifted_rastrigin,aco,11.5
+Core,transformed|shifted_rastrigin,cmaes,2.5
+Core,transformed|shifted_rastrigin,de,1.5
+Core,transformed|shifted_rastrigin,eda,3.5
+Core,transformed|shifted_rastrigin,eo,13.0
+Core,transformed|shifted_rastrigin,es,4.5
+Core,transformed|shifted_rastrigin,ga,10.0
+Core,transformed|shifted_rastrigin,gwo,8.0
+Core,transformed|shifted_rastrigin,hho,17.0
+Core,transformed|shifted_rastrigin,ls,12.5
+Core,transformed|shifted_rastrigin,mpa,4.5
+Core,transformed|shifted_rastrigin,pso,6.0
+Core,transformed|shifted_rastrigin,rime,6.5
+Core,transformed|shifted_rastrigin,rs,16.0
+Core,transformed|shifted_rastrigin,sa,15.0
+Core,transformed|shifted_rastrigin,sma,18.0
+Core,transformed|shifted_rastrigin,ts,13.0
+Core,transformed|shifted_rastrigin,woa,8.0
