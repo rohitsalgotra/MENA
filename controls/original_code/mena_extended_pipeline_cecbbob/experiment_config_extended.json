@@ -1,0 +1,38 @@
+{
+  "root_algorithms": [
+    "rs",
+    "ls",
+    "sa",
+    "ts",
+    "ga",
+    "es",
+    "de",
+    "pso",
+    "aco",
+    "eda",
+    "cmaes"
+  ],
+  "metaphor_algorithms": [
+    "gwo",
+    "woa",
+    "hho",
+    "mpa",
+    "sma",
+    "eo",
+    "rime"
+  ],
+  "benchmark_layers": [
+    "classical",
+    "transformed",
+    "engineering",
+    "cec2017",
+    "bbob"
+  ],
+  "recommended_dims": [
+    10,
+    30,
+    50
+  ],
+  "recommended_runs": 30,
+  "budget": "budget_mult * dimension"
+}

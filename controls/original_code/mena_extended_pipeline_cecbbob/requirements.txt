@@ -1,0 +1,9 @@
+numpy
+pandas
+Jinja2
+matplotlib
+scipy
+cma
+# Optional benchmark backends. Install these for CEC 2017 and BBOB layers:
+# opfunu
+# coco-experiment

@@ -1,0 +1,7 @@
+comparison,functions,mean_function_effect,p_value,complete_prespecified_cells,caution,holm_p
+B01_DE_full vs B01_DE_F0,8,-4.101628834389836,0.0078125,True,"8 named BBOB functions; function-level inference, not per-run independence",0.046875
+B02_hybrid vs B02_constituent_A,8,3.4002044706859182,0.0078125,True,"8 named BBOB functions; function-level inference, not per-run independence",0.046875
+B02_hybrid vs B02_constituent_B,8,-0.3255413516386408,0.0078125,True,"8 named BBOB functions; function-level inference, not per-run independence",0.046875
+P01_DE_full vs P01_attraction_reference,8,-3.7257458223245585,0.0078125,True,"8 named BBOB functions; function-level inference, not per-run independence",0.046875
+P02_CMA_covariance vs P02_diagonal_reference,8,-1.9392375709555234,0.25,True,"8 named BBOB functions; function-level inference, not per-run independence",0.25
+P03_archive_memory vs P03_memoryless_reference,8,-1.7949310726455427,0.0078125,True,"8 named BBOB functions; function-level inference, not per-run independence",0.046875

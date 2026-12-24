@@ -1,0 +1,8 @@
+test,field,before,after,expected_before,expected_after,observed_before,observed_after
+T1,generation_specified,yes,no,Complete,Incomplete,Complete,Incomplete
+T2,verified_identity,no,yes,Conditional,Resolved,Conditional,Resolved
+T3,adjusted_p,0.083121990189096,0.041560995094548,Partial,Mixed,Partial,Mixed
+T4,diagnostics,yes,no,Descriptive,Not assessed,Descriptive,Not assessed
+T5,consistent_terminal,yes,no,Moderate,Limited,Moderate,Limited
+T6,cost_records,yes,no,Partial,Incomplete,Partial,Incomplete
+T7,required_source_present,yes,no,Documented,Incomplete,Documented,Incomplete

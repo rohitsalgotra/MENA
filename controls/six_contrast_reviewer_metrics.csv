@@ -1,0 +1,7 @@
+evidence_id,comparison,paired_runs,independent_function_units,mean_function_delta_log10_regret,exact_wilcoxon_p,reference_mean_function_delta,reference_reproduced_within_1e_6,seed_mismatch_count,identical_terminal_best_f_count,median_wallclock_ratio_a_div_b,median_evaluation_ratio_a_div_b,full_budget_auc_paired_runs,mean_full_budget_auc_delta,matched_budget_inference_complete,holm_p
+E01,B01_DE_full vs B01_DE_F0,2400,8,-4.101628834389836,0.0078125,-4.101628834389836,True,0,0,1.0088972195902202,1.0,2400,-3.9374493839977407,1,0.046875
+E02,B02_hybrid vs B02_constituent_A,2400,8,3.400204470685918,0.0078125,3.4002044706859182,True,0,0,1.0669856030289186,1.0,2400,3.2420815006085966,1,0.046875
+E03,B02_hybrid vs B02_constituent_B,2400,8,-0.3255413516386408,0.0078125,-0.3255413516386408,True,0,0,0.9902206644134445,1.0,2400,-0.3205164145633983,1,0.046875
+E04,P01_DE_full vs P01_attraction_reference,2400,8,-3.7257458223245585,0.0078125,-3.7257458223245585,True,0,0,0.9294007571047055,1.0,2400,-3.562597915171995,1,0.046875
+E05,P02_CMA_covariance vs P02_diagonal_reference,2400,8,-1.9392375709555232,0.25,-1.9392375709555234,True,0,14,1.4563203347850453,1.2421771152839933,0,,0,0.25
+E06,P03_archive_memory vs P03_memoryless_reference,2400,8,-1.7949310726455425,0.0078125,-1.7949310726455427,True,0,0,1.0035651206652199,1.0,2400,-1.7665119336481458,1,0.046875
